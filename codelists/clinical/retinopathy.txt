@@ -1,0 +1,210 @@
+medcodeid term cat
+12078901000006118 "Cataract of right eye due to diabetes mellitus" old
+12078931000006114 "Cataract of left eye due to diabetes mellitus" old
+12078961000006117 "Diabetic cataract of bilateral eyes" old
+12085021000006113 "Preproliferative diabetic retinopathy of right eye" old
+12085031000006111 "Preproliferative retinopathy of right eye co-occurrent and due to diabetes mellitus" old
+12085051000006116 "Preproliferative diabetic retinopathy of left eye" old
+12085071000006114 "Mild nonproliferative diabetic retinopathy of right eye" old
+12085081000006112 "Mild non proliferative retinopathy of right eye" old
+12085091000006110 "Mild non-proliferative diabetic retinopathy of right eye" old
+12085101000006116 "Mild nonproliferative retinopathy of right eye" old
+12085121000006114 "Mild nonproliferative diabetic retinopathy of left eye" old
+12085131000006112 "Mild nonproliferative retinopathy of left eye" old
+12085141000006119 "Mild non-proliferative diabetic retinopathy of left eye" old
+12085161000006115 "Mild non proliferative retinopathy of left eye" old
+12085171000006110 "Moderate nonproliferative diabetic retinopathy of right eye" old
+12085181000006113 "Moderate non-proliferative diabetic retinopathy of right eye" old
+12085211000006112 "Moderate nonproliferative diabetic retinopathy of left eye" old
+12085231000006118 "Moderate non-proliferative diabetic retinopathy of left eye" old
+12085251000006113 "Severe nonproliferative diabetic retinopathy of right eye" old
+12085291000006119 "Severe nonproliferative diabetic retinopathy of left eye" old
+12085721000006110 "Diabetic macular oedema of right eye" old
+12085761000006116 "Diabetic macular oedema of left eye" old
+12085791000006112 "Diabetic macular edema of left eye" old
+12085891000006118 "Clinically significant macular oedema of right eye co-occurrent and due to diabetes mellitus" old
+12085921000006112 "Clinically significant macular oedema of left eye due to diabetes mellitus" old
+12086281000006113 "Diabetic maculopathy of right eye" old
+12086331000006116 "Diabetic maculopathy of left eye" old
+12102571000006117 "Clinically significant macular oedema with diabetes mellitus" old
+12166111000006116 "Retinopathy due to diabetes mellitus" old
+12189891000006110 "PDR - proliferative diabetic retinopathy" old
+12224731000006112 "Moderate non-proliferative diabetic retinopathy" old
+12224761000006115 "Severe NPDR (nonproliferative diabetic retinopathy)" old
+12224911000006115 "Focal exudative diabetic maculopathy" old
+12300391000006115 "Macular oedema not clinically significant with diabetes mellitus" old
+12705021000006112 "Clinically significant macular oedema of right eye due to diabetes mellitus" old
+13488541000006117 "Nonproliferative retinopathy of left eye due to diabetes mellitus" old
+13488551000006115 "Nonproliferative retinopathy of right eye due to diabetes mellitus" old
+13767911000006119 "Disorder of eye due to diabetes mellitus" old
+13810181000006111 "Macular oedema due to diabetes mellitus" old
+13949711000006112 "Diabetic maculopathy of bilateral eyes present" old
+14059421000006119 "Proliferative retinopathy due to diabetes mellitus" old
+14071361000006118 "Preproliferative retinopathy due to diabetes mellitus" old
+14071371000006113 "Advanced maculopathy due to diabetes mellitus" old
+14072591000006111 "Disorder of macula due to diabetes mellitus" old
+14072621000006113 "Traction detachment of retina due to diabetes mellitus" old
+14077471000006114 "Advanced retinal disease due to diabetes mellitus" old
+14077691000006113 "Mild nonproliferative retinopathy due to diabetes mellitus" old
+14077701000006113 "Moderate nonproliferative retinopathy due to diabetes mellitus" old
+14077711000006111 "Severe nonproliferative retinopathy due to diabetes mellitus" old
+14077721000006115 "Non-high-risk proliferative retinopathy due to diabetes mellitus" old
+14077731000006117 "High risk proliferative retinopathy due to diabetes mellitus" old
+14077861000006116 "Focal exudative maculopathy due to diabetes mellitus" old
+14079681000006115 "Nonproliferative retinopathy due to diabetes mellitus" old
+14083771000006118 "Exudative maculopathy due to type 1 diabetes mellitus" old
+14083831000006112 "Retinopathy due to type 1 diabetes mellitus" old
+14084061000006113 "Retinopathy due to type 2 diabetes mellitus" old
+14084101000006111 "Disorder of eye due to type 2 diabetes mellitus" old
+14092431000006119 "Disorder of right macula due to diabetes mellitus" old
+14092441000006112 "Disorder of left macula due to diabetes mellitus" old
+1484867016 "Non proliferative diabetic retinopathy" old
+1484887015 "O/E - diabetic maculopathy present both eyes" old
+169731000006118 "Retinal abnormality - diabetes-related" old
+1780341000006110 Maculopathy old
+1785163015 "High risk proliferative diabetic retinopathy" old
+1785332013 "Background diabetic retinopathy" old
+2159876015 "O/E - referable retinopathy" old
+2159973010 "O/E - right eye background diabetic retinopathy" old
+2159974016 "O/E - left eye background diabetic retinopathy" old
+2159975015 "O/E - right eye preproliferative diabetic retinopathy" old
+2159976019 "O/E - left eye preproliferative diabetic retinopathy" old
+2159977011 "O/E - right eye proliferative diabetic retinopathy" old
+2159978018 "O/E - left eye proliferative diabetic retinopathy" old
+2159979014 "Maculopathy of right eye with diabetes mellitus" old
+2159980012 "Maculopathy of left eye with diabetes mellitus" old
+2164671014 Maculopathy old
+2474726011 "Pan retinal photocoagulation for diabetes" old
+2532967014 "Clinically significant macular oedema of right eye due to diabetes mellitus" old
+2549896013 "O/E - sight threatening diabetic retinopathy" old
+255339014 "On examination - retinal vascular proliferation" old
+2576431000006117 "DR - Diabetic retinopathy" old
+2900951000006115 "Diabetic eye disease" old
+2906401000006113 "Diabetic retinal microaneurysm" old
+2975241000006110 Retinopathy old
+297754014 "Preproliferative diabetic retinopathy" old
+297755010 "Advanced diabetic maculopathy" old
+297758012 "Diabetic retinopathy NOS" old
+297778016 "Other background retinopathy NOS" old
+297779012 "Other proliferative retinopathy" old
+297781014 "Other specified other proliferative retinopathy" old
+297782019 "Proliferative retinopathy" old
+299478011 "[X]Other proliferative retinopathy" old
+347653014 "Retinitis proliferans" old
+347657010 "Diabetic maculopathy" old
+3495481000006117 "Retinal vascular proliferation" old
+399430010 "Other background retinopathy" old
+42768011 "Exudative retinopathy" old
+455408014 "Advanced diabetic retinal disease" old
+4771421000006116 "PPDR - Preproliferative diabetic retinopathy" old
+5030771000006114 "Diabetic traction retinal detachment" old
+6022581000006116 "Mild non-proliferative diabetic retinopathy" old
+6022591000006118 "Mild nonproliferative retinopathy" old
+6022601000006114 "Mild non proliferative retinopathy" old
+6022611000006112 "Mild nonproliferative diabetic retinopathy" old
+6022621000006116 "Moderate nonproliferative diabetic retinopathy" old
+6022631000006118 "Moderate nonproliferative retinopathy" old
+6022651000006113 "Severe nonproliferative retinopathy" old
+6022671000006115 "Proliferative diabetic retinopathy - non high risk" old
+6022691000006119 "Early proliferative diabetic retinopathy" old
+6022721000006112 "Proliferative diabetic retinopathy - high risk" old
+6022731000006110 "High risk proliferative retinopathy" old
+6022761000006118 "Proliferative diabetic retinopathy - quiescent" old
+6022871000006116 "Clinically significant diabetic macular oedema" old
+6022921000006114 "Diabetic macular oedema" old
+6022931000006112 "Diabetic macular edema" old
+6022941000006119 "Ischaemic maculopathy" old
+6022951000006117 "Ischemic maculopathy" old
+6041341000006114 "Focal diabetic maculopathy" old
+6041411000006117 "Ischaemic diabetic maculopathy" old
+6041431000006111 "Mixed diabetic maculopathy" old
+616421000006118 "Eye disorder due to diabetes mellitus" old
+641581000006115 "Non-insulin-dependent diabetes mellitus with retinopathy" old
+6515171000006112 "Nonproliferative diabetic retinopathy" old
+6515201000006111 "NPDR - Non proliferative diabetic retinopathy" old
+6515211000006114 "BDR - Background diabetic retinopathy" old
+6630481000006114 "Proliferative diabetic retinopathy - high risk with no macular oedema" old
+6630561000006115 "Diabetic macular oedema not clinically significant" old
+6630571000006110 "Diabetic macular edema not clinically significant" old
+6630581000006113 "Very severe proliferative diabetic retinopathy" old
+6630591000006111 "Diabetic retinal venous beading" old
+6630661000006119 "Non-high-risk proliferative diabetic retinopathy with no macular oedema" old
+6630721000006117 "Severe nonproliferative diabetic retinopathy with clinically significant macular oedema" old
+6630751000006114 "Severe nonproliferative diabetic retinopathy with no macular oedema" old
+6630821000006112 "Non-high-risk proliferative diabetic retinopathy with clinically significant macular oedema" old
+6630851000006115 "Very severe nonproliferative diabetic retinopathy" old
+6760411000006117 "O/E - retinopathy" old
+6761781000006114 "On examination - right eye background diabetic retinopathy" old
+6761801000006113 "On examination - left eye background diabetic retinopathy" old
+6761821000006115 "On examination - right eye preproliferative diabetic retinopathy" old
+6761841000006110 "On examination - left eye preproliferative diabetic retinopathy" old
+6761861000006114 "On examination - right eye proliferative diabetic retinopathy" old
+6761881000006116 "On examination - left eye proliferative diabetic retinopathy" old
+6837961000006116 "Panretinal photocoagulation for diabetes" old
+6866541000006117 "On examination - left eye stable treated proliferative diabetic retinopathy" old
+6866901000006111 "On examination - right eye stable treated proliferative diabetic retinopathy" old
+6982521000006119 "Diabetes type 2 with retinopathy" old
+733161000000116 "Impaired vision due to diabetic retinopathy" old
+771411000006117 "Insulin dependent diabetes mellitus with retinopathy" old
+8120431000006115 "Mild nonproliferative retinopathy due to secondary diabetes mellitus" old
+8242331000006114 "Diabetic retinopathy detected by national screening programme" old
+841011000006112 "Severe nonproliferative diabetic retinopathy" old
+84441000006110 "Type 1 diabetes mellitus with retinopathy" old
+84621000006117 "Type 2 diabetes mellitus with retinopathy" old
+84771000006114 "Disorder of eye with type 1 diabetes mellitus" old
+84811000006114 "Type I diabetes mellitus with retinopathy" old
+84951000006118 "Disorder of eye with type 2 diabetes mellitus" old
+84991000006112 "Type II diabetes mellitus with retinopathy" old
+856611000006114 "Laser treated diabetic retinopathy" old
+856621000006118 "Left proliferative diabetic retinopathy" old
+856631000006115 "Left laser treated diabetic retinopathy" old
+856641000006113 "Left diabetic maculopathy" old
+856651000006110 "Left advanced diabetic retinal disease" old
+857031000006113 "Left non-proliferative diabetic retinopathy" old
+857051000006118 "Left preproliferative diabetic retinopathy" old
+857411000006110 "Right proliferative diabetic retinopathy" old
+857421000006119 "Right laser treated diabetic retinopathy" old
+857431000006116 "Right diabetic maculopathy" old
+857441000006114 "Right advanced diabetic retinal disease" old
+857971000006110 "Right non-proliferative diabetic retinopathy" old
+857981000006113 "Right preproliferative diabetic retinopathy" old
+881491000006119 "Diabetes + eye manifestation" old
+9093013 "Diabetic retinopathy" old
+913651000006115 "Insulin dependent diabetes mellitus with retinopathy" old
+913661000006118 "Retinopathy with type 1 diabetes mellitus" old
+913671000006113 "Type I diabetes mellitus with retinopathy" old
+914051000006113 "Disorder of eye with type 2 diabetes mellitus" old
+914151000006112 "Retinopathy with type 2 diabetes mellitus" old
+914161000006114 "Type II diabetes mellitus with retinopathy" old
+934251000006110 "O/E - non-referable retinopathy" old
+938301000006114 "Exudative maculopathy with type 1 diabetes mellitus" old
+938311000006112 "Type I diabetes mellitus with exudative maculopathy" old
+938321000006116 "Exudative maculopathy associated with type 2 diabetes mellitus" old
+938331000006118 "Exudative maculopathy with type 2 diabetes mellitus" old
+975251000006111 "O/E - right eye stable treated proliferative diabetic retinopathy" old
+975261000006113 "O/E - left eye stable treated proliferative diabetic retinopathy" old
+9846691000006114 "Bilateral retinopathy" old
+9846701000006114 "Retinopathy of both eyes" old
+98476015 "Proliferative diabetic retinopathy" old
+2159948010 "Diabetic retinopathy 12 month review" new
+2159949019 "Diabetic retinopathy 6 month review" new
+486663012 "Macular oedema" new
+12085801000006113 "Macular oedema due to type 1 diabetes mellitus" new
+12085841000006110 "Macular oedema due to type 2 diabetes mellitus" new
+12221251000006114 "Maculopathy due to diabetes mellitus" new
+12224971000006112 "Mixed maculopathy due to diabetes mellitus" new
+13949731000006118 "Bilateral maculopathy due to diabetes mellitus present" new
+13973601000006116 "Centrally involved macular oedema due to diabetes mellitus" new
+14077871000006111 "Ischaemic maculopathy due to diabetes mellitus" new
+14084001000006112 "Exudative maculopathy due to type 2 diabetes mellitus" new
+5990541000006113 "Advanced retinal disease" new
+7841331000006118 "Background retinopathy due to impaired glucose regulation" new
+5912701000006117 Chorioretinopathy new
+7968751000006116 "Diabetes mellitus type 2 without retinopathy" new
+8014501000006115 "Diabetes mellitus type 1 without retinopathy" new
+6954991000006112 "Exudative maculopathy associated with type I diabetes mellitus" new
+6977971000006119 "Exudative maculopathy associated with type II diabetes mellitus" new
+6041421000006113 "Ischemic diabetic maculopathy" new
+8030601000006119 "Macular oedema and retinopathy due to type 2 diabetes mellitus" new
+2975231000006117 "Retinal disease" new
+6630701000006110 "Visually threatening diabetic retinopathy" new

@@ -1,0 +1,1412 @@
+medcodeid snomedctconceptid term cat
+100323011 60389000 paraplegia old
+100638016 60576007 "subacute combined degeneration of spinal cord" old
+10374011 5619004 "Laurence-Moon-Biedl syndrome" old
+104952014 63135006 "amyotonia congenita" old
+107018015 64383006 "infantile spinal muscular atrophy" old
+107602013 64741003 "myotonic cataract" old
+107661000006110 192787004 "tay-sach's disease" old
+107800019 64855000 "pelizaeus-merzbacher disease" old
+108541018 65327002 "hurler's syndrome" old
+110721000006114 275468009 "tetraplegia - congenital" old
+110901011 66758006 Acrodysostosis old
+111210017 66952001 "toxic myopathy" old
+112508017 67747009 "ocular muscular dystrophy" old
+1129781000000117 508171000000105 "[X]Severe learning disability" old
+1129811000000119 984671000000103 "[X]Moderate learning disability" old
+114794013 69116000 "moyamoya disease" old
+1148731000000112 515841000000104 "history of parkinson's disease" old
+11998101000006118 110359009 "Intellectual developmental disorder" old
+121721014 73297009 "muscular dystrophy" old
+1219655013 111499002 "hereditary motor and sensory neuropathy type iii" old
+12202451000006111 86765009 "Mild intellectual development disorder" old
+1221108018 14535005 "acute non-paralytic poliomyelitis" old
+1221474011 17122004 "Deletion of short arm of chromosome 4" old
+1222437010 20415001 "alper's disease" old
+1223979019 24700007 "disseminated sclerosis" old
+1224865018 25362006 "hereditary motor and sensory neuropathy type iv" old
+1224878018 41040004 "Trisomy 21 NOS" old
+1224879014 51500006 "Trisomy 18 NOS" old
+1224880012 21111006 "Trisomy 13 NOS" old
+1224941015 2593002 "Dubowitz syndrome" old
+1224974015 26111005 "myopathy in metabolic diseases" old
+1225697014 27982003 "brown-sequard syndrome" old
+1229637015 40354009 "Degenerative amsterodamensis typus" old
+1229639017 40354009 "Bruck-de Lange syndrome" old
+1229775013 41574007 "eulenburg's disease" old
+1231577014 5619004 "Biedl-Bardet syndrome" old
+12321891000006112 412787009 "Intellectual disability, congenital heart disease, blepharophimosis, blepharoptosis and hypoplastic teeth" old
+1233040016 68437005 "myopathy due to thyrotoxicosis" old
+1233229018 70173007 "Deletion of short arm of chromosome 5" old
+1234038018 76880004 "Angelman's syndrome" old
+1234144017 77659000 "polyneuropathy in malignant disease" old
+1234731016 82725007 "fibrodysplasia ossificans congenita" old
+123479016 74351001 "reye's syndrome" old
+1235534016 90099008 "binswanger's encephalopathy" old
+124598014 75019001 "athetoid cerebral palsy" old
+12465281000006112 408371000000100 "[x]cerebral palsy and other paralytic syndromes" old
+124689016 75072002 "nemaline body disease" old
+125891000006119 28978003 "steele - richardson oszewski syndrome" old
+125901000006115 28978003 "steele richardson olszewsk syn" old
+125971000006114 77956009 "steinert's disease" old
+12702211000006116 889211000000104 "Specific learning difficulty" old
+12702281000006111 52522001 "degenerative brain disorder" old
+12703781000006112 86765009 "Mild mental retardation (I.Q. 50-70)" old
+12703791000006110 61152003 "Moderate mental retardation (I.Q. 35-49)" old
+12703921000006110 31216003 "Profound mental retardation (I.Q. below 20)" old
+12703941000006115 40700009 "Severe mental retardation (I.Q. 20-34)" old
+12704251000006113 192874000 "cerebellar ataxia associated with another disorder" old
+12704731000006113 128496001 "inflammatory disorder of muscle" old
+12717021000006115 193261005 "myopathy or muscular dystrophy nos" old
+127307018 76670001 "duchenne muscular dystrophy" old
+127638013 76880004 "Angelman syndrome" old
+127639017 76880004 "Happy puppet syndrome" old
+127990018 77097004 "oculopharyngeal muscular dystrophy" old
+130209011 78468005 "erb's muscular dystrophy" old
+13165015 7379000 "pseudobulbar palsy" old
+132112014 79633009 "spastic hemiplegia" old
+134251013 80935004 "flaccid hemiplegia" old
+134601000006111 61663001 "spielmeyer-vogt (batten) disease" old
+134744017 81211007 "primary lateral sclerosis" old
+136147016 82077006 "myotubular myopathy" old
+136148014 82077006 "centronuclear myopathy" old
+137233019 82725007 "progressive myositis ossificans" old
+141723016 85505000 "adult spinal muscular atrophy" old
+142016013 85672005 "anterior horn cell disease" old
+142653015 86044005 "amyotrophic lateral sclerosis" old
+143230018 396230008 poikilodermatomyositis old
+146051000006113 40700009 "Severe mental retardation, IQ in range 20-34" old
+147444011 88923002 "progressive muscular atrophy" old
+1480894012 386766007 "marchiafava-bignami disease" old
+1481810012 387732009 "becker muscular dystrophy" old
+148214012 89392001 "Prader-Willi syndrome" old
+148381000006115 52448006 "senile/presenile dementia" old
+1491762016 386766007 "central demyelination of corpus callosum" old
+1492251019 387732009 "becker's disease" old
+149347010 90099008 "binswanger's disease" old
+151009017 110359009 "Mental retardation" old
+151586018 91502009 "spinocerebellar disease" old
+151829017 91637004 "myasthenia gravis" old
+151951000006115 230292008 "secondary parkinsonism due to other external agents" old
+151961000006118 230292008 "secondary parkinsonism, unspecified" old
+1550041000000110 984661000000105 "[X]Mild learning disability" old
+1550051000000113 984681000000101 "[X]Profound learning disability" old
+1648061000000115 447351004 "vanishing white matter disease" old
+1679791000006113 367651000000108 "management of ms in progressive disability phase" old
+1682241000006111 426373005 "relapsing and remitting multiple sclerosis" old
+1682791000006112 1682791000006108 "mitoch myopath/encephalopath/lactic acidosis/stroke-like episode" old
+1694831000006112 702344008 "Pitt-Hopkins syndrome" old
+1705661000006112 380941000000104 "peho syndrome" old
+1705901000006118 76880004 "Angelman syndrome" old
+1728581000006115 1728581000006104 "vanishing white matter disease" old
+1772621000006118 718572004 "bethlem myopathy" old
+1774931000006117 55133004 "multi-core congenital myopathy" old
+1776211019 396230008 dermatomyositis old
+1777664015 398100001 "hereditary motor and sensory neuropathy" old
+1777666018 398102009 "acute poliomyelitis" old
+1778099018 398565003 botulism old
+1778554019 399091004 "facioscapulohumeral muscular dystrophy" old
+1780502018 401315004 "Smith-Magenis syndrome" old
+1780951000006111 27982003 "brown-sequard syndrome" old
+1784692011 1212005 "juvenile dermatomyositis" old
+1785557019 396338004 "metachromatic leucodystrophy" old
+1786041000006110 89886004 "congenital myopathy" old
+1786065018 398040009 "hereditary motor and sensory neuropathy type i" old
+1786163010 398187000 "hereditary motor and sensory neuropathy type ii" old
+178743010 111501005 "congenital hereditary muscular dystrophy" old
+178750014 111508004 "emery-dreifuss muscular dystrophy" old
+18091019 10394003 "friedreich's ataxia" old
+1815931000006114 58193001 "spastic diplegic cerebral palsy" old
+1815951000006119 48721008 "spastic quadriplegic cerebral palsy" old
+1815971000006112 128188000 "other cerebral palsy" old
+1815981000006110 128188000 "cerebral palsy nos" old
+1823871000006112 1823871000006108 "dementia confirmed" old
+1846861000006111 398100001 "charcot-marie-tooth syndrome" old
+187765019 61663001 "amaurotic familial idiocy" old
+187824013 111499002 "dejerine-sottas disease" old
+1883621000006119 707621005 "gross motor function classification system cerebral palsy" old
+1887331000006119 889211000000104 "[X]Specific learning disability" old
+1916981000006111 1916981000006107 "dementia medication review" old
+1949611000006114 1949611000006105 "dementia post diagnostic support (scotland)" old
+1949621000006118 1949621000006102 "dementia stage at diagnosis" old
+1949631000006115 1949631000006104 "dementia stage at diagnosis - early (mild)" old
+1949641000006113 1949641000006109 "dementia stage at diagnosis - mid (moderate)" old
+1949651000006110 1949651000006106 "dementia stage at diagnosis - late (severe)" old
+1949661000006112 1949661000006108 "dementia stage at diagnosis - undetermined" old
+1949671000006117 1949671000006101 "dementia stage at diagnosis - not known" old
+1949681000006119 1949681000006103 "person centred dementia support plan (scotland)" old
+1949691000006116 1949691000006100 "dementia support plan (scot) in place at 12 months" old
+1949701000006116 1949701000006100 "dementia support plan (scot) partly in place at 12 months" old
+1949711000006118 1949711000006102 "dementia support plan (scot) absent at 12 months" old
+1949721000006114 1949721000006105 "dementia post diagnostic support (pds) - transition arrangements" old
+1949771000006110 1949771000006106 "dementia post diagnostic support (pds)(scot)- 5 pillar model" old
+1950501000006117 1950501000006101 "dementia pds (scot) - planning for future care status" old
+1950551000006118 1950551000006102 "dementia pds planning future care - other pillar status" old
+1950561000006116 1950561000006100 "dementia pds planning future care - pillar status not known" old
+1950571000006111 1950571000006107 "dementia pds (scot) - peer support status" old
+1950641000006119 1950641000006103 "dementia pds (scot) - supporting community connections status" old
+1950651000006117 1950651000006101 "dementia pds (scot) support community connections - pillar met" old
+1950661000006115 1950661000006104 "dementia pds support community connections -pillar partially met" old
+1950711000006114 1950711000006105 "dementia pds (scot) - planning future decision-making status" old
+1950721000006118 1950721000006102 "dementia pds planning future decision-making - pillar met" old
+1950731000006115 1950731000006104 "dementia pds planning future decisn-making -pillar partially met" old
+1950771000006117 1950771000006101 "dementia pds plan future decision-making-pillar status not known" old
+1971401000006111 1971401000006107 "dementia in alzheimer's disease with early onset, without additional symptoms" old
+1971541000006114 1971541000006105 "dementia in alzheimer's disease with early onset, other symptoms, predominantly delusional" old
+1971771000006112 1971771000006108 "dementia in alzheimer's disease with early onset, other symptoms, predominantly hallucinatory" old
+1972021000006119 1972021000006103 "unspecified dementia, without additional symptoms" old
+1972041000006114 1972041000006105 "unspecified dementia, other symptoms, predominantly delusional" old
+1972061000006113 1972061000006109 "unspecified dementia, other symptoms, predominantly hallucinatory" old
+1972071000006118 1972071000006102 "unspecified dementia, other symptoms, predominantly depressive" old
+1972081000006115 1972081000006104 "unspecified dementia, other mixed symptoms" old
+1972131000006115 1972131000006104 "dementia in alzheimer's disease with early onset, other symptoms, predominantly depressive" old
+1972141000006113 1972141000006109 "dementia in alzheimer's disease with early onset, other mixed symptoms" old
+1972171000006117 1972171000006101 "dementia in alzheimer's disease with late onset, without additional symptoms" old
+1972181000006119 1972181000006103 "dementia in alzheimer's disease with late onset, other symptoms, predominantly delusional" old
+1972191000006116 1972191000006100 "dementia in alzheimer's disease with late onset, other symptoms, predominantly hallucinatory" old
+1972201000006118 1972201000006102 "dementia in alzheimer's disease with late onset, other symptoms, predominantly depressive" old
+1972211000006115 1972211000006104 "dementia in alzheimer's disease with late onset, other mixed symptoms" old
+1972231000006114 1972231000006105 "dementia in alzheimer's dis, atypical or mixed type, without additional symptoms" old
+1972251000006119 1972251000006103 "dementia in alzheimer's dis, atypical or mixed type, other symptoms, predominantly delusional" old
+1972291000006113 1972291000006109 "dementia in alzheimer's dis, atypical or mixed type, other symptoms, predominantly hallucinatory" old
+1972311000006112 1972311000006108 "dementia in alzheimer's dis, atypical or mixed type, other symptoms, predominantly depressive" old
+1972341000006111 1972341000006107 "dementia in alzheimer's dis, atypical or mixed type, other mixed symptoms" old
+1972371000006115 1972371000006104 "dementia in alzheimer's disease, unspecified, without additional symptoms" old
+1972401000006117 1972401000006101 "dementia in alzheimer's disease, unspecified, other symptoms, predominantly delusional" old
+1972451000006118 1972451000006102 "dementia in alzheimer's disease, unspecified, other symptoms, predominantly depressive" old
+1972471000006111 1972471000006107 "dementia in alzheimer's disease, unspecified, other mixed symptoms" old
+1972481000006114 1972481000006105 "vascular dementia of acute onset, without additional symptoms" old
+1972501000006116 1972501000006100 "vascular dementia of acute onset, other symptoms, predominantly delusional" old
+1972571000006110 1972571000006106 "vascular dementia of acute onset, other mixed symptoms" old
+1972661000006119 1972661000006103 "multi-infarct dementia, other symptoms, predominantly depressive" old
+1972681000006112 1972681000006108 "multi-infarct dementia, other mixed symptoms" old
+1972711000006113 1972711000006109 "subcortical vascular dementia, without additional symptoms" old
+1972731000006119 1972731000006103 "subcortical vascular dementia, other symptoms, predominantly delusional" old
+1972751000006114 1972751000006105 "subcortical vascular dementia, other symptoms, predominantly hallucinatory" old
+1972771000006116 1972771000006100 "subcortical vascular dementia, other symptoms, predominantly depressive" old
+1972791000006115 1972791000006104 "subcortical vascular dementia, other mixed symptoms" old
+1972821000006112 1972821000006108 "mixed cortical and subcortical vascular dementia, without additional symptoms" old
+1972831000006110 1972831000006106 "mixed cortical and subcortical vascular dementia, other symptoms, predominantly delusional" old
+1972871000006113 1972871000006109 "mixed cortical and subcortical vascular dementia, other symptoms, predominantly hallucinatory" old
+1972911000006111 1972911000006107 "mixed cortical and subcortical vascular dementia, other symptoms, predominantly depressive" old
+1972931000006117 1972931000006101 "mixed cortical and subcortical vascular dementia, other mixed symptoms" old
+1973221000006118 1973221000006102 "other vascular dementia, without additional symptoms" old
+1973271000006117 1973271000006101 "other vascular dementia, other symptoms, predominantly delusional" old
+1973341000006118 1973341000006102 "other vascular dementia, other symptoms, predominantly hallucinatory" old
+1973381000006112 1973381000006108 "other vascular dementia, other symptoms, predominantly depressive" old
+1973401000006112 1973401000006108 "other vascular dementia, other mixed symptoms" old
+1973461000006113 1973461000006109 "vascular dementia, unspecified, without additional symptoms" old
+1973501000006113 1973501000006109 "vascular dementia, unspecified, other symptoms, predominantly delusional" old
+1973531000006117 1973531000006101 "vascular dementia, unspecified, other symptoms, predominantly hallucinatory" old
+1973551000006112 1973551000006108 "vascular dementia, unspecified, other symptoms, predominantly depressive" old
+1976831000006111 1976831000006107 "vascular dementia, unspecified, other mixed symptoms" old
+198171000006110 65764006 "pseudo - hurler's disease" old
+198381000006110 76670001 "pseudohypertrophic dystrophy" old
+19943011 11538006 quadriplegia old
+19944017 11538006 tetraplegia old
+201751000006110 31216003 "Profound mental retardation with IQ less than 20" old
+206411014 128188000 "cerebral palsy" old
+207847010 129131007 "acute infective polyneuritis" old
+2090010 613003 "Fragile X syndrome" old
+2108221000000110 5217008 "stiff person syndrome" old
+211331000006117 193174005 "postinfectious polyneuritis" old
+2114791000000110 724207001 "Kleefstra syndrome" old
+2122001000000116 813921000000104 "spastic hemiplegic cerebral palsy" old
+21256010 12348006 "presenile dementia" old
+212911000006116 89392001 "Prader - Willi syndrome" old
+212921000006112 89392001 "Prader-Willi Syndrome" old
+215821000000119 86765009 Moron old
+2168441000000115 56989000 "lambert-eaton syndrome" old
+220771000000110 65764006 "pseudo - hurler's disease" old
+221361000006118 302810003 "poliomyelitis & other non-arthropod-borne viral diseases-cns" old
+222121000000113 41040004 "Trisomy 21" old
+223801000000115 192949002 "paraplegia - congenital" old
+22408016 13092008 "pick's disease" old
+2248021000000110 736371006 "dementia care plan" old
+2267591000000110 230313001 neuroferritinopathy old
+2283041000000116 885831000000109 "choreo-athetotic cerebral palsy" old
+2283831000000117 885831000000109 "choreoathetoid cerebral palsy" old
+2290431000000110 700214004 "antipsychotic drug therapy for dementia" old
+2326271000000114 904531000000100 "bilateral spastic cerebral palsy" old
+2345801000000113 956881000000103 "dementia advance care plan declined" old
+2345881000000115 1095121000000102 "dementia advance care plan agreed" old
+2345931000000111 956861000000107 "review of dementia advance care plan" old
+2366171000000112 713060000 "sporadic creutzfeldt-jakob disease" old
+2366181000000114 713060000 "sporadic cjd (creutzfeldt-jakob disease)" old
+2366391000000114 715284000 "dementia leaflet given" old
+2386018 792004 "jakob-creutzfeldt disease" old
+239991000006111 21111006 "Patau's syndrome - trisomy 13" old
+2403101000000116 938551000000108 "dementia medication review" old
+243291000006119 41574007 "paramyotonia congenita (eulenburg's disease)" old
+2439591000000113 956841000000106 "dementia care plan agreed" old
+2439631000000113 956861000000107 "dementia care plan reviewed" old
+2439671000000110 956881000000103 "dementia care plan declined" old
+2439711000000111 956901000000100 "dementia care plan review declined" old
+244311000006117 4223005 "parkinsonism secondary to drugs" old
+2445471000000112 959361000000105 "dementia advance care plan" old
+2445691000000113 959461000000102 "dementia advance care plan review declined" old
+2475876012 230380005 "balo's concentric sclerosis" old
+2475877015 58193001 "ataxic diplegic cerebral palsy" old
+2478440016 412787009 "Ohdo blepharophimosis syndrome" old
+2502971000006115 281004 "dementia associated with alcoholism" old
+2502981000006117 281004 "alcohol-induced persisting dementia" old
+2510951000006114 792004 "creutzfeldt-jakob disease" old
+2510981000006118 792004 "cjd - creutzfeldt-jakob disease" old
+251539016 161415006 "h/o: poliomyelitis" old
+251625013 161465002 "h/o: dementia" old
+2517761000006112 1212005 "childhood type dermatomyositis" old
+2526611000006112 1767005 "fisher's syndrome" old
+2526631000006118 1767005 "miller-fisher variant of guillain-barre syndrome" old
+2543131000006118 2776000 "organic brain syndrome" old
+2543161000006110 2776000 "acute psycho-organic syndrome" old
+2543191000006119 2776000 "acute brain syndrome" old
+2546861000006113 2992000 "pigmentary pallidal degeneration" old
+254829017 163601006 "o/e - hemiplegia" old
+254833012 163604003 "o/e - paraplegia" old
+254834018 163605002 "o/e - quadriplegia" old
+254835017 163606001 "o/e - diplegia" old
+2548475019 416075005 "On learning disability register" old
+254935018 163672003 "o/e - parkinsonian tremor" old
+254939012 163676000 "o/e - hemiplegic posture" old
+254940014 163677009 "o/e - paraplegic in flexion" old
+254941013 163678004 "o/e - paraplegic in extension" old
+254944017 163681009 "o/e -parkinson flexion posture" old
+254950010 163686004 "o/e - ataxic gait" old
+254951014 163686004 "o/e - gait ataxic" old
+255061010 163768005 "o/e - arms ataxic" old
+255062015 163769002 "o/e - legs ataxic" old
+2551451000006119 3298001 "amnesic syndrome" old
+2566251000006117 4223005 "parkinsonism caused by drug" old
+25776014 15182000 "Coffin-Lowry syndrome" old
+2582941000006110 5217008 "stiff-man syndrome" old
+2583601000006114 5262007 "sma - spinal muscular atrophy" old
+2589171000006110 5619004 "Bardet-Biedl syndrome" old
+2597431000006110 6118003 "demyelinating disorders of the central nervous system" old
+2597441000006117 6118003 "demyelinating cns disease" old
+2597451000006115 6118003 "demyelinating disease central nervous system (cns)" old
+2620431000000115 719787003 "shared care prescribing of drugs for dementia" old
+2637771000000114 715317001 "proximal myotonic myopathy" old
+264417019 170529003 "notification of acute polio" old
+26545010 15662003 "senile dementia" old
+2665351000006114 10394003 "friedreich's ataxia" old
+2665371000006116 10394003 "familial ataxia" old
+2674605012 425500002 "secondary progressive multiple sclerosis" old
+2692565012 428700003 "primary progressive multiple sclerosis" old
+2707661000006119 13092008 "pick disease" old
+2707671000006114 13092008 "picks disease" old
+2730161000006118 14535005 "acute nonparalytic poliomyelitis" old
+2743011000000119 1095121000000102 "dementia advance care plan agreed" old
+2748441000006111 15662003 "sd - senile dementia" old
+2771701000006114 17122004 "4p partial monosomy syndrome" old
+27731000006112 93153005 "other limb-girdle muscular dystrophy" old
+280121000006113 163681009 "o/e - parkinson posture" old
+28047015 16576004 "shy-drager syndrome" old
+2824431000006111 20415001 "progressive neuronal degeneration with liver cirrhosis" old
+2835541000006116 21111006 "Complete trisomy 13 syndrome" old
+2838078010 444024002 "multiple system atrophy, cerebellar variant" old
+2841061014 444197004 "multiple system atrophy, parkinson variant" old
+2854601000006117 22255007 "progressive multifocal leukoencephalopathy" old
+2854631000006113 22255007 "multifocal leucoencephalopathy" old
+286395017 186317009 "listerial cerebral arteritis" old
+286639018 186476008 "acute paralytic non-bulbar poliomyelitis" old
+286641017 240460008 "acute paralytic poliomyelitis, unspecified" old
+286642012 186478009 "acute paralytic poliomyelitis, vaccine-associated" old
+286643019 186479001 "acute paralytic poliomyelitis, wild virus, imported" old
+286644013 186480003 "acute paralytic poliomyelitis, wild virus, indigenous" old
+286645014 398102009 "acute poliomyelitis nos" old
+288115019 240460008 "[x]acute paralytic poliomyelitis, other and unspecified" old
+288116018 398102009 "[x]acute poliomyelitis, unspecified" old
+2894411000006110 24700007 "ms - multiple sclerosis" old
+2900005013 448045004 "fragile x associated tremor ataxia syndrome" old
+2900051000006116 25044007 "optic neuromyelitis" old
+2901631000006114 25136009 "broadened gait" old
+2905521000006110 25362006 "phytanic acid storage disease" old
+2905551000006118 25362006 "refsum syndrome" old
+2912671000006115 25792000 "mitochondrial ocular myopathy" old
+2931231000006118 26929004 "ad - alzheimer's disease" old
+2931241000006111 26929004 "alzheimer disease" old
+2931251000006113 26929004 "alzheimer dementia" old
+293326016 190794006 "gaucher's disease" old
+293544011 190915002 coproporphyria old
+293813012 50967008 "[x]other gangliosidosis" old
+294635013 191449005 "uncomplicated senile dementia" old
+294637017 191451009 "uncomplicated presenile dementia" old
+294638010 191452002 "presenile dementia with delirium" old
+294641018 191454001 "presenile dementia with paranoia" old
+294642013 191455000 "presenile dementia with depression" old
+294643015 12348006 "presenile dementia nos" old
+294644014 191457008 "senile dementia with depressive or paranoid features" old
+294645010 191458003 "senile dementia with paranoia" old
+294646011 191459006 "senile dementia with depression" old
+294647019 191457008 "senile dementia with depressive or paranoid features nos" old
+294648012 191461002 "senile dementia with delirium" old
+294652012 191463004 "uncomplicated arteriosclerotic dementia" old
+294653019 191464005 "arteriosclerotic dementia with delirium" old
+294654013 191465006 "arteriosclerotic dementia with paranoia" old
+294655014 191466007 "arteriosclerotic dementia with depression" old
+294656010 56267009 "arteriosclerotic dementia nos" old
+294660013 268612007 "senile or presenile psychoses nos" old
+294668018 191475009 "chronic alcoholic brain syndrome" old
+294688019 191493005 "drug-induced dementia" old
+294704013 2776000 "acute confusional state nos" old
+294718018 191519005 "dementia in conditions ec" old
+2949121000006114 27982003 "brown-sÃƒÂƒÃ‚Â©quard syndrome" old
+295661017 110359009 "Other specified mental retardation" old
+295662012 110359009 "Other specified mental retardation NOS" old
+295664013 110359009 "Mental retardation NOS" old
+295668011 26929004 "[x]dementia in alzheimer's disease" old
+295671015 26929004 "[x]dementia in alzheimer's dis, atypical or mixed type" old
+295672010 26929004 "[x]dementia in alzheimer's disease, unspecified" old
+295680015 429998004 "[x]other vascular dementia" old
+295681016 429998004 "[x]vascular dementia, unspecified" old
+295684012 191519005 "[x]dementia in other diseases classified elsewhere" old
+295685013 21921000119103 "[x]dementia in pick's disease" old
+295686014 429458009 "[x]dementia in creutzfeldt-jakob disease" old
+295687017 442344002 "[x]dementia in huntington's disease" old
+295688010 425390006 "[x]dementia in parkinson's disease" old
+295690011 191519005 "[x]dementia in other specified diseases classif elsewhere" old
+295713019 2776000 "[x]delirium not superimposed on dementia, so described" old
+295714013 2776000 "[x]delirium superimposed on dementia" old
+295718011 2776000 "[x]delirium, unspecified" old
+296557014 86765009 "[X]Mild mental retardation, other impairments of behaviour" old
+296565012 61152003 "[X]Mod retard oth behav impair" old
+296574014 40700009 "[X]Severe mental retardation, other impairments of behaviour" old
+296586012 110359009 "[X]Other mental retardation" old
+296592018 110359009 "[X]Other mental retardation, other impairments of behaviour" old
+296678017 35919005 "[X]Other pervasive developmental disorders" old
+296679013 35919005 "[X]Pervasive developmental disorder, unspecified" old
+296838010 192685000 "subacute sclerosing panencephalitis" old
+296840017 192685000 "dawson's inclusion body encephalitis" old
+296841018 192686004 "poliomyelitis encephalitis" old
+296884017 192718002 "post polio vaccination encephalitis" old
+296958010 2584003 "cerebral degenerations usually manifest in childhood" old
+296959019 192781003 leucodystrophy old
+296966018 192782005 "krabbe's disease" old
+296982017 192781003 "leucodystrophy nos" old
+296987011 192788009 "retinal dystrophy in cerebroretinal lipidosis" old
+296988018 192794001 "cerebral lipidoses nos" old
+296990017 192791009 "cerebral degeneration in gaucher's disease" old
+296991018 192792002 "cerebral degeneration in niemann-pick disease" old
+296992013 192794001 "cerebral degeneration in lipidosis nos" old
+296993015 192794001 "cerebral degeneration in diseases ec" old
+296994014 192795000 "cerebral degeneration in hunter's disease" old
+296995010 192796004 "cerebral degeneration in mucopolysaccharidoses" old
+296996011 192794001 "cerebral degeneration in disease nos" old
+296997019 2584003 "other cerebral degenerations in childhood" old
+296998012 2584003 "other cerebral degenerations in childhood nos" old
+296999016 2584003 "childhood cerebral degenerations nos" old
+297000018 52522001 "other cerebral degenerations" old
+297011014 192811002 "alcoholic encephalopathy" old
+297012019 192812009 "cerebral degeneration due to beriberi" old
+297013012 192813004 "cerebral degeneration due to cerebrovascular disease" old
+297014018 192814005 "cerebral degeneration due to congenital hydrocephalus" old
+297015017 192815006 "cerebral degeneration due to neoplastic disease" old
+297018015 192817003 "cerebral degeneration due to vitamin b12 deficiency" old
+297022013 192794001 "cerebral degeneration other disease nos" old
+297025010 418143002 "other cerebral degeneration nos" old
+297037012 49049000 "parkinson's disease nos" old
+297041011 230226000 "other basal ganglia degenerative diseases" old
+297043014 718685006 "parkinsonism with orthostatic hypotension" old
+297045019 230226000 "other basal ganglia degenerative disease nos" old
+297107018 73495003 "dyssynergia cerebellaris myoclonica" old
+297108011 23732000 "primary cerebellar degeneration nos" old
+297112017 192874000 "cerebellar ataxia in diseases ec" old
+297117011 192877007 "cerebellar ataxia due to neoplasia" old
+297118018 192874000 "cerebellar ataxia in disease nos" old
+297120015 91502009 "other spinocerebellar diseases" old
+297122011 91502009 "other spinocerebellar disease nos" old
+297123018 91502009 "spinocerebellar disease nos" old
+297125013 5262007 "unspecified spinal muscular atrophy" old
+297127017 5262007 "spinal muscular atrophy nos" old
+297130012 37340000 "motor neurone disease nos" old
+297131011 85672005 "other anterior horn cell disease" old
+297132016 85672005 "anterior horn cell disease nos" old
+297177019 192927008 "multiple sclerosis of the spinal cord" old
+297179016 192928003 "generalised multiple sclerosis" old
+297180018 192929006 "exacerbation of multiple sclerosis" old
+297181019 24700007 "multiple sclerosis nos" old
+297182014 6118003 "other central nervous system demyelinating diseases" old
+297190014 6118003 "other specified central nervous system demyelinating disease" old
+297195016 6118003 "other specified central nervous system demyelination nos" old
+297196015 6118003 "central nervous system demyelination nos" old
+297210016 50582007 "hemiplegia nos" old
+297221013 192949002 "congenital paraplegia" old
+297223011 58193001 "congenital diplegia nos" old
+297232013 1593000 "infantile hemiplegia nos" old
+297233015 128188000 "other congenital cerebral palsy" old
+297234014 278512001 "ataxic infantile cerebral palsy" old
+297238012 128188000 "other infantile cerebral palsy nos" old
+297239016 128188000 "congenital cerebral palsy nos" old
+297241015 192964002 "flaccid tetraplegia" old
+297242010 192965001 "spastic tetraplegia" old
+297243017 192966000 "flaccid paraplegia" old
+297244011 192967009 "spastic paraplegia" old
+297522019 398100001 "peroneal muscular atrophy nos" old
+297525017 193165008 "neuropathy in association with hereditary ataxia" old
+297539017 129131007 "acute infective polyneuritis nos" old
+2975601000006111 29570005 "leigh syndrome" old
+297564019 129616004 "polyneuropathy in porphyria" old
+297581011 193207007 "juvenile or adult myasthenia gravis" old
+297582016 91637004 "myasthenia gravis nos" old
+297583014 193209005 "myasthenic syndrome due to disease ec" old
+297584015 193209005 "myasthenic syndrome due to other malignancy" old
+297588017 193212008 "myasthenic syndrome due to hypothyroidism" old
+297589013 193213003 "myasthenic syndrome due to pernicious anaemia" old
+297591017 193214009 "myasthenic syndrome due to thyrotoxicosis" old
+297592012 193209005 "myasthenic syndrome due to disease nos" old
+297593019 193216006 "congenital and developmental myasthenia" old
+297601018 128213006 "myoneural disorder nos" old
+297602013 75047002 "muscular dystrophies and other myopathies" old
+297605010 193222002 "benign congenital myopathy" old
+297607019 73297009 "congenital hereditary muscular dystrophy nos" old
+297608012 193225000 "hereditary progressive muscular dystrophy" old
+297610014 193227008 "pelvic muscular dystrophy" old
+297623019 73297009 "hereditary progressive muscular dystrophy nos" old
+297625014 193238008 "infantile myotonia" old
+297626010 193237003 "other specified myotonic disorder" old
+297627018 193237003 "myotonic disorder nos" old
+297635015 57958006 "myopathy due to endocrine disease ec" old
+297636019 57958006 "myopathy due to endocrine disease nos" old
+297637011 193246009 "symptomatic inflammatory myopathy in disease ec" old
+297639014 193248005 "myopathy due to disseminated lupus erythematosus" old
+297640011 193249002 "myopathy due to polyarteritis nodosa" old
+297641010 193250002 "myopathy due to rheumatoid arthritis" old
+297643013 193251003 "myopathy due to sarcoidosis" old
+297644019 193252005 "myopathy due to scleroderma" old
+297645018 193253000 "myopathy due to sjogren's disease" old
+297646017 60738003 "symptomatic inflammatory myopathy in disease nos" old
+297647014 193255007 "proximal myopathy" old
+297654015 75047002 "other myopathies and muscular dystrophies" old
+297655019 193261005 "myopathy or muscular dystrophy nos" old
+297751000006119 205824006 "Noonan's syndrome" old
+299241000000110 198491000000106 "multiple sclerosis review" old
+299303019 91502009 "[x]other hereditary ataxias" old
+299304013 5262007 "[x]other inherited spinal muscular atrophy" old
+299305014 5262007 "[x]other spinal muscular atrophies and related syndromes" old
+299306010 77659000 "[x]paraneoplastic neuromyopathy and neuropathy" old
+299312017 4223005 "[x]other drug-induced secondary parkinsonism" old
+299313010 230292008 "[x]other secondary parkinsonism" old
+299314016 49049000 "[x]parkinsonism in diseases classified elsewhere" old
+299321016 230292008 "[x]secondary parkinsonism, unspecified" old
+299323018 230292008 "[x]secondary parkinsonism due to other external agents" old
+299325013 26929004 "[x]other alzheimer's disease" old
+299329019 6118003 "[x]demyelinating diseases of the central nervous system" old
+299330012 6118003 "[x]other specified acute disseminated demyelination" old
+299332016 6118003 "[x]acute disseminated demyelination, unspecified" old
+299377019 128213006 "[x]diseases of myoneural junction and muscle" old
+299378012 257277002 "[x]other specified myoneural disorders" old
+299379016 75047002 "[x]other primary disorders of muscles" old
+299380018 129565002 "[x]other specified myopathies" old
+299388013 75047002 "[x]myopathy in endocrine diseases classified elsewhere" old
+299389017 26111005 "[x]myopathy in metabolic diseases classified elsewhere" old
+299390014 75047002 "[x]myopathy in other diseases classified elsewhere" old
+299391013 16851005 "[x]mitochondrial myopathy, not elsewhere classified" old
+299392018 128496001 "[x]inflammatory myopathy, not elsewhere classified" old
+299393011 408371000000100 "[x]cerebral palsy and other paralytic syndromes" old
+299394017 128188000 "[x]other infantile cerebral palsy" old
+299641000000112 80098002 "[x]lewy body dementia" old
+300141000000119 811881000000109 "multiple sclerosis care plan agreed" old
+3001451000006118 31097004 "post poliomyelitis syndrome" old
+3003301000006113 31216003 "Profound mental handicap" old
+3003361000006114 31216003 "Profound learning disability" old
+300389010 713082007 "dissection of cerebral arteries, nonruptured" old
+300945017 28366008 "[x]cerebral arteritis in infectious and parasitic diseases" old
+301341000006119 110270004 "[d]post polio exhaustion" old
+301719013 196136009 "lung disease with polymyositis" old
+302051000000118 422437002 "Lujan-Fryns syndrome" old
+3028151000006111 32798002 parkinsonism old
+3028161000006113 32798002 "disorders presenting primarily with parkinsonism" old
+3051551000006111 34253008 "myopathy in addison's disease" old
+3101701000006117 37340000 "motor neuron disease" old
+3101721000006110 37340000 "mnd - motor neurone disease" old
+311610013 75047002 "other specific muscle disorder" old
+311617011 75047002 "other specific muscle disorder nos" old
+311933012 203284001 "osteopathy from poliomyelitis" old
+311934018 203284001 "poliomyelitis osteopathy of unspecified site" old
+311935017 203286004 "poliomyelitis osteopathy of the shoulder region" old
+311936016 203287008 "poliomyelitis osteopathy of the upper arm" old
+311937013 203288003 "poliomyelitis osteopathy of the forearm" old
+311938015 203289006 "poliomyelitis osteopathy of the hand" old
+311939011 203290002 "poliomyelitis osteopathy of the pelvic region and thigh" old
+311940013 203291003 "poliomyelitis osteopathy of the lower leg" old
+311941012 203292005 "poliomyelitis osteopathy of the ankle and foot" old
+311942017 203284001 "poliomyelitis osteopathy of other specified sites" old
+311943010 203294006 "poliomyelitis osteopathy of multiple sites" old
+311944016 203284001 "poliomyelitis osteopathy nos" old
+312580013 396230008 "[x]other dermatomyositis" old
+312591018 396230008 "[x]dermatopolymyositis, unspecified" old
+312638019 75047002 "[x]other specified disorders of muscle" old
+3142331000006112 39912006 "hsp - hereditary spastic paraplegia" old
+3142511000006112 39925003 "juvenile myopathy, encephalopathy, lactic acidosis and stroke" old
+3149211000006118 40354009 "De Lange syndrome" old
+315486012 205720009 "Fragile X chromosome" old
+3155151000006112 40700009 "Severe learning disability" old
+3155171000006119 40700009 "Severe mental handicap" old
+315625018 205824006 "Noonan's syndrome" old
+315671000000110 205631000000104 "multiple sclerosis multidisciplinary review" old
+3159741000006112 40956001 "guillain-barrÃƒÂƒÃ‚Â© syndrome" old
+3159821000006112 40956001 "acute post-infective radiculoneuropathy" old
+3159831000006110 40956001 "acute inflammatory neuropathy" old
+3159841000006117 40956001 "guillain barre syndrome" old
+3161031000006112 41040004 "Complete trisomy 21 syndrome" old
+3161041000006119 41040004 "Down syndrome" old
+3161051000006117 41040004 "T21 - Trisomy 21" old
+3161061000006115 41040004 "Downs syndrome" old
+317120013 25136009 "[d]ataxic gait" old
+317127011 20262006 "[d]ataxia nos" old
+317651000000113 206421000000109 "paroxysmal non-kinesigenic dyskinesia" old
+3195451000006114 43152001 "central core myopathy" old
+3240651000006113 45864009 "age-related degeneration of brain" old
+3247231000006116 46252003 "progressive external ophthalmoplegia" old
+3247271000006118 46252003 "cpeo - chronic progressive external ophthalmoplegia" old
+3288331000006116 48721008 "quadriplegic cerebral palsy" old
+3293631000006118 49049000 "idiopathic parkinson's disease" old
+3293641000006111 49049000 "parkinson disease" old
+3293651000006113 49049000 "pd - parkinson's disease" old
+3293661000006110 49049000 "parkinsons disease" old
+3293671000006115 49049000 "primary parkinsonism" old
+3293681000006117 49049000 "idiopathic parkinsonism" old
+3334491000006116 51500006 "Complete trisomy 18 syndrome" old
+3334501000006112 51500006 "Edwards syndrome" old
+3350441000006115 52448006 "organic dementia" old
+33622011 19972008 "postencephalitic parkinsonism" old
+3380781000006113 54280009 "kugelberg-welander disease" old
+3380841000006114 54280009 "spinal muscular atrophy type iii" old
+3381201000006115 54304004 "bulbar palsy" old
+3414231000006117 56267009 "mid - multi-infarct dementia" old
+3414251000006112 56267009 "vad - vascular dementia" old
+3414261000006114 56267009 "multi infarct dementia" old
+3416421000006111 56409008 "monoplegic cerebral palsy" old
+3426051000006115 56989000 "myasthenic syndrome" old
+3426061000006118 56989000 "lambert-eaton myasthenic syndrome" old
+3426071000006113 56989000 "lems - lambert-eaton myasthenic syndrome" old
+3441181000006115 57938005 "congenital myotonia, autosomal dominant form" old
+3441201000006119 57938005 "thomsen's disease" old
+3441211000006116 57938005 "thomsen myotonia congenita" old
+3441481000006110 57958006 "endocrine myopathy" old
+3445431000006112 58193001 "diplegic cerebral palsy" old
+3445451000006117 58193001 "spastic diplegic cerebral palsy" old
+3446901000006115 58275005 "variegate porphyria" old
+345037013 230229007 "early onset cerebellar ataxia with hypogonadism" old
+345068012 230253001 "kennedy syndrome" old
+345092016 230273006 "frontotemporal degeneration" old
+345121017 230296006 "vascular parkinsonism" old
+345122012 230297002 "multiple system atrophy" old
+345221014 230379007 "subacute necrotizing myelitis" old
+345223012 230380005 "concentric sclerosis" old
+3454551000006117 58756001 "huntington chorea" old
+345594014 230657007 "axonal sensorimotor neuropathy" old
+345701012 230724001 "cerebral amyloid angiopathy" old
+345771011 128188000 "infantile cerebral palsy" old
+345773014 230773005 "spastic cerebral palsy" old
+345780011 230780007 "dyskinetic cerebral palsy" old
+346897015 231438001 "presbyophrenic psychosis" old
+346929012 281004 "alcoholic dementia nos" old
+348287011 110270004 "late effects of acute poliomyelitis" old
+3484041000006119 60576007 "neuromyelopathy due to vitamin b12 deficiency" old
+3484051000006117 60576007 "sacd - subacute combined degeneration" old
+3493641000006112 61152003 "Moderate mental handicap" old
+3493681000006118 61152003 "Moderate learning disability" old
+3501741000006110 61663001 "batten-mayou syndrome" old
+3501751000006112 61663001 "amaurotic idiocy juvenile type" old
+35440018 21086008 "cockayne syndrome" old
+3547281000006113 64383006 "werdnig-hoffmann disease" old
+3547321000006119 64383006 "spinal muscular atrophy type i" old
+3562061000006117 65327002 "mucopolysaccharidosis, mps-i-h" old
+3562141000006117 65327002 "mucopolysaccharidosis type i-h" old
+356811012 14210003 "lipofuscinosis nec" old
+35741000006114 52522001 "other cerebral degeneration" old
+359081000006118 12348006 "[x] presenile dementia nos" old
+359091000006115 268612007 "[x] presenile psychosis nos" old
+359101000006114 279982005 "[x] primary degenerative dementia nos" old
+359141000006111 15662003 "[x] senile dementia nos" old
+359151000006113 191457008 "[x] senile dementia, depressed or paranoid type" old
+359161000006110 268612007 "[x] senile psychosis nos" old
+359241000006119 52448006 "[x] unspecified dementia" old
+359459016 239901009 "dermatopolymyositis in neoplastic disease" old
+359673017 240072005 "hauptmann-thannhauser muscular dystrophy" old
+359699012 82732003 "familial hypokalaemic periodic paralysis" old
+359712012 240101000 "drug-induced myopathy" old
+3601741000006116 67747009 "ocular myopathy" old
+3613541000006112 68437005 "thyrotoxic myopathy" old
+3614661000006114 68504005 "ataxia-telangiectasia syndrome" old
+3614671000006119 68504005 "louis-bar syndrome" old
+3616531000006110 68618008 "Rett's disorder" old
+3616591000006114 68618008 "Retts syndrome" old
+362201000006116 2776000 "[x]acute / subacute brain syndrome" old
+362231000006112 2776000 "[x]acute / subacute organic reaction" old
+362941000006113 281004 "[x]alcoholic dementia nos" old
+36300015 21634003 "Borjeson-Forssman-Lehmann syndrome" old
+363021000006113 26929004 "[x]alzheimer's dementia unspec" old
+363031000006111 416975007 "[x]alzheimer's disease type 1" old
+363041000006118 416780008 "[x]alzheimer's disease type 2" old
+363791000006112 56267009 "[x]arteriosclerotic dementia" old
+3640931000006110 70173007 "5p partial monosomy syndrome" old
+3671071000006115 71985006 "myopathy associated with malignant disease" old
+3691961000006117 73297009 "progressive muscular dystrophy" old
+370681000006116 28366008 "[x]cerebral arteritis in other diseases ce" old
+370961000006119 191475009 "[x]chronic alcoholic brain syndrome" old
+3720541000006119 75072002 "nemaline myopathy" old
+37365019 22255007 "progressive multifocal leukoencephalopathy" old
+3746961000006114 76670001 "dmd - duchenne muscular dystrophy" old
+3750051000006112 76880004 "Angelman syndrome" old
+376431000006118 2776000 "[x]delirium of mixed origin" old
+376531000006119 416780008 "[x]dementia in alzheimer's disease with early onset" old
+376541000006112 416975007 "[x]dementia in alzheimer's disease with late onset" old
+376571000006116 421529006 "[x]dementia in human immunodef virus [hiv] disease" old
+376631000006115 71961003 "[x]dementia infantalis" old
+376791000006111 239901009 "[x]dermato(poly)myositis in neoplastic disease ce" old
+3768201000006114 77956009 "steinert myotonic dystrophy syndrome" old
+3768221000006116 77956009 "dystrophia myotonica" old
+3768251000006113 77956009 "myotonia dystrophica" old
+378493013 41040004 "Down's syndrome NOS" old
+378494019 254264002 "Partial trisomy 21 in Down's syndrome" old
+378496017 51500006 "Edward's syndrome NOS" old
+378499012 21111006 "Patau's syndrome NOS" old
+378500015 254268004 "Partial trisomy 13 in Patau's syndrome" old
+3802621000006119 80098002 "lewy body variant of alzheimer's disease" old
+3802641000006114 80098002 "lbd - lewy body disease" old
+3802651000006111 80098002 "dementia of the lewy body type" old
+3802671000006118 80098002 "cortical lewy body disease" old
+383065014 257277002 "myoneural disorders" old
+3845841000006114 82725007 "fibrodysplasia ossificans progressiva" old
+3845851000006111 82725007 "fop - fibrodysplasia ossificans progressiva" old
+3846041000006111 82732003 "hypokalaemic periodic paralysis" old
+386751000006111 86765009 [X]Feeble-mindedness old
+3889791000006116 85505000 "adult spinal muscular atrophy" old
+3889821000006113 85505000 "adult onset spinal muscular atrophy" old
+3898641000006114 86044005 "bulbar motor neuron disease" old
+3898661000006113 86044005 "als - amyotrophic lateral sclerosis" old
+3910901000006110 86765009 "Mild mental handicap" old
+3910931000006119 86765009 "Mild learning disability, intelligence quotient in range 50-70" old
+3910951000006114 86765009 "Mild learning disability" old
+3927641000006114 87844004 "hypothyroid myopathy" old
+3927661000006113 87844004 "myxoedema myopathy" old
+3931651000006116 88092000 "muscular atrophy" old
+3945261000006119 88923002 "pma - progressive muscular atrophy" old
+394691000006116 3298001 "[x]korsakov's psychosis, nonalcoholic" old
+395051000006119 110359009 "[X]Learn acquisition disab NOS" old
+395061000006117 1855002 "[X]Learning disability NOS" old
+3964591000006117 90099008 "subcortical leucoencephalopathy" old
+3964651000006112 90099008 "subcortical arteriosclerotic encephalopathy" old
+3964661000006114 90099008 "subcortical atherosclerotic dementia" old
+3964671000006119 90099008 "chronic progressive subcortical encephalopathy" old
+398201000006115 110359009 "[X]Mental deficiency NOS" old
+398231000006111 110359009 "[X]Mental retardation" old
+398241000006118 231536004 "[X]Mental retardation with autistic features" old
+398251000006116 110359009 "[X]Mental subnormality NOS" old
+398381000006119 86765009 "[X]Mild mental retardation" old
+398391000006116 86765009 "[X]Mild mental retardation without mention impairment behav" old
+398411000006116 86765009 "[X]Mild mental subnormality" old
+39846012 23732000 "primary cerebellar degeneration" old
+398571000006112 230287006 "[x]mixed cortical and subcortical vascular dementia" old
+398651000006118 86765009 "[X]Mld mental retard sig impairment behav req attent/treatmt" old
+398661000006116 86765009 "[X]Mld mental retard with statement no or min impairm behav" old
+398761000006113 61152003 "[X]Mod mental retard sig impairment behav req attent/treatmt" old
+398771000006118 61152003 "[X]Mod mental retard with statement no or min impairm behav" old
+398781000006115 61152003 "[X]Mod mental retardation without mention impairment behav" old
+398811000006118 61152003 "[X]Moderate mental retardation" old
+398821000006114 61152003 "[X]Moderate mental subnormality" old
+3988991000006115 91637004 "mg - myasthenia gravis" old
+399031000006111 56267009 "[x]multi-infarct dementia" old
+399191000006111 91637004 "[x]myasthenic syndromes in endocrine diseases ce" old
+399201000006114 91637004 "[x]myasthenic syndromes/other diseases classified elsewhere" old
+399371000006112 75047002 "[x]myopathy/infectious+parasitic diseases ce" old
+399393010 418143002 "cerebral degeneration nos" old
+399400019 85102008 "cerebellar ataxia nos" old
+399401000006110 75047002 "[x]myositis in protozoal and parasitic infections ce" old
+399420018 128213006 "other specific myoneural disorder" old
+399421019 73297009 "other specified hereditary progressive muscular dystrophy" old
+399422014 267607008 "familial periodic paralysis" old
+399436016 14210003 "lipofuscinosis nos" old
+399481000000113 1018591000000102 "prion protein markers for creutzfeldt-jakob disease" old
+40055016 23849003 "sandhoff disease" old
+4015801000006118 93153005 "limb-girdle muscular dystrophy" old
+401757012 268612007 "senile and presenile organic psychotic conditions" old
+401759010 268612007 "other senile and presenile organic psychoses" old
+401760017 281004 "other alcoholic dementia" old
+401831017 2776000 "[x]other delirium" old
+401902015 110359009 "[X]Unspecified mental retardation" old
+402512016 268964003 "o/e-festination-parkinson gait" old
+402513014 268964003 "o/e - festination" old
+402514015 268964003 "o/e - parkinson gait" old
+403921000006119 3298001 "[x]organic amnesic synd not induced alc/oth psychoact subs" old
+404851000006117 110359009 "[X]Oth mental retard sig impairment behav req attent/treatmt" old
+404861000006115 110359009 "[X]Oth mental retard with statement no or min impairm behav" old
+408401000000119 249181000000100 "dementia annual review" old
+409341000006112 75047002 "[x]other disorders of muscle in diseases ce" old
+411453017 128188000 "congenital cerebral palsy" old
+411454011 230773005 "congenital spastic cerebral palsy" old
+411455012 275468009 "congenital quadriplegia" old
+411456013 58193001 "congenital diplegia" old
+411791000006118 110359009 "[X]Other mental retardation without mention impairment behav" old
+411822012 275858008 "o/e - ataxia" old
+412051000006115 91637004 "[x]other myasthenic syndromes in neoplastic disease ce" old
+413177014 276854003 "Educationally subnormal" old
+41398015 24700007 "multiple sclerosis" old
+414541000006119 943181000000103 "[x]other specified degenerative diseases/the basal ganglia" old
+414561000006115 6118003 "[x]other specified demyelinating diseases/the cns" old
+415146010 278284007 "right hemiplegia" old
+415147018 278285008 "left hemiplegia" old
+415873013 278849000 "cerebral atrophy" old
+417681000006116 35919005 "[X]Overactive disorder assoc mental retard/stereotype movts" old
+4177151000006119 110270004 "late effects of poliomyelitis" old
+4177161000006117 110270004 "sequelae of poliomyelitis" old
+41961013 25044007 "neuromyelitis optica" old
+41962018 25044007 "devic's disease" old
+4196391000006115 111499002 "dÃƒÂƒÃ‚Â©jÃƒÂƒÃ‚Â©rine-sottas disease" old
+4196471000006112 111499002 "hypertrophic hereditary neuropathy" old
+4196661000006115 111508004 "benign scapuloperoneal muscular dystrophy with early contractures" old
+420581000006111 35919005 "[X]Pervasive developmental disorders" old
+422941000006114 77659000 "[x]polyneuropathy in neoplastic disease ce" old
+423221000006117 56267009 "[x]predominantly cortical dementia" old
+423351000006115 416780008 "[x]presenile dementia,alzheimer's type" old
+423361000006118 31216003 "[X]Prfnd mental retardation without mention impairment behav" old
+423381000006111 416975007 "[x]primary degen dementia of alzheimer's type, senile onset" old
+423391000006114 416780008 "[x]primary degen dementia, alzheimer's type, presenile onset" old
+423481000006119 31216003 "[X]Profound ment retard sig impairmnt behav req attent/treat" old
+423491000006116 31216003 "[X]Profound ment retrd wth statement no or min impairm behav" old
+423501000006112 31216003 "[X]Profound mental retardation" old
+423511000006110 31216003 "[X]Profound mental retardation, other impairments of behavr" old
+423521000006119 31216003 "[X]Profound mental subnormality" old
+424971000006111 68618008 "[X]Rett's syndrome" old
+42524012 25362006 "refsum's disease" old
+425901000006116 416975007 "[x]senile dementia,alzheimer's type" old
+426301000006114 110270004 "[x]sequelae of poliomyelitis" old
+426521000006114 40700009 "[X]Sev mental retard sig impairment behav req attent/treatmt" old
+426531000006112 40700009 "[X]Sev mental retard with statement no or min impairm behav" old
+426541000006119 40700009 "[X]Sev mental retardation without mention impairment behav" old
+426591000006111 40700009 "[X]Severe mental retardation" old
+426611000006117 40700009 "[X]Severe mental subnormality" old
+428171000006118 60576007 "[x]subacute combined degeneration/spinal cord in diseases ce" old
+428201000006119 230286002 "[x]subcortical vascular dementia" old
+428581000006114 230226000 "[x]systemic atrophies primarily affecting the cns" old
+428601000006116 230226000 "[x]systemic atrophy affecting the cns in other diseases ce" old
+430061000006113 110359009 "[X]Unsp mental retard with statement no or min impairm behav" old
+430071000006118 110359009 "[X]Unsp mental retardation without mention impairment behav" old
+430081000006115 110359009 "[X]Unsp mentl retard sig impairment behav req attent/treatmt" old
+431231000006115 110359009 "[X]Unspecified mental retardatn, other impairments of behav" old
+431681000006117 429998004 "[x]vascular dementia" old
+431691000006119 230285003 "[x]vascular dementia of acute onset" old
+4405181000006112 128188000 "cp - cerebral palsy" old
+4405191000006110 128188000 "cerebral palsy (cp)" old
+4410181000006116 128496001 "inflammatory myopathy" old
+448235011 305719002 neuromyotonia old
+45046017 26929004 "alzheimer's disease" old
+450830018 45853006 "roussy-levy syndrome" old
+451123015 307756005 "cerebral palsy, not congenital or infantile, acute" old
+4539231000006115 161415006 "history of poliomyelitis" old
+4539871000006116 161465002 "history of dementia" old
+456401000006118 6118003 "acute disseminated demyelination, unspecified" old
+47484015 28366008 "cerebral arteritis" old
+4759751000006118 190794006 "gaucher's disease" old
+4759821000006115 190794006 glucocerebrosidosis old
+4763081000006118 191461002 "senile delirium" old
+476701000006114 19303008 "alcoholic myopathy" old
+4768661000006111 192781003 leukodystrophy old
+4768671000006116 192782005 "galactosylceramide beta-galactosidase deficiency" old
+4768731000006111 192782005 "krabbe disease" old
+4768761000006119 192787004 "b variant hexosaminidase a deficiency" old
+4768951000006118 192816007 "myxoedema encephalopathy" old
+4768981000006114 192818008 "cerebral degeneration due to creutzfeldt-jakob disease" old
+4769111000006114 192877007 "paraneoplastic cerebellar degeneration" old
+4769281000006110 192926004 "multiple sclerosis of the brainstem" old
+4769291000006113 192926004 "brain stem multiple sclerosis" old
+4769321000006116 192928003 "generalized multiple sclerosis" old
+4769391000006119 192958009 "hypotonic cerebral palsy" old
+4769421000006110 192965001 "spastic quadriplegia" old
+4770411000006116 193174005 "post-infectious polyneuritis" old
+4770841000006119 193230001 "distal muscular dystrophy with juvenile onset" old
+4770871000006110 193246009 "symptomatic inflammatory myopathy associated with another disorder" old
+4770891000006111 193247000 "amyloid myopathy" old
+4770931000006119 193251003 "sarcoid myopathy" old
+4770951000006114 193252005 "myopathy due to systemic sclerosis" old
+4770971000006116 193253000 "myopathy due to sjÃƒÂƒÃ‚Â¶gren's disease" old
+478046010 361272001 "cerebellar ataxia due to alcoholism" old
+478396017 1767005 "miller-fisher syndrome" old
+47937012 28634005 "cerebral ataxia" old
+481281019 22255007 "progressive multifocal leucoencephalopathy" old
+4830941000006112 205615000 "Trisomy 21- meiotic nondisjunction" old
+4832001000006110 205824006 "Noonan syndrome" old
+483651010 2776000 "acute confusional state" old
+48512013 28978003 "progressive supranuclear ophthalmoplegia" old
+48513015 28978003 "progressive supranuclear palsy" old
+48515010 28978003 "steele-richardson-olszewski syndrome" old
+486177011 26609002 "neuralgic amyotrophy" old
+486695013 37340000 "motor neurone disease" old
+494103012 714279000 "tropical spastic paraplegia" old
+49474011 29570005 "leigh's disease" old
+49542018 29618004 "striatonigral degeneration" old
+496154014 316841006 "tabes dorsalis - neurosyphilis" old
+496159016 316841006 "syphilitic posterior spinal sclerosis" old
+496911000006118 68504005 ataxia-telangiectasia old
+497021000006113 75019001 "athetoid cerebral palsy" old
+497559016 56267009 "arteriosclerotic dementia" old
+498020017 57938005 "thomsen's disease" old
+498788015 60576007 "subacute combined degeneration" old
+499491010 63135006 "oppenheim's amyotonia" old
+499946014 416780008 "alzheimer's disease with early onset" old
+499948010 64764001 "acute paralytic bulbar poliomyelitis" old
+500317011 416975007 "alzheimer's disease with late onset" old
+5005041000006118 230226000 "system disorder of the nervous system" old
+5005361000006117 230253001 "x-linked bulbospinal atrophy" old
+5005661000006113 230273006 "lobar atrophy" old
+5005931000006110 230292008 "secondary parkinson disease" old
+5005991000006114 230297002 "msa - multiple system atrophy" old
+5006171000006115 230313001 "autosomal dominant late onset basal ganglia degeneration" old
+5007011000006110 230380005 "balo concentric sclerosis" old
+5007921000006115 230438007 "landau-kleffner syndrome" old
+5011691000006117 230724001 "caa - cerebral amyloid angiopathy" old
+5012331000006117 230773005 "congenital spastic paralysis" old
+504081000006111 61663001 "batten's disease of retina" old
+507246016 86765009 "Mild mental retardation, IQ in range 50-70" old
+5141031000006112 239901009 "dermatomyositis with malignant disease" old
+52052015 31097004 "postpolio syndrome" old
+52463013 31384009 polymyositis old
+5381381000006111 257277002 "neuromuscular disorder" old
+538601000006110 302213007 "carotico-cavernous sinus fistula" old
+53891000006113 17122004 "Wolff - Hirschorn syndrome" old
+542301000006117 192876003 "cerebellar ataxia due to myxoedema" old
+542611000006114 192811002 "cerebral degeneration due to alcoholism" old
+542651000006110 192818008 "cerebral degeneration due to jakob - creutzfeldt disease" old
+542661000006112 192819000 "cerebral degeneration due to multifocal leucoencephalopathy" old
+542671000006117 192816007 "cerebral degeneration due to myxoedema" old
+542741000006119 420146005 "cerebral degeneration in lipidoses ec" old
+542781000006113 192794001 "cerebral degeneration in other disease ec" old
+542991000006113 14210003 "cerebral lipidoses" old
+543071000006115 230773005 "cerebral palsy with spastic diplegia" old
+55351000006111 230253001 "x-linked bulbo-spinal atrophy" old
+55426011 33209009 "idiopathic progressive polyneuropathy" old
+557191000000119 703535000 "Mowat-Wilson syndrome" old
+5611491000006112 278285008 "lt - left hemiplegia" old
+5614151000006112 278509004 "congenital non-progressive ataxia" old
+5614181000006116 278512001 "ataxic cerebral palsy" old
+571541000006116 21086008 "cockayne's syndrome" old
+584031000006114 278509004 "congenital nonprogressive ataxia" old
+5904251000006117 302213007 "carotid cavernous fistula" old
+5904271000006110 302213007 "ccf - carotid cavernous fistula" old
+59911000006112 64383006 "werdnig - hoffmann disease" old
+600811000006111 70173007 "Cri-du-chat syndrome" old
+6060631000006111 316841006 "tabes dorsalis" old
+6080016 2992000 "hallervorden-spatz disease" old
+612521000006115 2776000 "delirium - acute organic" old
+614691000006113 396230008 "dermatopolymyositis, unspecified" old
+625401000006110 193230001 "distal (gower's) muscular dystrophy" old
+625421000006117 58795000 "distal dystrophy" old
+628281000006114 41040004 "Down's syndrome - trisomy 21" old
+630491000006110 4223005 "drug induced parkinsonism" old
+631811000006111 88923002 "duchenne aran muscular atrophy" old
+63319012 37960002 "sanger-brown cerebellar ataxia" old
+633431000006115 77956009 "dystrophia myotonica (steinert's disease)" old
+636681000000117 341551000000108 "cerebral degeneration in parkinson's disease" old
+636711000006113 51500006 "Edward's syndrome - trisomy 18" old
+63896011 40354009 "Cornelia de Lange syndrome" old
+63898012 40354009 "Amsterdam dwarf" old
+640991000006117 192686004 "encephalitis due to poliomyelitis" old
+641041000006119 192685000 "encephalitis due to subacute sclerosing panencephalitis" old
+641211000000118 438511000 "benign multiple sclerosis" old
+641301000000114 439567002 "malignant multiple sclerosis" old
+6476861000006119 387732009 "bmd - becker muscular dystrophy" old
+6476871000006114 387732009 "becker's muscular dystrophy" old
+64875013 38523005 "syphilitic parkinsonism" old
+6566141000006112 396230008 "dm - dermatomyositis" old
+6568031000006116 396338004 "metachromatic leukodystrophy" old
+6568111000006114 396338004 "mld - metachromatic leucodystrophy" old
+6596741000006113 398040009 "charcot-marie-tooth disease, type i" old
+6596761000006112 398040009 "peroneal muscular atrophy of demyelinating type" old
+6596791000006116 398040009 "charcot-marie-tooth disease of demyelinating type" old
+6597721000006115 398100001 "hereditary sensory-motor neuropathy" old
+6597741000006110 398100001 hmsn old
+6597751000006112 398100001 "hmsn - hereditary motor and sensory neuropathy" old
+6597761000006114 398100001 "hsmn - hereditary sensory and motor neuropathy" old
+6597811000006119 398102009 polio old
+6597831000006113 398102009 poliomyelitis old
+6599291000006119 398187000 "charcot-marie-tooth disease, type ii" old
+6599321000006111 398187000 "peroneal muscular atrophy of neuronal type" old
+660171000006114 46252003 "extraocular muscle myopathy" old
+660231000006117 76349003 "extrapyramidal disease excluding parkinson's disease" old
+6607271000006118 398565003 "infection caused by clostridium botulinum" old
+661251000006116 399091004 "facioscapulohumeral atrophy" old
+6617161000006116 399091004 "fsh - facioscapulohumeral muscular dystrophy" old
+6617191000006112 399091004 "fshd - facioscapulohumeral muscular dystrophy" old
+6617211000006113 399091004 "fascioscapulohumeral muscular dystrophy" old
+66483014 39912006 "hereditary spastic paraplegia" old
+667621000006119 86765009 Feeble-minded old
+682621000006119 34253008 "myopathy due to addison's disease" old
+682631000006116 193247000 "myopathy due to amyloid" old
+682641000006114 53509000 "myopathy due to cushing's syndrome" old
+682681000006115 14289006 "myopathy due to hypopituitarism" old
+682691000006117 71985006 "myopathy due to malignant disease" old
+682701000006117 87844004 "myopathy due to myxoedema" old
+682841000006110 57938005 "myotonia congenita (thomsen's disease)" old
+682861000006114 29145002 "myotonic chondrodysplasia" old
+682891000006118 193237003 "myotonic disorders" old
+68321016 40956001 "guillain-barre syndrome" old
+683431000006111 398565003 "myasthenic syndrome due to botulism" old
+6839012 3458000 "polymyositis ossificans" old
+68472012 41040004 Mongolism old
+6897211000006117 416780008 "primary degenerative dementia of the alzheimer type, presenile onset" old
+6897241000006118 416780008 "dementia of the alzheimers type with early onset" old
+6897251000006116 416780008 "presenile dementia, alzheimer's type" old
+6897271000006114 416780008 "dementia in alzheimer's disease - type 2" old
+6900181000006114 416975007 "primary degenerative dementia of the alzheimer type, senile onset" old
+6900201000006110 416975007 "dementia of the alzheimers type, late onset" old
+6900221000006117 416975007 "sdat - senile dementia, alzheimer's type" old
+6900241000006112 416975007 "dementia in alzheimer's disease - type 1" old
+695191000006119 192926004 "multiple sclerosis of the brain stem" old
+696161000006115 56267009 "multi infarct dementia" old
+696641000006114 65764006 "mucolipidosis type iii" old
+6973421000006116 421529006 "dementia associated with aids" old
+6973461000006110 421529006 "acquired immune deficiency syndrome dementia complex" old
+699671000000115 367561000000107 "management of multiple sclerosis in onset phase" old
+699731000000110 367591000000101 "management of multiple sclerosis in early disease phase" old
+699791000000111 367621000000103 "management of multiple sclerosis in stable disability phase" old
+699911000000117 367681000000102 "management of multiple sclerosis in palliative phase" old
+700071000006118 61152003 "Moderate mental retardation, IQ in range 35-49" old
+701491000006117 16851005 "mitochondrial myopathy, not elsewhere classified" old
+7043651000006119 425390006 "dementia associated with parkinson's disease" old
+7043661000006117 425390006 "dementia associated with parkinson disease" old
+7045281000006112 425500002 "multiple sclerosis (ms) secondary progressive" old
+7058051000006116 426373005 "multiple sclerosis (ms) relapsing remitting" old
+7092351000006112 428700003 "multiple sclerosis (ms) primary progressive" old
+716831000006114 82725007 "massive muscular calcification associated with paraplegia" old
+71981018 43152001 "central core disease" old
+72531016 1593000 "congenital hemiplegia" old
+7263021000006116 442344002 "dementia due to huntingtons disease" old
+7289421000006111 444197004 "multiple system atrophy, parkinson's variant" old
+73325012 43977004 "corticostriatal-spinal degeneration" old
+734711000006110 68504005 "louis - bar syndrome" old
+7349161000006111 448045004 "fxtas - fragile x associated tremor ataxia syndrome" old
+736381000006110 316841006 "locomotor ataxia" old
+740431000006115 128188000 "littles disease" old
+745381000006119 80098002 "lewy body disease" old
+753451000006118 54280009 "kugelberg - welander disease" old
+761411000006111 192958009 "flaccid infantile cerebral palsy" old
+76484016 45864009 "senile degeneration of brain" old
+77128019 46252003 "progressive external ophthalmoplegia" old
+7717301000006113 714279000 "htlv-i-associated myelopathy" old
+7717311000006111 714279000 "tropical spastic paraparesis" old
+7730241000006111 715317001 "myotonic dystrophy type 2" old
+778591000006118 128496001 "inflammatory myopathy, not elsewhere classified" old
+78021014 46808003 "marie's cerebellar ataxia" old
+78022019 46808003 "hereditary cerebellar ataxia" old
+785941000006115 61152003 Imbecile old
+787151000006113 31216003 Idiocy old
+79051000006114 21111006 "Ullrich - Feichtiger syndrome, chimaera" old
+8009521000006114 21921000119103 "dementia due to picks disease" old
+8009531000006112 21921000119103 "dementia due to pick disease" old
+81717011 49049000 "parkinson's disease" old
+81719014 49049000 "paralysis agitans" old
+829441000006116 65327002 "hurler's syndrome" old
+8337561000006119 931001000000105 "Significant learning disability" old
+8337581000006112 931001000000105 "Significant developmental disability" old
+8342831000006112 943181000000103 "degenerative disease of basal ganglia" old
+84200019 398100001 "peroneal muscular atrophy" old
+84201015 398100001 "charcot-marie-tooth disease" old
+84272011 50582007 hemiplegia old
+84935014 50967008 gangliosidosis old
+856091000006114 856091000006105 "right hemiplegia" old
+857181000006110 857181000006106 "left hemiplegia" old
+882171000006115 268612007 dementia old
+882181000006117 268612007 "other senile/presenile dement." old
+882191000006119 268612007 "senile and presenile dementias" old
+882201000006116 191449005 "senile dementia - simple type" old
+882211000006118 191461002 "senile dementia-acute confused" old
+88271000006113 254268004 "Trisomy 13, translocation" old
+882771000006119 86765009 "Mild mental retardation" old
+882781000006116 61152003 "Moderate mental retardation" old
+882791000006118 40700009 "Severe mental retardation" old
+882931000006115 2584003 "child cerebral degeneration" old
+882941000006113 45864009 "senile brain degeneration" old
+882951000006110 668731000000103 "cerebral degenerations nos" old
+882961000006112 4223005 "secondary parkinsonism - drugs" old
+883181000006113 257277002 "other myoneural disorders" old
+883191000006111 635821000000108 "myopathy nos" old
+88351000006114 205615000 "Trisomy 21, meiotic nondisjunction" old
+88361000006111 205616004 "Trisomy 21, mitotic nondisjunction" old
+88371000006116 205616004 "Trisomy 21, mosaicism" old
+88381000006118 254264002 "Trisomy 21, translocation" old
+893481000006117 41040004 "Down's syndrome" old
+89919017 54099005 "diplegia of upper limbs" old
+90229010 54280009 "juvenile spinal muscular atrophy" old
+90263012 54304004 "progressive bulbar palsy" old
+905781000006118 905781000006102 "[rfc] multiple sclerosis" old
+905791000006115 905791000006104 "[rfc] alzheimer's disease" old
+905801000006119 905801000006103 "[rfc] motor neurone disease" old
+905821000006112 905821000006108 "[rfc] parkinson's disease" old
+905891000006114 905891000006105 "[rfc] paraplegias" old
+907241000006111 907241000006107 "[rfc] cerebral palsy" old
+907411000006113 907411000006109 "[rfc] cerebral palsy" old
+908811000006112 908811000006108 "[rfc] multiple sclerosis" old
+908821000006116 908821000006100 "[rfc] motor neurone disease" old
+909021000006117 909021000006101 "[rfc] parkinson's disease" old
+914921000006117 914921000006101 "[d] vascular dementia" old
+914931000006119 914931000006103 "[d] dementia with lewy bodies" old
+914941000006112 914941000006108 "[d] dementia" old
+914951000006114 914951000006105 "[d] dementia in alzheimer's disease" old
+915111000006112 915111000006108 "dementia review" old
+915121000006116 915121000006100 "dementia review with third party" old
+939491000006118 939491000006102 "[rfc] dementia" old
+94131019 56604005 "Cohen syndrome" old
+94780015 56989000 "eaton-lambert syndrome" old
+968201000006114 412787009 "Men ret congen heart dis blepharophim blepharop hypopl teeth" old
+96850018 58275005 protocoproporphyria old
+97154016 58459009 "niemann-pick disease" old
+9742014 5217008 "stiff-man syndrome" old
+97642017 58756001 "huntington's chorea" old
+9822014 5262007 "spinal muscular atrophy" old
+983261000006119 983261000006103 "multiple sclerosis - personal health plan" old
+983291000006110 983291000006106 "multiple sclerosis - primary progressive" old
+983301000006111 983301000006107 "multiple sclerosis - secondary progressive" old
+983311000006114 983311000006105 "multiple sclerosis - relapsing remitting" old
+9881000006115 110359009 "Other specified mental retardation" old
+99251000006111 17940001 "toxic myoneural disorder" old
+1484947014 390915000 "FH: Cardiomyopathy" old
+298941000000114 198381000000104 "FH: Hypertrophic obstructive cardiomyopathy" old
+2154221000000110 828621000000109 "Suspected acrodysostosis" old
+1485535018 1020051000000108 "Blood (WBC) screen for Krabbe's leukodystrophy" old
+616921000006113 39058009 "Diabetic amyotrophy" old
+798681000006113 75610003 Gargoylism old
+108539019 378007 Lipochondrodystrophy old
+108540017 75610003 Gargoylism old
+476361000006114 69482004 "Alcohol amnestic syndrome" old
+294664016 73097000 "Alcohol amnestic syndrome NOS" old
+294689010 191494004 "Drug-induced amnestic syndrome" old
+1221500015 17262008 "Non-alcoholic amnestic syndrome" old
+399419012 267604001 "Myasthenic syndrome due to diabetic amyotrophy" old
+65526011 39058009 "Diabetic amyotrophy" old
+460126017 315608004 "Cardiomyopathy in Duchenne muscular dystrophy" old
+299796018 194849004 "Ischaemic cardiomyopathy" old
+142397010 85898001 Cardiomyopathy old
+75410014 45227007 "Hypertrophic obstructive cardiomyopathy" old
+395766015 398754006 "Obscure African cardiomyopathy" old
+1778488011 399020009 "Congestive cardiomyopathy" old
+350413012 233871002 "Congestive obstructive cardiomyopathy" old
+150511013 415295002 "Constrictive cardiomyopathy" old
+59588016 35728003 "Familial cardiomyopathy" old
+300038015 195020003 "Hypertrophic non-obstructive cardiomyopathy" old
+300040013 195021004 "Primary dilated cardiomyopathy" old
+2816932015 441541008 "Takotsubo cardiomyopathy" old
+2816931010 441541008 "Stress cardiomyopathy" old
+300041012 85898001 "Other primary cardiomyopathy NOS" old
+138527014 83521008 "Alcoholic cardiomyopathy" old
+537931000006112 998008 "Cardiomyopathy in Chagas's disease" old
+300046019 195027000 "Mucopolysaccharidosis cardiomyopathy" old
+395767012 195023001 "Nutritional and metabolic cardiomyopathy NOS" old
+300052018 195029002 "Cardiomyopathy in disease EC" old
+300053011 195030007 "Cardiomyopathy in Friedreich's ataxia" old
+300054017 195031006 "Cardiomyopathy in myotonic dystrophy" old
+300055016 195032004 "Dystrophic cardiomyopathy" old
+2196311000000112 847041000000109 "Amyloid cardiomyopathy" old
+300057012 195029002 "Cardiomyopathy associated with another disorder" old
+419130013 281170005 "Arrhythmogenic right ventricular cardiomyopathy" old
+1705371000000116 426300009 Tachycardiomyopathy old
+2674238014 426300009 "Tachycardia-induced cardiomyopathy" old
+395768019 195029002 "Cardiomyopathy associated with another disorder" old
+34556015 20529002 "Secondary dilated cardiomyopathy" old
+300062013 85898001 "Cardiomyopathy NOS" old
+300910013 233873004 "Hypertrophic cardiomyopathy" old
+300911012 90828009 "Primary restrictive cardiomyopathy" old
+370261000006111 195029002 "[X]Cardiomyopathy in infectious+parasitic diseases CE" old
+370271000006116 195023001 "[X]Cardiomyopathy in metabolic diseases CE" old
+370281000006118 195023001 "[X]Cardiomyopathy in nutritional diseases CE" old
+300916019 195029002 "[X]Cardiomyopathy in other diseases classified elsewhere" old
+537991000006111 62377009 "Postpartum cardiomyopathy" old
+1708891000006112 1708891000006108 "MLD - Medically Limited Deployable" old
+297258013 192976002 "Progressive supranuclear palsy" old
+3511377010 192976002 "PSP - progressive supranuclear palsy" old
+2730131000000115 1089701000000105 "Profound intellectual development disorder without impairment of behaviour" old
+2730191000000119 1089731000000104 "Profound intellectual development disorder with impairment of behaviour" old
+2730211000000115 1089741000000108 "Severe intellectual development disorder without significant impairment of behaviour" old
+2730231000000111 1089751000000106 "Severe intellectual development disorder with significant impairment of behaviour" old
+2730271000000113 1089771000000102 "Severe intellectual development disorder with impairment of behaviour" old
+2730291000000112 1089781000000100 "Moderate intellectual development disorder without significant impairment of behaviour" old
+2730311000000113 1089791000000103 "Moderate intellectual development disorder with significant impairment of behaviour" old
+2730351000000112 1089811000000102 "Moderate intellectual development disorder with minimal impairment of behaviour" old
+2730371000000115 1089821000000108 "Moderate intellectual development disorder with impairment of behaviour" old
+11858851000006114 471870000 "Pacing-induced cardiomyopathy" old
+11930781000006119 869791000000101 "Dementia care plan" old
+12049151000006112 766883006 "Familial dilated cardiomyopathy with conduction defect due to LMNA mutation" old
+13484031000006111 119731000146105 "Cardiomyopathy due to disease caused by SARS-CoV-2 (severe acute respiratory syndrome coronavirus 2)" old
+13529071000006110 773985008 "Peripheral dysostosis" old
+13622001000006116 782723007 "Severe intellectual disability, progressive spastic diplegia syndrome" old
+13938641000006112 838386008 "Acute alcoholic myopathy" old
+13971661000006116 871646007 "Infiltrative cardiomyopathy" old
+14463991000006112 1156764005 "Progressive supranuclear palsy parkinsonism syndrome" old
+14479161000006110 1148161000000104 "Review of dementia care plan" old
+14499651000006114 111285003 "Dilated cardiomyopathy due to metabolic disorder" old
+14509111000006110 426856002 "Dilated cardiomyopathy of ischaemic origin" old
+14742751000006110 1204206001 "Left ventricular failure with normal ejection fraction due to cardiomyopathy" old
+14798871000006119 1234750000 "Alcoholic cardiomyopathy" old
+14798891000006118 1234750000 "Dilated cardiomyopathy caused by alcohol" old
+15004801000006113 1237623009 "Congenital insensitivity to pain with severe intellectual disability" old
+7751071000006117 716723000 "Acute inflammatory demyelinating polyradiculoneuropathy" old
+3630171000006111 69482004 "Alcoholic amnestic syndrome" old
+5331161000006112 253528005 "Arrhythmogenic right ventricular cardiomyopathy" old
+7738851000006114 715863001 "Autoimmune necrotising myopathy" old
+5005401000006110 230256009 "Benign monomelic amyotrophy" old
+7475611000006114 471846004 "Cardiomyopathy due to neuromuscular disorder" old
+7806081000006118 720610008 "Cardiomyopathy and renal anomaly syndrome" old
+8065541000006115 204981000119101 "Cardiomyopathy due to viral infection" old
+5065881000006117 234530009 "Chronic sarcoid myopathy" old
+6873351000006110 415295002 "Constrictive cardiomyopathy" old
+7283581000006112 443819006 "Critical illness myopathy" old
+6615891000006110 399020009 "DCM - Dilated cardiomyopathy" old
+3859091000006114 83521008 "Dilated cardiomyopathy secondary to alcohol" old
+3859111000006117 83521008 "Dilated cardiomyopathy caused by alcohol" old
+6615851000006116 399020009 "Dilated cardiomyopathy" old
+7559471000006110 702383005 "Distal myopathy 2" old
+7560331000006116 702424003 "Dilated cardiomyopathy 3B" old
+7560341000006114 702424003 "DMD-associated dilated cardiomyopathy" old
+2934111000006116 27097002 "Familial amyloid cardiomyopathy" old
+3343421000006117 52029003 "Familial dilated cardiomyopathy" old
+5837961000006118 297240003 "Family history of Parkinson disease" old
+6516211000006115 390915000 "Family history: Cardiomyopathy" old
+8058281000006111 198381000000104 "Family history of HOCM (hypertrophic obstructive cardiomyopathy)" old
+4777111000006110 195020003 "HCM - Hypertrophic non-obstructive cardiomyopathy" old
+5056831000006119 233873004 "HCM - Hypertrophic cardiomyopathy" old
+7559151000006114 702373006 "Hereditary myopathy with early respiratory failure" old
+7573201000006117 703275009 "Heart failure with reduced ejection fraction due to cardiomyopathy" old
+3229421000006114 45227007 "HOCM - Hypertrophic obstructive cardiomyopathy" old
+4777091000006118 195020003 "Hypertrophic cardiomyopathy without obstruction" old
+7559361000006114 702380008 "Idiopathic inflammatory myopathy" old
+7738881000006118 715863001 "Immune mediated necrotising myopathy" old
+4776141000006112 194849004 "Ischemic cardiomyopathy" old
+7065281000006117 426856002 "Ischaemic congestive cardiomyopathy" old
+7475751000006117 472100003 "Ischaemic dilated cardiomyopathy due to coronary artery disease" old
+7347751000006119 447935001 "Left ventricular myocardial noncompaction cardiomyopathy" old
+5143361000006119 240095001 "Lipid storage myopathy" old
+5143291000006116 240087000 "Myopathy with tubular aggregates" old
+7519431000006119 699269005 "Myofibrillar myopathy" old
+7964821000006113 111000119104 "Nonischemic congestive cardiomyopathy" old
+3229411000006118 45227007 "Obstructive cardiomyopathy" old
+5933351000006118 304737009 "Periodic paralysis II" old
+3343411000006113 52029003 "Primary familial dilated cardiomyopathy" old
+3360091000006112 53043001 "Primary idiopathic dilated cardiomyopathy" old
+3866161000006118 83978005 "Primary familial hypertrophic cardiomyopathy" old
+3513911000006111 62377009 "Puerperal cardiomyopathy" old
+6611081000006118 398754006 "Restrictive cardiomyopathy with endomyocardial fibrosis" old
+6873341000006113 415295002 "Restrictive cardiomyopathy" old
+2927891000006114 26715006 "Steroid-induced myopathy" old
+2927901000006113 26715006 "Steroid myopathy" old
+5595781000006114 277189006 "Subacute inflammatory demyelinating polyradiculoneuropathy" old
+3461291000006119 59178007 Trichopoliodystrophy old
+7735491000006113 715655000 "Transthyretin related familial amyloid cardiomyopathy" old
+297060016 192845009 "Myoclonic encephalopathy" new
+399396019 127324008 "Myoclonic disorder" new
+570561000000116 439732004 "Myoclonic dystonia" new
+311607018 88092000 "Amyotrophia NOS" new
+480711000006117 75491005 "Amyotrophia congenita" new
+3528396015 737582007 "Hemiparkinsonism hemiatrophy syndrome" new
+3636471016 762350007 "Dementia due to prion disease" new
+3635492010 762707000 "Subcortical dementia" new
+3509879014 330471000119101 "Neuromuscular scoliosis due to cerebral palsy" new
+2729731000000113 1089501000000102 "Presenile dementia with psychosis" new
+2729771000000110 1089521000000106 "Predominantly cortical dementia" new
+2729791000000114 1089531000000108 "Predominantly cortical vascular dementia" new
+11999261000006116 763065008 "Ataxia telangiectasia variant" new
+12002931000006115 763344007 "Cerebellar ataxia, intellectual disability, oculomotor apraxia, cerebellar cysts syndrome" new
+12007501000006117 763597000 "Hereditary ataxia" new
+12028311000006118 765212008 "Optic ataxia, gaze apraxia, simultanagnosia syndrome" new
+12039231000006112 766049000 "Acute sensory ataxic neuropathy" new
+12039251000006117 766049000 "ASAN - acute sensory ataxic neuropathy" new
+12075191000006119 768556005 "Ataxia pancytopenia syndrome" new
+12370641000006110 79341000119107 "Dementia with mixed etiology" new
+12370651000006112 79341000119107 "MVAD - Mixed vascular Alzheimer dementia" new
+12370661000006114 79341000119107 "Dementia with mixed aetiology" new
+13621061000006113 782670003 "Autosomal dominant spastic paraplegia type 3" new
+13625421000006113 783005002 "Severe microbrachycephaly, intellectual disability, athetoid cerebral palsy syndrome" new
+13625531000006110 783012006 "Parkinsonian pyramidal syndrome" new
+13633521000006111 783787000 "RVCL - retinal vasculopathy cerebral leukoencephalopathy" new
+13637811000006112 784371009 "Huntington disease-like 1" new
+13909621000006119 788861009 "Aggression due to dementia" new
+13909641000006114 788862002 "Agitation due to dementia" new
+13913061000006118 789170003 "Disinhibited behaviour due to dementia" new
+13931771000006115 830120006 "Bilateral upper limb ataxia" new
+13934381000006118 833326008 "Cortical vascular dementia" new
+14072521000006114 230672006 "Congenital myasthenic syndrome" new
+14195861000006111 58756001 "Huntington disease" new
+14433871000006111 1144974009 "Anti-synthetase syndrome due to polymyositis" new
+14560071000006110 1177122009 "Myotonic dystrophy" new
+14560101000006117 1177122009 "Dystrophia myotonica" new
+15035271000006110 1259128002 "Alzheimer disease with psychosis" new
+15038931000006114 1259467001 "Dementia due to hypercalcaemia" new
+15039111000006110 1259485008 "Dementia due to cerebral vasculitis" new
+15039141000006114 1259488005 "Dementia due to cerebral amyloid angiopathy" new
+15041741000006111 1259677009 "Dementia due to multiple system atrophy" new
+2883811000006112 24059009 "Acute cerebellar ataxia due to varicella" new
+5006891000006112 230372003 "Acute relapsing multiple sclerosis" new
+7507241000006117 698291007 "Acute paraplegia" new
+7803921000006111 720466001 "Adult-onset dystonia parkinsonism" new
+3392901000006118 55009008 "Alzheimers dementia, late onset, with delusions" new
+5887581000006113 300992002 "Alcohol-induced cerebellar ataxia" new
+6221531000006118 361273006 "Alcoholic cerebellar degeneration" new
+6221541000006111 361273006 "Alcoholic cerebellar degeneration syndrome" new
+6703111000006118 404689008 "Alternating hemiplegia" new
+8024641000006111 82361000119107 "Altered behaviour in Huntington's dementia" new
+8030791000006119 97751000119108 "Altered behaviour in Alzheimer's disease" new
+8030801000006118 97751000119108 "Altered behavior in Alzheimer's disease" new
+8044951000006115 142001000119106 "Alzheimers dementia with depressed mood" new
+8044981000006111 142011000119109 "Alzheimer's disease co-occurrent with delirium" new
+5005421000006117 230258005 "Amyotrophic lateral sclerosis with dementia" new
+5128191000006115 238935002 "Amyopathic dermatomyositis" new
+5280171000006113 250062002 "Arms ataxic" new
+2715941000006119 13628000 "Ataxic dysphonia" new
+4998061000006112 229687004 "Ataxic dysarthria" new
+5971781000006114 307700006 "Ataxic nystagmus" new
+7838691000006117 722964001 "Atypical Parkinsonism" new
+8014271000006111 29951000119107 "Ataxic hemiparesis" new
+7848031000006110 723825006 "Autosomal recessive spastic paraplegia type 55" new
+7951441000006113 732933009 "Autosomal recessive spastic paraplegia disc herniation syndrome" new
+9896131000006110 16219201000119101 "Behavioural disturbance co-occurrent and due to late onset Alzheimer dementia" new
+7557961000006119 702319000 "Bilateral cerebral palsy" new
+7557971000006114 702319000 "Bilateral spastic cerebral palsy" new
+5005941000006117 230293003 "Carbon monoxide-induced parkinsonism" new
+4060301000006117 95646004 "Cerebellar degeneration" new
+5005221000006116 230243002 "Cerebellar ataxia due to toxin" new
+5011761000006116 230731002 "Cerebral arteritis in systemic vasculitis" new
+5011771000006111 230732009 "Cerebral arteritis in giant cell arteritis" new
+6280821000006116 365884000 "Cerebellar ataxic gait" new
+5006901000006111 230373008 "Chronic progressive multiple sclerosis" new
+5010651000006119 230658002 "Chronic idiopathic ataxic neuropathy" new
+3200351000006114 43486001 "Congenital hemiplegia" new
+5005451000006114 230261006 "Complicated hereditary spastic paraplegia" new
+5010791000006118 230672006 "Congenital myasthenia" new
+5143471000006118 240104008 "Congenital myotonic dystrophy" new
+7876591000006115 726051002 "Congenital myotonia" new
+5128181000006118 238935002 "Dermatomyositis sine myositis" new
+6452391000006116 386257007 "Dementia management" new
+7510731000006118 698625002 "Dementia associated with normal pressure hydrocephalus" new
+7510741000006111 698626001 "Dementia associated with multiple sclerosis" new
+7511961000006119 698725008 "Dementia associated with neurosyphilis" new
+7511971000006114 698726009 "Dementia associated with viral encephalitis" new
+7838821000006115 722977005 "Dementia co-occurrent and due to neurocysticercosis" new
+7838831000006117 722978000 "Dementia caused by toxin" new
+7838851000006112 722980006 "Dementia due to chromosomal anomaly" new
+7874761000006112 725898002 "Delirium co-occurrent with dementia" new
+7874771000006117 725898002 "Delirium superimposed on dementia" new
+7955111000006116 733191004 "Dementia due to chronic subdural haematoma" new
+7955131000006110 733192006 "Dementia due to herpes encephalitis" new
+7955161000006118 733194007 "Dementia with Down syndrome" new
+7969371000006115 1591000119103 "Dementia with behavioural disturbance" new
+8024671000006115 82371000119101 "Dementia due to multiple sclerosis with altered behaviour" new
+8031751000006119 101421000119107 "Dementia due to Parkinson's disease" new
+8031761000006117 101421000119107 "Dementia due to Parkinsons disease" new
+8031771000006112 101421000119107 "Dementia due to Parkinson disease" new
+8044911000006116 141991000119109 "Delusions in Alzheimer's disease" new
+8044941000006117 142001000119106 "Depressed mood in Alzheimer's disease" new
+2603391000006117 6481005 Diplegia new
+5005271000006115 230247001 "Distal spinal muscular atrophy" new
+5005211000006112 230242007 "Drug-induced cerebellar ataxia" new
+5012421000006114 230781006 "Dystonic/rigid cerebral palsy" new
+7557921000006113 702315006 "Dystonic cerebral palsy" new
+3215681000006117 44423001 "Early myoclonic encephalopathy" new
+4769051000006111 192871008 "Early onset cerebellar ataxia with myoclonus" new
+5005101000006116 230231003 "Early onset cerebellar ataxia with essential tremor" new
+7730811000006111 715345007 "Early onset Parkinson disease" new
+7730821000006115 715345007 "Early onset Parkinson's disease" new
+7831581000006114 722435003 "Early-onset dystonia parkinsonism" new
+8014401000006116 31081000119101 "Early onset dementia with delusions" new
+8032911000006111 105421000119105 "Early onset Alzheimer's disease with behavioural disturbance" new
+8032931000006117 105421000119105 "Early onset Alzheimers disease with behavioral disturbance" new
+6963021000006116 420932006 "Episodic ataxia type 2" new
+6972151000006112 421455009 "Episodic ataxia" new
+8024691000006119 82381000119103 "Epileptic dementia with behavioural disturbance" new
+5010931000006115 230686005 "Generalised myasthenia" new
+5010941000006113 230686005 "Generalized myasthenia" new
+5115911000006110 238025006 "GM1 gangliosidosis" new
+7973121000006114 2421000119107 "Hallucinations co-occurrent and due to late onset dementia" new
+2618011000006118 7425008 "Hereditary coproporphyria" new
+3200341000006112 43486001 "Hemiplegic cerebral palsy" new
+3355321000006110 52751000 "Hemiplegic gait" new
+5528021000006112 271701005 "Hemiplegic posture" new
+7500131000006117 609557004 "Hemiparesis/hemiplegia (one sided weakness/paralysis)" new
+7559221000006110 702376003 "Huntington disease-like syndrome" new
+7559231000006113 702376003 "Huntington disease phenocopy syndrome" new
+7813961000006119 721228006 "Huntington disease-like 2" new
+5650531000006113 281358000 "Idiopathic dermatomyositis" new
+7963291000006111 734023003 "Idiopathic late-onset cerebellar ataxia" new
+3029421000006116 32875003 "Inhalant-induced persisting dementia" new
+8089531000006113 290411000119106 "Incomplete paraplegia" new
+7840631000006118 723123001 "Ischaemic vascular dementia" new
+5005891000006118 230291001 "Juvenile Parkinson's disease" new
+5006011000006113 230299004 "Juvenile onset Huntington's disease" new
+5005111000006118 230232005 "Late onset cerebellar ataxia" new
+5006031000006119 230300007 "Late onset Huntington's disease" new
+5006041000006112 230300007 "Late onset Huntington disease" new
+5011241000006111 230702001 "Lacunar ataxic hemiparesis" new
+2863501000006114 22811006 Leukoencephalopathy new
+3195101000006116 43127003 "Lewy bodies" new
+3195111000006118 43127003 "Lewy body" new
+5280201000006112 250065000 "Legs ataxic" new
+6024071000006116 312991009 "Lewy body dementia" new
+8042791000006116 135811000119107 "Lewy body dementia with behavioural disturbance" new
+8042801000006115 135811000119107 "Lewy body dementia with behavioral disturbance" new
+8024201000006111 79341000119107 "Mixed dementia" new
+3467171000006119 59546009 "Motor ataxia" new
+5006911000006114 230373008 "Multiple sclerosis (MS) chronic/progressive" new
+2553791000006115 3434004 Myotonia new
+3817101000006116 80976008 "Myasthenic crisis" new
+5010921000006118 230685009 "Myasthenia gravis associated with thymoma" new
+7876581000006118 726051002 "Myotonia congenita" new
+8023781000006114 77461000119109 "Myasthenia gravis with exacerbation" new
+5115181000006118 237984008 "NARP - Neurogenic muscle weakness, ataxia and retinitis pigmentosa" new
+3684041000006116 72820004 "Neuroleptic-induced Parkinsonism" new
+3684051000006119 72820004 "Neuroleptic-induced parkinsonism" new
+5115171000006116 237984008 "Neurogenic muscle weakness, ataxia and retinitis pigmentosa" new
+5005691000006117 230279005 "Non-Alzheimer's progressive dysphasia" new
+7033111000006113 424795008 "Non dystrophic myotonia" new
+7834071000006116 722600006 "Non-amnestic Alzheimer disease" new
+5010911000006114 230684008 "Ocular myasthenia" new
+5005881000006116 230289009 "Patchy dementia" new
+5277271000006113 249849002 "Paraplegic posture" new
+5279851000006110 250035005 "Paraplegic gait" new
+5279871000006117 250036006 "Parkinsonian gait" new
+5280091000006113 250053004 "Parkinsonian ataxia" new
+5983301000006110 308909003 "Parkinsonian tremor" new
+6348811000006112 371079004 "Paraplegic cerebral palsy" new
+5005131000006112 230234006 "Periodic ataxia" new
+5141001000006116 239898008 "Polymyositis with malignant disease" new
+5141011000006118 239899000 "Polymyositis associated with autoimmune disease" new
+7511421000006118 698687007 "Post-traumatic dementia with behavioural change" new
+8320761000006114 905371000000106 "Polymyositis/scleroderma overlap syndrome" new
+5005121000006114 230233000 "Progressive cerebellar ataxia" new
+5005711000006119 230280008 "Progressive aphasia in Alzheimer's disease" new
+5277731000006115 249892007 "Progressive pseudobulbar palsy" new
+6964691000006110 421023003 "Presenile dementia associated with AIDS" new
+7861151000006116 724778008 "Progressive relapsing multiple sclerosis" new
+8010111000006117 22381000119105 "Primary degenerative dementia" new
+7790241000006117 719717006 "Psychosis co-occurrent and due to Parkinson's disease" new
+5005441000006112 230260007 "Pure hereditary spastic paraplegia" new
+4769061000006113 192871008 "Ramsay Hunt syndrome - ataxia" new
+7558011000006119 702323008 "Rapid onset dystonia parkinsonism" new
+7843521000006113 723390000 "Rapidly progressive dementia" new
+5006921000006118 230374002 "Remittent-progressive multiple sclerosis" new
+6029971000006116 313434001 "Residual hemiplegia" new
+3469041000006117 59651006 "Sedative, hypnotic AND/OR anxiolytic-induced persisting dementia" new
+5005871000006119 230288001 "Semantic dementia" new
+5279801000006111 250029005 "Sensory ataxic gait" new
+6348031000006112 371024007 "Senile dementia with delusion" new
+6348061000006115 371026009 "Senile dementia with psychosis" new
+7308471000006113 445458007 "Sensory ataxia" new
+3994641000006112 91952008 "Spinocerebellar ataxia type 3" new
+4405781000006113 128212001 "Spinal muscular atrophy type II" new
+4428381000006111 129609000 "Spinocerebellar ataxia" new
+5651361000006115 281411007 "Spastic diplegia" new
+7689011000006113 711483003 "Spinal muscular atrophy with respiratory distress" new
+7737201000006110 715751004 "Spinocerebellar ataxia type 2" new
+7737211000006113 715752006 "Spinocerebellar ataxia type 6" new
+7737221000006117 715753001 "Spinocerebellar ataxia type 8" new
+7783921000006112 719251009 "Spinocerebellar ataxia type 19" new
+7784811000006113 719302009 "Spinocerebellar ataxia type 5" new
+6349391000006117 371120001 "Tetraplegic spinal paralysis" new
+5280221000006119 250067008 "Truncal ataxia" new
+2664611000006117 10349009 "Vascular dementia, with delirium" new
+2883821000006116 24059009 "Varicella cerebellar ataxia" new
+2912331000006111 25772007 "Vascular dementia, with delusions" new
+8089231000006110 288631000119104 "Vascular dementia with behavioural disturbance" new
+8089241000006117 288631000119104 "Vascular dementia with behavioral disturbance" new
+9902251000006117 16276361000119109 "Vascular dementia without behavioural disturbance" new
+2857581000006117 22443004 "Vestibular ataxia" new
+7730791000006112 715345007 "Young onset Parkinson disease" new
+7730801000006113 715345007 "Young onset Parkinson's disease" new

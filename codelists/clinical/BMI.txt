@@ -1,0 +1,207 @@
+medcodeid	term	snomedctconceptid	cat	morbid_ob	not_ob	BMI_measure	weight	height
+100716012	Body mass index	60621009	old			1		
+1750501000006114	Checking weight monitoring	1750501000006105	old				1	
+1780175010	Baseline weight	400967004	old				1	
+1808061000006114	Body mass index less than 18.5	1808061000006105	old		1	1		
+1808071000006119	Body mass index 18.5-24.9	1808071000006103	old		1	1		
+1809441000006111	Weight change	248346009	old				1	
+1910911000006118	Reported weight	1910911000006102	old				1	
+1910931000006112	Reported height	1910931000006108	old					1
+2159952010	Underweight	248342006	old				1	
+2160062010	Body mass index 40+ - severely obese	408512008	old	1		1		
+217781000000116	O/E - weight greater than 20% over ideal	268916007	old				1	
+2196071000000116	Baseline body mass index	846931000000101	old			1		
+2316211000000111	Unintentional weight gain	441361000124104	old				1	
+2350241000000116	Obese class I (body mass index 30.0 - 34.9)	914721000000105	old		1	1		
+2350261000000115	Obese class II (body mass index 35.0 - 39.9)	914731000000107	old		1	1		
+2474325012	Body mass index 20-24 - normal	412768003	old		1	1		
+252191014	Weight increasing	161831008	old				1	
+252192019	Weight decreasing	161832001	old				1	
+2536041016	Weight static	271398006	old				1	
+253669010	Standing height	248333004	old					1
+253672015	O/E -height within 10% average	162758008	old					1
+253673013	O/E-height 10-20% over average	162759000	old					1
+253676017	O/E - height NOS	248333004	old					1
+253677014	Body weight	27113001	old				1	
+253679012	O/E -weight 10-20% below ideal	162765000	old				1	
+253680010	O/E - weight within 10% ideal	162766004	old				1	
+253687013	O/E - Underweight	162769006	old				1	
+253688015	O/E - weight NOS	27113001	old				1	
+253844013	Normal body mass index	35425004	old		1	1		
+253845014	Increased body mass index	48499001	old			1		
+253846010	Decreased body mass index	6497000	old			1		
+253847018	Body mass index index 25-29 - overweight	162863004	old		1	1		
+253848011	Body mass index 30+ - obesity	162864005	old			1		
+271181000006113	O/E-height > 20% below average	162756007	old					1
+272151000006114	O/E -height > 20% over average	162760005	old					1
+272551000006116	O/E - weight > 20% below ideal	162764001	old				1	
+284561000006119	O/E - height 10-20% < average	162757003	old					1
+317244017	Failure to gain weight	36440009	old					1
+356960015	Overweight	238131007	old				1	
+402435016	O/E - weight 10-20% over ideal	268915006	old				1	
+406169014	Weight steady	271398006	old				1	
+411922013	O/E - overweight	275947003	old				1	
+451201014	Weight monitoring	307818003	old				1	
+453856012	Body mass index less than 20	310252000	old		1	1		
+567001000000116	Counterweight programme	313251000000103	old				1	
+59281000006111	Weight screening	804271000000109	old				1	
+857681000006117	Weight reduction clinic	857681000006101	old				1	
+908721000006111	[RFC] Overweight/ underweight	908721000006107	old				1	
+909921000006118	[RFC] Weight problem	909921000006102	old				1	
+910251000006110	[RFC] Overweight	910251000006106	old				1	
+910261000006112	[RFC] Underweight	910261000006108	old				1	
+923831000006115	O/E - height	923831000006104	old					1
+923851000006110	O/E - weight	923851000006106	old					1
+923861000006112	Body mass index	923861000006108	old			1		
+982581000006118	Weight (Over)	982581000006102	old				1	
+982591000006115	Weight (Under)	982591000006104	old				1	
+982601000006111	Height (Over)	982601000006107	old					1
+982611000006114	Height (Under)	982611000006105	old					1
+59311000006113	Weight symptom	161829004	new				1	
+903061000006114	Weight Loss	161832001	new				1	
+252194018	Abnormal weight gain	161833006	new				1	
+397867018	Abnormal weight loss	267024001	new				1	
+437661000006118	Abnormal weight loss - symptom	267024001	new				1	
+2549043017	Intentional weight loss	416528001	new				1	
+1715211000000118	Unintentional weight loss	448765001	new				1	
+1737991000000117	Pattern of weight gain	449361003	new				1	
+252198015	Weight symptom NOS	161829004	new				1	
+299281000000119	Complaining of weight loss	198511000000103	new				1	
+253675018	O/E - loss of height	162761009	new					1
+1780210016	Weight loss from baseline weight	401003006	new				1	
+370746016	Percentage weight loss	248349002	new				1	
+1551651000000111	Body mass index centile	446974000	new			1		
+2196031000000118	Baseline body mass index centile	846911000000109	new			1		
+1900331000006113	Obese class III (body mass index equal to or greater than 40.0)	914741000000103	new	1		1		
+253866018	Height and weight	162879003	new				1	1
+264767010	Difficulty maintaining weight loss	170806001	new				1	
+960561000006110	Unexplained/progressive weight loss	960561000006106	new				1	
+1911991000006118	Concern expressed by carer: weight	1911991000006102	new				1	
+1910901000006116	Estimated weight	1910901000006100	new				1	
+1910921000006114	Estimated height	1910921000006105	new					1
+1749511000006118	Pattern of weight gain	1749511000006102	new				1	
+1708211000006118	Percentage weight loss	1708211000006102	new				1	
+370745017	Percentage weight gain	248348005	new				1	
+317236017	[D]Abnormal weight gain	161833006	new				1	
+317237014	[D]Abnormal loss of weight	267024001	new				1	
+957731000006119	Height weight & BP	957731000006103	new				1	
+3514400010	Current body weight	735395000	new				1	
+11905011000006114	O/E - weight	162763007	new				1	
+11905141000006112	O/E - height	162755006	new					1
+11923361000006119	Finding of body mass index	301331008	new			1		
+13638231000006115	Self reported body weight	784399000	new				1	
+13923611000006117	Weight gain	816159004	new				1	
+13923631000006111	Weight loss	816160009	new				1	
+13926691000006118	Obese class III (body mass index equal to or greater than 40.0)	819948005	new	1		1		
+14166701000006113	Weight loss process	1055212009	new				1	
+14413201000006113	Self reported body height	1047021000000101	new					1
+14452521000006119	Weight for height percentile	1153601002	new					1
+14452531000006116	Body mass index for age percentile	1153602009	new			1		
+14452941000006118	Body height	1153637007	new					1
+14510231000006118	BMI (body mass index) centile	446974000	new			1		
+14532981000006117	Self reported body height	1162419008	new					1
+15124361000006117	Patient height	54871000237100	new					1
+15124981000006111	Patient weight	55491000237100	new				1	
+7116681000006115	Abnormal intentional weight loss	430237002	new				1	
+8286961000006110	Baseline BMI (body mass index) centile	846911000000109	new			1		
+8286991000006119	Baseline BMI (body mass index)	846931000000101	new			1		
+3484801000006114	BMI - Body mass index	60621009	new			1		
+4553721000006113	BMI 25-29 - overweight	162863004	new		1	1		
+6763401000006111	BMI (body mass index) 40+ - severely obese	408512008	new	1		1		
+7332961000006118	BMI (body mass index) centile	446974000	new			1		
+3315711000006110	Body height measure	50373000	new					1
+3315721000006119	Body height	50373000	new					1
+4553701000006115	Body mass index 25-29 - overweight	162863004	new		1	1		
+6251151000006116	Body weight measure	363808001	new				1	
+6763391000006114	Body mass index 40+ - morbidly obese	408512008	new	1		1		
+7037161000006118	Body weight without shoes	425024002	new				1	
+7068841000006116	Body mass index less than 16.5	427090001	new		1	1		
+3667431000006112	Decrease in height	71781005	new					1
+4935051000006112	Excessive weight gain	224994002	new				1	
+5253151000006119	Excessive exercising to lose weight	248120002	new				1	
+5742301000006117	Exercising to lose weight	289169006	new				1	
+5986631000006118	Excessive weight loss	309257005	new				1	
+3857651000006118	Failure to lose weight	83421005	new				1	
+5256071000006119	General finding of height	248327008	new					1
+6702411000006117	General appraisal of patient weight	404639000	new				1	
+4986261000006116	g/kg body weight	228919004	new				1	
+3976301000006116	Heavy (weight)	90845004	new				1	
+4935071000006119	Height increased	224997009	new				1	
+5256191000006117	Height from demispan	248337003	new				1	
+5256201000006119	Height centile	248338008	new				1	
+5529871000006114	Height static	271817008	new				1	
+6922511000006116	Height below average	418519005	new				1	
+7359841000006118	Involuntary weight loss	448765001	new				1	
+4986041000006113	kcal/kg body weight	228910000	new				1	
+4544701000006119	Losing weight	161832001	new				1	
+8291801000006113	Maximum body mass index	852451000000103	new			1		
+8291811000006111	Maximum BMI (body mass index)	852451000000103	new			1		
+2729021000006118	Measuring height of patient	14456009	new					1
+7504441000006114	Measurement of body mass index	698094009	new			1		
+8291821000006115	Minimum body mass index	852461000000100	new			1		
+8291831000006117	Minimum BMI (body mass index)	852461000000100	new			1		
+3070611000006119	Normal BMI (body mass index)	35425004	new			1		
+3087281000006116	Not putting on weight	36440009	new				1	
+3087291000006118	Not gaining weight	36440009	new				1	
+3203281000006116	Normal weight	43664005	new					1
+5990011000006117	Normal height	309534003	new					1
+5892201000006119	Observation of body mass index	301331008	new			1		
+4551681000006117	O/E - height greater than 20% below average	162756007	new					1
+4551701000006119	O/E - height 10-20% below average	162757003	new					1
+4551761000006118	O/E - height greater than 20% over average	162760005	new					1
+4551671000006115	On examination - height	162755006	new					1
+4551791000006114	On examination - loss of height	162761009	new					1
+4551811000006113	On examination - weight	162763007	new				1	
+5247501000006116	Overestimates own body weight	247697005	new				1	
+7833991000006118	Overweight in adulthood with body mass index of 25 or more but less than 30	722595002	new		1	1		
+5117851000006111	Patient overweight	238131007	new				1	
+5256251000006115	Patient underweight	248342006	new				1	
+7403681000006114	Patient-height measure	462588003	new					1
+5256281000006111	Percentage change in weight	248347000	new					1
+5256341000006112	Percentage of reference weight	248353000	new					1
+5256351000006114	Percentage overweight	248354006	new					1
+5256361000006111	Percentage underweight	248355007	new				1	
+7732441000006111	Percentage median body mass index for age and sex	715456008	new			1		
+3087271000006119	Poor weight gain	36440009	new				1	
+4544711000006116	Progressive weight loss	161832001	new				1	
+5256321000006117	Previous well-weight	248351003	new				1	
+5256181000006115	Pubis to ground height	248336007	new					1
+5256311000006113	Reference weight	248350002	new				1	
+7067191000006116	Recent weight loss	426977000	new				1	
+7075901000006114	Recent weight gain	427572007	new				1	
+5253131000006114	Self-induced purging to lose weight	248118000	new				1	
+7597101000006110	Self-induced vomiting to lose weight	705001007	new				1	
+9423891000006114	Slow weight gain	11717701000119108	new				1	
+5256221000006112	Trend in height centile	248339000	new				1	
+5256381000006118	Trend in weight centile	248357004	new				1	
+3087261000006114	Unable to gain weight	36440009	new				1	
+6997371000006111	Unexplained weight loss	422868009	new				1	
+6251171000006114	Usual body weight	363809009	new				1	
+2642891000006110	Weight gain	8943002	new				1	
+2934311000006118	Weight	27113001	new				1	
+3044831000006118	Weight maintenance regimen	33861001	new				1	
+3484791000006113	Weight: body mass	60621009	new				1	
+3952531000006117	Weight loss	89362005	new				1	
+4150511000006113	Weight finding	107647005	new				1	
+4937201000006110	Weight and body mass assessment procedure	225171007	new				1	
+5256141000006114	Weight fluctuates	248332009	new				1	
+5256261000006118	Weight trend	248343001	new				1	
+5256371000006116	Weight centile	248356008	new				1	
+5256391000006115	Weight for height	248358009	new				1	
+5451371000006112	Weight decreased	262285001	new				1	
+5451381000006110	Weight increased	262286000	new				1	
+5524151000006112	Weight stable	271398006	new				1	
+5533851000006117	Weights	272102008	new				1	
+6251131000006111	Weight gain (amount)	363805003	new				1	
+6251141000006118	Weight loss (amount)	363806002	new				1	
+6509591000006118	Weight maintenance regimen	388962008	new				1	
+6509601000006114	Weight control	388962008	new				1	
+6509681000006117	Weight maintenance consultation	388970003	new				1	
+6509771000006113	Weight reduction consultation	388975008	new				1	
+6509791000006114	Weight reduction assistance	388976009	new				1	
+6509811000006113	Weight gain regimen	388978005	new				1	
+6791981000006113	Weight control assessment	410199003	new				1	
+7297941000006116	Weight/weight ratio	444793006	new				1	
+7879461000006116	Weight	726527001	new				1	
+7879471000006111	Weight (property)	726527001	new				1	
+8268241000006115	Weight chart	820441000000103	new				1	

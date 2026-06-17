@@ -1,0 +1,54 @@
+medcodeid	term	cat	value	borderline	high_risk
+12622041000006111	HbA1c (haemoglobin A1c) molar concentration in blood	old	1		
+129761000000114	Haemoglobin A1c level	old	1		
+1700711000006113	Haemoglobin A1c level - International Federation of Clinical Chemistry and Laboratory Medicine standardised	old	1		
+1927791000006119	Raised HbA1c level	old	1		
+2154205011	Total glycosylated haemoglobin level	old	1		
+257619018	Hb. A1C < 7% - good control	old			
+257620012	Hb. A1C 7-10% - borderline	old		1	
+257621011	Hb. A1C > 10% - bad control	old			1
+257623014	Hb. A1C - diabetic control	old	1		
+3199161000006117	Haemoglobin A1c measurement	old	1		
+3199181000006110	HbA1c - Haemoglobin A1c level	old	1		
+3199191000006113	HbA1c - Hemoglobin A1c level	old	1		
+404444016	Haemoglobin A1C - diabetic control interpretation	old	1		
+451418011	Haemoglobin A1 level	old	1		
+453910015	Haemoglobin A1C - diabetic control finding	old	1		
+457953019	HbA1 level (Diabetes Control and Complications Trial aligned)	old	1		
+457954013	HbA1c level (Diabetes Control and Complications Trial aligned)	old	1		
+6036701000006116	HbA1c measurement (DCCT aligned)	old	1		
+6036711000006118	HbA1c level (DCCT aligned)	old	1		
+7285141000006111	HBA1c (Haemoglobin A1c) level	old	1		
+7285151000006113	HBA1c (Hemoglobin A1c) level	old	1		
+7297311000006119	High haemoglobin A1c level	old	1		
+7960861000006110	Glycated haemoglobin	old	1		
+7960871000006115	Glycated hemoglobin	old	1		
+7960891000006119	Glycated haemoglobin-A1c	old	1		
+7960911000006117	HbA1c - Glycated hemoglobin-A1c	old	1		
+7960921000006113	HbA1c - Glycated haemoglobin-A1c	old	1		
+803891000006119	Glycated haemoglobin	old	1		
+8121171000006116	Hb A1c (Haemoglobin A1c) measurement - IFCC (International Federation of Clinical Chemistry and Laboratory Medicine) standardised	old	1		
+8121181000006118	Hb A1c (Haemoglobin A1c) level - IFCC (International Federation of Clinical Chemistry and Laboratory Medicine) standardised	old	1		
+817471000006110	Haemoglobin A1c less than 7% indicating good diabetic control	old			
+817481000006113	Haemoglobin A1c greater than 10% indicating poor diabetic control	old			1
+817491000006111	Haemoglobin A1c between 7%-10% indicating borderline diabetic control	old		1	
+1986181000006111	HbA1c (haemoglobin A1c) level (diagnostic reference range) - IFCC (International Federation of Clinical Chemistry and Laboratory Medicine) standardised	new	1		
+1986191000006114	HbA1c (haemoglobin A1c) level (monitoring ranges) - IFCC (International Federation of Clinical Chemistry and Laboratory Medicine) standardised	new	1		
+2397571000000119	Haemoglobin A1c (diagnostic reference range)	new	1		
+2397611000000111	Haemoglobin A1c (monitoring ranges)	new	1		
+2160141012	HBA1c target	new	1		
+1753211000006115	HbA1c (haemoglobin A1c) target level - IFCC (International Federation of Clinical Chemistry and Laboratory Medicine) standardised	new	1		
+14368911000006117	Haemoglobin A1c measurement - International Federation of Clinical Chemistry and Laboratory Medicine standardised	new	1		
+14500411000006110	Haemoglobin A1c less than 7 percent indicating good diabetic control	new			
+14500421000006119	Haemoglobin A1c between 7 percent to 10 percent indicating borderline diabetic control	new		1	
+14500431000006116	Haemoglobin A1c greater than 10 percent indicating poor diabetic control	new			1
+15098111000006110	haemoglobin A1c diagnostic reference range molar concentration in blood	new	1		
+15099641000006113	HbA1c (glycated haemoglobin A1c)/HbA1 (haemoglobin A1) percent in blood	new	1		
+15102281000006115	Haemoglobin A1c monitoring range molar concentration in blood	new	1		
+5417451000006114	Glycosylated haemoglobin	new	1		
+6764281000006115	Haemoglobin A1c (HBA1c) target	new	1		
+7318681000006111	Haemoglobin A1c target value using International Federation of Clinical Chemistry and Laboratory Medicine standardised method	new	1		
+6764261000006113	HBA1c target	new	1		
+7318701000006114	HbA1c (haemoglobin A1c) target - IFCC (International Federation of Clinical Chemistry and Laboratory Medicine) standardised	new	1		
+6764291000006117	Hemoglobin A1c (HBA1c) target	new	1		
+6764271000006118	Target HbA1c level	new	1		

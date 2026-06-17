@@ -1,0 +1,279 @@
+medcodeid	snomedctconceptid	term	greenbook	alcohol	viralhepatitis
+103853010	62484002	hepatic fibrosis	0	2	2
+11267010	6183001	indian childhood cirrhosis	1	0	0
+113108015	68094008	congenital hypoplasia of bile duct	1	0	0
+114801000006118	173617001	tanner devascularisation for bleeding varices	0	2	2
+12061221000006116	767809001	Chronic hepatitis C caused by hepatitis C virus genotype 6	1	0	1
+12064771000006114	768006009	Chronic hepatitis C caused by Hepatitis C virus genotype 3	1	0	1
+12066941000006110	768127002	Chronic hepatitis C caused by Hepatitis C virus genotype 1	1	0	1
+12070031000006113	768288001	Chronic hepatitis C caused by Hepatitis C virus genotype 1b	1	0	1
+12070041000006115	768289009	Chronic hepatitis C caused by Hepatitis C virus genotype 1a	1	0	1
+120980011	72836002	Hepatic coma	0	2	2
+1216060010	17709002	oesophageal varices with bleeding	0	2	2
+1222437010	20415001	alper's disease	0	0	0
+1232261014	61977001	chronic viral hepatitis b	1	0	1
+123999018	74669004	congestive cirrhosis	1	2	2
+12456711000006114	400381000000101	[v]assessment for liver transplant	0	2	2
+126721013	76301009	florid cirrhosis	1	2	2
+127487019	76783007	chronic hepatitis	1	2	2
+128627011	77480004	biliary atresia	1	0	0
+13938561000006110	838380002	Chronic hepatitis B with hepatitis C and hepatitis D	1	0	1
+14071021000006114	186624004	Hepatic coma due to acute hepatitis B with delta agent	0	0	1
+14146411000006112	897004000	Oesophageal varices due to cirrhosis of liver	1	2	2
+14146421000006116	897005004	Oesophageal varices due to cirrhosis of liver caused by alcohol	1	1	0
+150964016	91109007	gastric varices	0	2	2
+15325021000006118	897005004	Oesophageal varices due to alcoholic cirrhosis of liver	1	1	0
+1544611000006117	426841006	fibreopt endoscop rubber band ligation of upper git varices	0	2	2
+161771000006119	265451009	sawaguchi roux-en-y procedure for biliary atresia	1	0	0
+163571000006112	173660005	rigid oesophagoscopic injection sclerotherapy oesoph varices	0	2	2
+1680591000006117	362421000000102	chronic hepatitis annual review - enhanced services admin	1	2	2
+1736361000000112	776981000000103	cystic fibrosis related cirrhosis	1	0	0
+1786211000006116	197321007	Fatty liver	0	2	0
+1786709019	399126000	pigmentary cirrhosis of liver	1	0	0
+179049010	111896003	Viral hepatitis without hepatic coma	1	0	1
+17930015	10295004	chronic viral hepatitis	1	0	1
+1850901000006115	1850901000006104	reason for influenza vaccine - chronic liver disease	0	2	2
+211821000006111	43904005	postnecrotic cirrhosis of liver	1	2	2
+21289010	12368000	secondary biliary cirrhosis	1	0	0
+2159899016	408335007	autoimmune hepatitis	1	0	0
+221111000000114	266468003	cirrhosis - non alcoholic	1	0	2
+221941000000113	77480004	atresia of bile duct	1	0	0
+225661000006111	174426002	piggy back liver transplant	0	2	2
+226161000006113	197300007	pipe-stem portal cirrhosis	1	0	0
+24192017	14223005	oesophageal varices without bleeding	0	2	2
+251929017	161671001	H/O: liver recipient	0	2	2
+					
+2560511000006119	3860006	Structure of transplanted liver	0	2	2
+2560521000006110	3860006	Transplanted liver	0	2	2
+2576980018	419728003	portal cirrhosis	1	2	2
+2579818016	419728003	laennec's cirrhosis	1	1	0
+267161000006118	173679008	oesophageal tamponade	0	2	2
+2675247013	427022004	liver disease due to cystic fibrosis	0	0	0
+2676200013	426356008	orthotopic transplantation of whole liver	0	2	2
+268812014	173617001	open operations on oesophageal varices	0	2	2
+268819017	173621008	open injection sclerotherapy to oesophageal varices	0	2	2
+268827014	173617001	open operation on oesophageal varices nos	0	2	2
+268885015	173641003	fibreoptic endoscopic banding of oesophageal varices	0	2	2
+268957016	173661009	rigid oesophagoscopic banding of oesophageal varices	0	2	2
+270232016	174427006	replacement of previous liver transplant	0	2	2
+270233014	18027006	other specified transplantation of liver	0	2	2
+270234015	18027006	transplantation of liver nos	0	2	2
+2754711000006112	16060001	viral hepatitis a with hepatic coma	0	0	1
+2781011000006119	17709002	bleeding oesophageal varices	0	2	2
+2781021000006110	17709002	bleeding esophageal varices	0	2	2
+2781041000006115	17709002	oesophageal varices with haemorrhage	0	2	2
+2786011000006112	18027006	hepatic transplantation	0	2	2
+2786021000006116	18027006	ltx - liver transplant	0	2	2
+2816671000006112	19943007	hepatic cirrhosis	1	2	2
+2816681000006110	19943007	cl - cirrhosis of liver	1	2	2
+2824431000006111	20415001	progressive neuronal degeneration with liver cirrhosis	1	2	2
+2847631000006117	21861000	Micronodular cirrhosis	1	2	2
+2865961000006117	22949006	Mesenteric varices	0	2	2
+286858013	16060001	viral hepatitis a with coma	0	0	1
+286862019	26206000	viral hepatitis b with coma	0	0	1
+286867013	3738000	other specified viral hepatitis with coma	0	0	1
+286868015	186628001	viral hepatitis c with coma	0	0	1
+286869011	3738000	other specified viral hepatitis with hepatic coma nos	0	0	1
+286876018	3738000	unspecified viral hepatitis with coma	0	0	1
+286879013	186639003	chronic viral hepatitis b without delta-agent	1	0	1
+288169017	10295004	[x]other chronic viral hepatitis	1	0	1
+288170016	10295004	"[x]chronic viral hepatitis, unspecified"	1	0	1
+288171017	40946000	[x]unspecified viral hepatitis with coma	0	0	1
+2896171000006116	24807004	Bleeding gastric varices	0	2	2
+2960621000006118	28670008	esophageal varices	0	2	2
+2960631000006115	28670008	ov - oesophageal varices	0	2	2
+2960641000006113	28670008	oesophageal varix	0	2	2
+2960651000006110	28670008	esophageal varix	0	2	2
+2969211000006118	29185008	Steatosis	0	2	0
+300775019	195474004	oesophageal varices in diseases ec	0	2	2
+300776018	195475003	oesophageal varices with bleeding in diseases ec	0	2	2
+300779013	195476002	oesophageal varices without bleeding in diseases ec	0	2	2
+300784019	195474004	oesophageal varices in diseases ec nos	0	2	2
+300993011	28670008	[x]oesophageal varices in diseases classified elsewhere	0	2	2
+3010811000006111	31712002	primary biliary cholangitis	0	0	0
+3011301000006112	31742004	arteriohepatic dysplasia	0	0	0
+303393017	197279005	cirrhosis and chronic liver disease	1	2	2
+303401012	197284004	chronic active hepatitis	1	2	2
+303404016	197284004	autoimmune chronic active hepatitis	1	0	0
+303409014	76783007	chronic hepatitis unspecified	1	2	2
+303410016	76783007	chronic hepatitis nos	1	2	2
+303414013	197291001	unilobular portal cirrhosis	1	2	2
+303419015	197293003	diffuse nodular cirrhosis	1	2	2
+303420014	197294009	fatty portal cirrhosis	1	2	2
+303425016	197296006	capsular portal cirrhosis	1	2	2
+303433015	197299004	pigmentary portal cirrhosis	1	0	0
+303435010	197301006	toxic portal cirrhosis	1	2	0
+303437019	197303009	bacterial portal cirrhosis	1	2	2
+303438012	301811001	cardituberculous cirrhosis	1	0	0
+303439016	197305002	syphilitic portal cirrhosis	1	0	0
+303440019	197306001	zooparasitic portal cirrhosis	1	0	0
+303441015	235896001	infectious cirrhosis nos	1	0	1
+303442010	419728003	portal cirrhosis unspecified	1	2	2
+303452014	197310003	biliary cirrhosis of children	1	0	0
+303453016	1761006	biliary cirrhosis nos	1	2	2
+303456012	79720007	other non-alcoholic chronic liver disease	0	0	2
+303457015	197315008	Non-alcoholic fatty liver	0	0	0
+303458013	197316009	portal fibrosis without cirrhosis	0	2	2
+303463012	197321007	Steatosis of liver	0	2	0
+303464018	328383001	other non-alcoholic chronic liver disease nos	0	0	2
+303465017	328383001	chronic liver disease nos	0	2	2
+303466016	197324004	liver abscess and sequelae of chronic liver disease	0	2	2
+303489012	197324004	liver abscess and chronic liver disease causing sequelae nos	0	2	2
+303515012	197359004	toxic liver disease with chronic persistent hepatitis	1	2	2
+303516013	197360009	toxic liver disease with chronic lobular hepatitis	1	2	2
+303517016	197361008	toxic liver disease with chronic active hepatitis	1	2	2
+303518014	197362001	toxic liver disease with fibrosis and cirrhosis of liver	1	2	2
+303525019	197368002	hepatic granulomas in sarcoidosis	0	0	0
+303614019	197441003	primary sclerosing cholangitis	0	0	0
+303781011	19943007	[x]other and unspecified cirrhosis of liver	1	2	2
+30458014	18027006	transplantation of liver	0	2	2
+3059491000006115	34742003	pht - portal hypertension	0	2	2
+31211000006119	174425003	orthotopic transplantation of liver	0	2	2
+314032018	204781002	congenital absence of hepatic ducts	1	0	0
+314033011	204781002	agenesis of hepatic ducts	1	0	0
+314034017	204782009	atresia of hepatic ducts	1	0	0
+314035016	77480004	biliary atresia nos	1	0	0
+3175071000006117	41889008	cph - chronic persistent hepatitis	1	2	2
+3206871000006111	43904005	macronodular cirrhosis	1	2	2
+324976011	213153001	liver transplant failure and rejection	0	2	2
+325081012	213231008	hepatorenal syndrome as a complication of care	0	2	2
+3268012	1287007	congenital absence of bile duct	1	0	0
+3269016	1287007	agenesis of bile duct	1	0	0
+3315041000006111	50325005	Alcoholic steatosis	0	1	0
+3315061000006110	50325005	Alcoholic fatty liver disease	0	1	0
+3331291000006117	51292008	hepatorenal failure	0	2	2
+3427151000006119	57052009	Bleeding varices	0	2	2
+350682019	234054006	Broad ligament varices	0	2	2
+3507191000006112	61977001	chronic type b viral hepatitis	1	0	1
+3515305014	735733008	Cirrhosis of liver with primary sclerosing cholangitis	1	0	0
+3515871000006112	62484002	fibrosis of liver	0	2	2
+352566017	235212007	sengstaken intubation of oesophagus	0	2	2
+352567014	235212007	blakemore intubation of oesophagus	0	2	2
+352929018	235458006	exploration of liver transplant	0	2	2
+3532180010	737297006	liver transplant recipient	0	2	2
+353580016	235869004	chronic viral hepatitis b with delta-agent	1	0	1
+353594015	235880004	alcoholic fibrosis and sclerosis of liver	0	1	0
+353595019	235881000	alcoholic hepatic failure	0	1	0
+353613017	19943007	cirrhosis of liver nos	1	2	2
+353621011	235895002	"laennec's cirrhosis, non-alcoholic"	1	0	2
+353625019	235899008	hepatic sclerosis	0	2	2
+353627010	235901004	hepatic fibrosis with hepatic sclerosis	0	2	2
+3691701000006116	73282006	Endoscopic injection of oesophageal varices	0	2	2
+3713561000006119	74669004	cardiac cirrhosis	0	0	0
+3713571000006114	74669004	congestive cirrhosis	1	2	2
+3760671000006116	77480004	congenital biliary atresia	1	0	0
+3760691000006115	77480004	atresia of bile ducts	1	0	0
+376141000000113	174425003	orthotopic transplantation of liver nec	0	2	2
+3796401000006114	79720007	fatty metamorphosis of liver	0	2	0
+3847441000006119	82821008	congenital atresia of extrahepatic bile duct	1	0	0
+3847451000006117	82821008	extrahepatic biliary atresia	1	0	0
+394102015	173617001	other specified open operation on oesophageal varices	0	2	2
+394251013	265451009	roux-en-y procedure for biliary atresia	1	0	0
+396390012	266469006	multilobular portal cirrhosis	1	2	2
+396391011	266470007	cardiac portal cirrhosis	1	0	0
+396392016	266471006	juvenile portal cirrhosis	1	0	0
+396393014	266468003	non-alcoholic cirrhosis nos	1	0	2
+396394015	235856003	other sequelae of chronic liver disease	0	2	2
+3980471000006110	91109007	gastric varix	0	2	2
+4044018	1761006	biliary cirrhosis	1	2	2
+4353641000006110	123604002	Toxic cirrhosis	1	2	0
+4355091000006112	123716002	Latent cirrhosis	1	2	2
+4355101000006118	123717006	Advanced cirrhosis	1	2	2
+4407011000006114	128302006	chronic type c viral hepatitis	1	0	1
+451124014	307757001	chronic alcoholic hepatitis	1	1	0
+451442010	308129003	oesophageal varices in cirrhosis of the liver	1	2	2
+453265010	309783001	oesophageal varices in alcoholic cirrhosis of the liver	1	1	0
+456800015	28670008	oesophageal varices nos	0	2	2
+460651015	737297006	[v]liver transplanted	0	2	2
+461319017	400381000000101	[v]assessment for liver transplant	0	2	2
+4656741000006118	173639004	fibreoptic oesophagoscopy and injection sclerotherapy of varices	0	2	2
+4656781000006112	173641003	fibreoptic oesophagoscopy and banding of oesophageal varices	0	2	2
+4656791000006110	173641003	fiberoptic endoscopic banding of esophageal varices	0	2	2
+4657131000006113	173660005	rigid oesophagoscopy and injection sclerotherapy of varices	0	2	2
+4657171000006111	173661009	rigid oesophagoscopy and banding of oesophageal varices	0	2	2
+4657181000006114	173661009	rigid esophagoscopic banding of esophageal varices	0	2	2
+4657381000006111	173679008	balloon tamponade of oesophagus	0	2	2
+4661751000006118	174425003	orthotopic liver transplant	0	2	2
+4661791000006112	174426002	piggy-back liver transplant	0	2	2
+476611000006116	420054005	alcoholic cirrhosis of liver	1	1	0
+477604016	15999000	mixed portal cirrhosis	1	2	2
+4779691000006115	195474004	oesophageal varices associated with another disorder	0	2	2
+4779721000006113	195475003	"oesophageal varices with bleeding, associated with another disorder"	0	2	2
+4779751000006116	195476002	"oesophageal varices without bleeding, associated with another disorder"	0	2	2
+4787291000006118	197315008	NAFLD - Nonalcoholic fatty liver disease	0	0	0
+4787861000006113	197441003	psc - primary sclerosing cholangitis	0	0	0
+48003016	28670008	oesophageal varices	0	2	2
+493707012	43904005	hypertrophic portal cirrhosis	1	2	2
+500401000006116	174426002	auxillary liver transplant	0	2	2
+5076631000006115	235184005	Operation on oesophageal varices	0	2	2
+5077141000006116	235212007	balloon tamponade of oesophagus using sengstaken-blakemore tube	0	2	2
+5086651000006118	235869004	chronic viral hepatitis b with hepatitis d	1	0	1
+5086951000006114	235889003	Drug-induced chronic hepatitis	1	0	0
+5087201000006117	235910007	Liver transplant disorder	0	2	2
+5087211000006119	235911006	Liver transplant rejection	0	2	2
+511611000006113	77480004	bile duct atresia	1	0	0
+5161081000006117	241472007	US scan of transplant liver	0	0	0
+5161091000006119	241472007	Ultrasound scan of transplant liver	0	0	0
+52980015	31712002	primary biliary cirrhosis	0	2	2
+53033015	31742004	alagille syndrome	0	2	2
+538081000000115	773411000000107	compensation for liver failure	0	2	2
+538101000000114	773411000000107	compensation for liver failure nos	1	0	2
+538121000000117	773411000000107	other specified compensation for liver failure	1	0	0
+5493051000006111	266468003	cirrhosis of liver not due to alcohol	0	2	0
+550431000006116	197284004	childhood function cirrhosis	1	0	0
+5517761000006110	270881008	Visceral steatosis	1	0	2
+5524681000006114	271440004	cirrhosis secondary to cholestasis	1	0	1
+553311000006111	197284004	chronic aggressive hepatitis	1	0	1
+557071000006112	128302006	chronic viral hepatitis c	1	0	0
+557081000006110	10295004	"chronic viral hepatitis, unspecified"	0	2	2
+55851000006118	271440004	xanthomatous portal cirrhosis			
+57989014	34742003	portal hypertension			
+5914691000006111	303086007	Duodenal varices	0	2	2
+603321000006118	89580002	cryptogenic cirrhosis of liver	1	0	0
+6349661000006117	371139006	Early cirrhosis	1	2	2
+660151000006116	82821008	extrahepatic atresia of bile duct	1	0	0
+683211000000113	362421000000102	chronic hepatitis annual review	1	2	2
+6941941000006119	419728003	pc - portal cirrhosis	1	2	2
+6947461000006115	420054005	alcoholic cirrhosis	1	1	0
+6947471000006110	420054005	alcoholic liver cirrhosis	1	1	0
+69895016	41889008	chronic persistent hepatitis	1	2	2
+7043971000006117	425413006	Drug-induced cirrhosis of liver	1	0	0
+7065101000006116	426841006	fiberoptic endoscopic rubber band ligation of upper gastrointestinal tract varices	0	2	2
+708811000006119	173639004	fibreoptic endoscopic injection sclerotherapy oesoph varices	0	2	2
+7133411000006113	431222008	Acute rejection of liver transplant	0	2	2
+731231000006114	43904005	macronodular cirrhosis of liver	1	2	2
+7329201000006115	446739005	Endoscopy of upper gastrointestinal tract and banding of oesophageal varices	0	2	2
+7329261000006119	446740007	Banding of gastric varices	0	2	2
+7329361000006112	446743009	Endoscopy of upper gastrointestinal tract and banding of gastric varices	0	2	2
+737961000006116	67364009	local ligation of oesophageal varices	0	2	2
+739931000006118	88797001	"liver transplant with complication, without blame"	0	2	2
+768541000006118	253807009	intrahepatic atresia of bile duct	1	0	0
+7743871000006114	716203000	Decompensated cirrhosis of liver	1	2	2
+7743881000006112	716203000	Decompensated cirrhosis	1	2	2
+7763571000006119	717865007	Gastric varices without bleeding	0	2	2
+7767231000006112	718078008	Doppler ultrasound scan of transplanted liver	0	2	2
+7813031000006112	721160006	Downhill varices of oesophagus	0	2	2
+7821651000006119	721711009	Autoimmune hepatitis type 1	1	0	0
+7821661000006117	721712002	Autoimmune hepatitis type 2	1	0	0
+7837271000006119	722866000	Non-alcoholic fatty liver disease without non-alcoholic steatohepatitis	0	0	0
+7857521000006118	724535001	Varices of small intestine	0	2	2
+7966981000006110	831000119103	Cirrhosis of liver due to chronic hepatitis C	1	0	1
+8032261000006117	103611000119102	Cirrhosis of liver due to hepatitis B	1	0	1
+803961000006119	29633007	glycogenosis with hepatic cirrhosis	1	2	2
+820371000006114	270881008	Hepatic familial steatosis	0	0	0
+820381000006112	62484002	hepatic fibrosis	0	2	2
+822591000006117	174426002	heterotopic transplantation of liver	0	2	2
+8325771000006113	911671000000103	Ultrasound guided biopsy of transplanted liver			
+83834016	50325005	Alcoholic fatty liver	0	1	0
+8458711000006115	1082601000119104	Ascites due to alcoholic cirrhosis	1	1	0
+851341000006110	851341000006106	Fatty liver	0	2	0
+85441018	51292008	hepatorenal syndrome	0	2	2
+862761000006111	67364009	oesophageal vessels ligated	0	2	2
+862771000006116	173621008	oesophageal varices injected	0	2	2
+864281000006116	18027006	liver transplant	0	2	2
+864291000006118	18027006	total hepatectomy	0	0	2
+906081000006114	906081000006105	[rfc] cirrhosis	1	2	2
+95368015	57339008	chronic lobular hepatitis	1	2	2
+987751000006119	173660005	oesophageal varices injected	0	2	2
+990631000006117	675401000000103	Oesophageal varices	0	2	2
+					

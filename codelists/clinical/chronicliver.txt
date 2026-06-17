@@ -1,0 +1,235 @@
+medcodeid snomedctconceptid term cat
+103853010 62484002 "hepatic fibrosis" old
+11267010 6183001 "indian childhood cirrhosis" old
+113108015 68094008 "congenital hypoplasia of bile duct" old
+114801000006118 173617001 "tanner devascularisation for bleeding varices" old
+1216060010 17709002 "oesophageal varices with bleeding" old
+1222437010 20415001 "alper's disease" old
+1232261014 61977001 "chronic viral hepatitis b" old
+123999018 74669004 "congestive cirrhosis" old
+12456711000006114 400381000000101 "[v]assessment for liver transplant" old
+126721013 76301009 "florid cirrhosis" old
+127487019 76783007 "chronic hepatitis" old
+128627011 77480004 "biliary atresia" old
+150964016 91109007 "gastric varices" old
+1544611000006117 426841006 "fibreopt endoscop rubber band ligation of upper git varices" old
+161771000006119 265451009 "sawaguchi roux-en-y procedure for biliary atresia" old
+163571000006112 173660005 "rigid oesophagoscopic injection sclerotherapy oesoph varices" old
+1680591000006117 362421000000102 "chronic hepatitis annual review - enhanced services admin" old
+1736361000000112 776981000000103 "cystic fibrosis related cirrhosis" old
+1786709019 399126000 "pigmentary cirrhosis of liver" old
+17930015 10295004 "chronic viral hepatitis" old
+1850901000006115 1850901000006104 "reason for influenza vaccine - chronic liver disease" old
+211821000006111 43904005 "postnecrotic cirrhosis of liver" old
+21289010 12368000 "secondary biliary cirrhosis" old
+2159899016 408335007 "autoimmune hepatitis" old
+221111000000114 266468003 "cirrhosis - non alcoholic" old
+221941000000113 77480004 "atresia of bile duct" old
+225661000006111 174426002 "piggy back liver transplant" old
+226161000006113 197300007 "pipe-stem portal cirrhosis" old
+24192017 14223005 "oesophageal varices without bleeding" old
+2576980018 419728003 "portal cirrhosis" old
+2579818016 419728003 "laennec's cirrhosis" old
+267161000006118 173679008 "oesophageal tamponade" old
+2675247013 427022004 "liver disease due to cystic fibrosis" old
+2676200013 426356008 "orthotopic transplantation of whole liver" old
+268812014 173617001 "open operations on oesophageal varices" old
+268819017 173621008 "open injection sclerotherapy to oesophageal varices" old
+268827014 173617001 "open operation on oesophageal varices nos" old
+268885015 173641003 "fibreoptic endoscopic banding of oesophageal varices" old
+268957016 173661009 "rigid oesophagoscopic banding of oesophageal varices" old
+270232016 174427006 "replacement of previous liver transplant" old
+270233014 18027006 "other specified transplantation of liver" old
+270234015 18027006 "transplantation of liver nos" old
+2754711000006112 16060001 "viral hepatitis a with hepatic coma" old
+2781011000006119 17709002 "bleeding oesophageal varices" old
+2781021000006110 17709002 "bleeding esophageal varices" old
+2781041000006115 17709002 "oesophageal varices with haemorrhage" old
+2786011000006112 18027006 "hepatic transplantation" old
+2786021000006116 18027006 "ltx - liver transplant" old
+2816671000006112 19943007 "hepatic cirrhosis" old
+2816681000006110 19943007 "cl - cirrhosis of liver" old
+2824431000006111 20415001 "progressive neuronal degeneration with liver cirrhosis" old
+286858013 16060001 "viral hepatitis a with coma" old
+286862019 26206000 "viral hepatitis b with coma" old
+286867013 3738000 "other specified viral hepatitis with coma" old
+286868015 186628001 "viral hepatitis c with coma" old
+286869011 3738000 "other specified viral hepatitis with hepatic coma nos" old
+286876018 3738000 "unspecified viral hepatitis with coma" old
+286879013 186639003 "chronic viral hepatitis b without delta-agent" old
+288169017 10295004 "[x]other chronic viral hepatitis" old
+288170016 10295004 "[x]chronic viral hepatitis, unspecified" old
+288171017 40946000 "[x]unspecified viral hepatitis with coma" old
+2960621000006118 28670008 "esophageal varices" old
+2960631000006115 28670008 "ov - oesophageal varices" old
+2960641000006113 28670008 "oesophageal varix" old
+2960651000006110 28670008 "esophageal varix" old
+300775019 195474004 "oesophageal varices in diseases ec" old
+300776018 195475003 "oesophageal varices with bleeding in diseases ec" old
+300779013 195476002 "oesophageal varices without bleeding in diseases ec" old
+300784019 195474004 "oesophageal varices in diseases ec nos" old
+300993011 28670008 "[x]oesophageal varices in diseases classified elsewhere" old
+3010811000006111 31712002 "primary biliary cholangitis" old
+3011301000006112 31742004 "arteriohepatic dysplasia" old
+303393017 197279005 "cirrhosis and chronic liver disease" old
+303401012 197284004 "chronic active hepatitis" old
+303404016 197284004 "autoimmune chronic active hepatitis" old
+303409014 76783007 "chronic hepatitis unspecified" old
+303410016 76783007 "chronic hepatitis nos" old
+303414013 197291001 "unilobular portal cirrhosis" old
+303419015 197293003 "diffuse nodular cirrhosis" old
+303420014 197294009 "fatty portal cirrhosis" old
+303425016 197296006 "capsular portal cirrhosis" old
+303433015 197299004 "pigmentary portal cirrhosis" old
+303435010 197301006 "toxic portal cirrhosis" old
+303437019 197303009 "bacterial portal cirrhosis" old
+303438012 301811001 "cardituberculous cirrhosis" old
+303439016 197305002 "syphilitic portal cirrhosis" old
+303440019 197306001 "zooparasitic portal cirrhosis" old
+303441015 235896001 "infectious cirrhosis nos" old
+303442010 419728003 "portal cirrhosis unspecified" old
+303452014 197310003 "biliary cirrhosis of children" old
+303453016 1761006 "biliary cirrhosis nos" old
+303456012 79720007 "other non-alcoholic chronic liver disease" old
+303458013 197316009 "portal fibrosis without cirrhosis" old
+303464018 328383001 "other non-alcoholic chronic liver disease nos" old
+303465017 328383001 "chronic liver disease nos" old
+303466016 197324004 "liver abscess and sequelae of chronic liver disease" old
+303489012 197324004 "liver abscess and chronic liver disease causing sequelae nos" old
+303515012 197359004 "toxic liver disease with chronic persistent hepatitis" old
+303516013 197360009 "toxic liver disease with chronic lobular hepatitis" old
+303517016 197361008 "toxic liver disease with chronic active hepatitis" old
+303518014 197362001 "toxic liver disease with fibrosis and cirrhosis of liver" old
+303525019 197368002 "hepatic granulomas in sarcoidosis" old
+303614019 197441003 "primary sclerosing cholangitis" old
+303781011 19943007 "[x]other and unspecified cirrhosis of liver" old
+30458014 18027006 "transplantation of liver" old
+3059491000006115 34742003 "pht - portal hypertension" old
+31211000006119 174425003 "orthotopic transplantation of liver" old
+314032018 204781002 "congenital absence of hepatic ducts" old
+314033011 204781002 "agenesis of hepatic ducts" old
+314034017 204782009 "atresia of hepatic ducts" old
+314035016 77480004 "biliary atresia nos" old
+3175071000006117 41889008 "cph - chronic persistent hepatitis" old
+3206871000006111 43904005 "macronodular cirrhosis" old
+324976011 213153001 "liver transplant failure and rejection" old
+325081012 213231008 "hepatorenal syndrome as a complication of care" old
+3268012 1287007 "congenital absence of bile duct" old
+3269016 1287007 "agenesis of bile duct" old
+3331291000006117 51292008 "hepatorenal failure" old
+3336411000006117 51615001 "cirrhosis of lung" old
+3507191000006112 61977001 "chronic type b viral hepatitis" old
+3515871000006112 62484002 "fibrosis of liver" old
+352566017 235212007 "sengstaken intubation of oesophagus" old
+352567014 235212007 "blakemore intubation of oesophagus" old
+352929018 235458006 "exploration of liver transplant" old
+3532180010 737297006 "liver transplant recipient" old
+353580016 235869004 "chronic viral hepatitis b with delta-agent" old
+353594015 235880004 "alcoholic fibrosis and sclerosis of liver" old
+353595019 235881000 "alcoholic hepatic failure" old
+353613017 19943007 "cirrhosis of liver nos" old
+353621011 235895002 "laennec's cirrhosis, non-alcoholic" old
+353625019 235899008 "hepatic sclerosis" old
+353627010 235901004 "hepatic fibrosis with hepatic sclerosis" old
+3713561000006119 74669004 "cardiac cirrhosis" old
+3713571000006114 74669004 "congestive cirrhosis" old
+3760671000006116 77480004 "congenital biliary atresia" old
+3760691000006115 77480004 "atresia of bile ducts" old
+376141000000113 174425003 "orthotopic transplantation of liver nec" old
+3796401000006114 79720007 "fatty metamorphosis of liver" old
+3847441000006119 82821008 "congenital atresia of extrahepatic bile duct" old
+3847451000006117 82821008 "extrahepatic biliary atresia" old
+394102015 173617001 "other specified open operation on oesophageal varices" old
+394251013 265451009 "roux-en-y procedure for biliary atresia" old
+396390012 266469006 "multilobular portal cirrhosis" old
+396391011 266470007 "cardiac portal cirrhosis" old
+396392016 266471006 "juvenile portal cirrhosis" old
+396393014 266468003 "non-alcoholic cirrhosis nos" old
+396394015 235856003 "other sequelae of chronic liver disease" old
+3980471000006110 91109007 "gastric varix" old
+4044018 1761006 "biliary cirrhosis" old
+4407011000006114 128302006 "chronic type c viral hepatitis" old
+451124014 307757001 "chronic alcoholic hepatitis" old
+451442010 308129003 "oesophageal varices in cirrhosis of the liver" old
+453265010 309783001 "oesophageal varices in alcoholic cirrhosis of the liver" old
+456800015 28670008 "oesophageal varices nos" old
+460651015 737297006 "[v]liver transplanted" old
+461319017 400381000000101 "[v]assessment for liver transplant" old
+4656741000006118 173639004 "fibreoptic oesophagoscopy and injection sclerotherapy of varices" old
+4656781000006112 173641003 "fibreoptic oesophagoscopy and banding of oesophageal varices" old
+4656791000006110 173641003 "fiberoptic endoscopic banding of esophageal varices" old
+4657131000006113 173660005 "rigid oesophagoscopy and injection sclerotherapy of varices" old
+4657171000006111 173661009 "rigid oesophagoscopy and banding of oesophageal varices" old
+4657181000006114 173661009 "rigid esophagoscopic banding of esophageal varices" old
+4657381000006111 173679008 "balloon tamponade of oesophagus" old
+4661751000006118 174425003 "orthotopic liver transplant" old
+4661791000006112 174426002 "piggy-back liver transplant" old
+476611000006116 420054005 "alcoholic cirrhosis of liver" old
+477604016 15999000 "mixed portal cirrhosis" old
+4779691000006115 195474004 "oesophageal varices associated with another disorder" old
+4779721000006113 195475003 "oesophageal varices with bleeding, associated with another disorder" old
+4779751000006116 195476002 "oesophageal varices without bleeding, associated with another disorder" old
+4787861000006113 197441003 "psc - primary sclerosing cholangitis" old
+48003016 28670008 "oesophageal varices" old
+493707012 43904005 "hypertrophic portal cirrhosis" old
+500401000006116 174426002 "auxillary liver transplant" old
+5077141000006116 235212007 "balloon tamponade of oesophagus using sengstaken-blakemore tube" old
+5086651000006118 235869004 "chronic viral hepatitis b with hepatitis d" old
+511611000006113 77480004 "bile duct atresia" old
+52980015 31712002 "primary biliary cirrhosis" old
+53033015 31742004 "alagille syndrome" old
+538081000000115 773411000000107 "compensation for liver failure" old
+538101000000114 773411000000107 "compensation for liver failure nos" old
+538121000000117 773411000000107 "other specified compensation for liver failure" old
+5493051000006111 266468003 "cirrhosis of liver not due to alcohol" old
+550431000006116 197284004 "childhood function cirrhosis" old
+5524681000006114 271440004 "cirrhosis secondary to cholestasis" old
+553311000006111 197284004 "chronic aggressive hepatitis" old
+557071000006112 128302006 "chronic viral hepatitis c" old
+557081000006110 10295004 "chronic viral hepatitis, unspecified" old
+55851000006118 271440004 "xanthomatous portal cirrhosis" old
+57989014 34742003 "portal hypertension" old
+603321000006118 89580002 "cryptogenic cirrhosis of liver" old
+660151000006116 82821008 "extrahepatic atresia of bile duct" old
+683211000000113 362421000000102 "chronic hepatitis annual review" old
+6941941000006119 419728003 "pc - portal cirrhosis" old
+6947461000006115 420054005 "alcoholic cirrhosis" old
+6947471000006110 420054005 "alcoholic liver cirrhosis" old
+69895016 41889008 "chronic persistent hepatitis" old
+7065101000006116 426841006 "fiberoptic endoscopic rubber band ligation of upper gastrointestinal tract varices" old
+708811000006119 173639004 "fibreoptic endoscopic injection sclerotherapy oesoph varices" old
+731231000006114 43904005 "macronodular cirrhosis of liver" old
+737961000006116 67364009 "local ligation of oesophageal varices" old
+739931000006118 88797001 "liver transplant with complication, without blame" old
+768541000006118 253807009 "intrahepatic atresia of bile duct" old
+803961000006119 29633007 "glycogenosis with hepatic cirrhosis" old
+820381000006112 62484002 "hepatic fibrosis" old
+822591000006117 174426002 "heterotopic transplantation of liver" old
+85441018 51292008 "hepatorenal syndrome" old
+85961019 266368002 "cirrhosis of lung" old
+862761000006111 67364009 "oesophageal vessels ligated" old
+862771000006116 173621008 "oesophageal varices injected" old
+864281000006116 18027006 "liver transplant" old
+864291000006118 18027006 "total hepatectomy" old
+906081000006114 906081000006105 "[rfc] cirrhosis" old
+95368015 57339008 "chronic lobular hepatitis" old
+987751000006119 173660005 "oesophageal varices injected" old
+12061221000006116 767809001 "Chronic hepatitis C caused by hepatitis C virus genotype 6" new
+12064771000006114 768006009 "Chronic hepatitis C caused by Hepatitis C virus genotype 3" new
+12066941000006110 768127002 "Chronic hepatitis C caused by Hepatitis C virus genotype 1" new
+12070031000006113 768288001 "Chronic hepatitis C caused by Hepatitis C virus genotype 1b" new
+12070041000006115 768289009 "Chronic hepatitis C caused by Hepatitis C virus genotype 1a" new
+13938561000006110 838380002 "Chronic hepatitis B with hepatitis C and hepatitis D" new
+4355101000006118 123717006 "Advanced cirrhosis" new
+8458711000006115 1082601000119104 "Ascites due to alcoholic cirrhosis" new
+7821651000006119 721711009 "Autoimmune hepatitis type 1" new
+7821661000006117 721712002 "Autoimmune hepatitis type 2" new
+7743881000006112 716203000 "Decompensated cirrhosis" new
+5086951000006114 235889003 "Drug-induced chronic hepatitis" new
+6349661000006117 371139006 "Early cirrhosis" new
+4355091000006112 123716002 "Latent cirrhosis" new
+2847631000006117 21861000 "Micronodular cirrhosis" new
+4353641000006110 123604002 "Toxic cirrhosis" new
+179049010 111896003 "Viral hepatitis without hepatic coma" new
+120980011 72836002 "Hepatic coma" new
+14071021000006114 186624004 "Hepatic coma due to acute hepatitis B with delta agent" new

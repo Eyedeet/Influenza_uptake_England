@@ -1,0 +1,374 @@
+---
+title: "Plots for main paper and supplements"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE)
+
+# Script run in RStudio from folder containing:
+## yearly_uptake_by_group.csv - produced by script '14_descriptive_analysis.R'
+## Ratio_of_ratios_collated.csv - produced by script '15_ratio_of_ratios.R'
+## uptake_change_2023_2019.csv - derived from absolute coverage estimates in yearly_uptake_by_group.csv
+
+## Import libraries
+library('tidyverse')
+library('kableExtra')
+library('cowplot')
+library('scales')
+library('ComplexUpset')
+
+# Read in coverage data
+a = read.csv("yearly_uptake_by_group.csv")
+
+# Extract risk groups
+clinical_groups = unique(a$group)
+
+# Read in rate ratio data
+b = read.csv("Ratio_of_ratios_collated.csv")
+
+# Read in overall change data
+c = read.csv("uptake_change_2023_2019.csv") # Derived by extracting absolute coverage estimates from yearly_uptake_by_group.csv
+
+# Extract comparison years
+b$year_1 = NA
+b$year_1[grepl("vs. 2020/21", b$years)] = 2020
+b$year_1[grepl("vs. 2021/22", b$years)] = 2021
+b$year_1[grepl("vs. 2022/23", b$years)] = 2022
+b$year_1[grepl("vs. 2023/24", b$years)] = 2023
+b$year_0 = NA
+b$year_0[grepl("2019/20 vs.", b$years)] = 2019
+b$year_0[grepl("2020/21 vs.", b$years)] = 2020
+b$year_0[grepl("2021/22 vs.", b$years)] = 2021
+b$year_0[grepl("2022/23 vs.", b$years)] = 2022
+b$strata[b$strata=="Overall"] = "All"
+all(a$strata %in% clinical_groups)
+
+# Collate data for primary analyses
+summary_df = data.frame(
+  year = rep(2019:2023, each=44),
+  group = rep(rep(clinical_groups, each=4),5),
+  age_group = rep(rep(c("All", "40-49", "50-64", "65-69"),11),5)
+)
+
+for (i in 1:nrow(summary_df)) {
+  year_x = summary_df$year[i]
+  group_x = summary_df$group[i]
+  age_x = summary_df$age_group[i]
+  
+  a_sub = subset(a, year==year_x & group==group_x & age_group==age_x)
+  print(nrow(a_sub))
+  summary_df$N[i] = a_sub$N
+  summary_df$N_vax[i] = a_sub$N_vax
+  summary_df$exposure[i] = a_sub$exposure
+  summary_df$prop_vax[i] = a_sub$prop_vax
+  summary_df$ir_py[i] = a_sub$ir_py
+  summary_df$ir_py_lower[i] = a_sub$ir_py_lower
+  summary_df$ir_py_upper[i] = a_sub$ir_py_upper
+  
+  if (year_x == 2019 | age_x=="All") {
+     summary_df$IRR[i] = NA
+     summary_df$IRR_lower[i] = NA
+     summary_df$IRR_upper[i] = NA
+  } else {
+    b_sub = subset(b, year_1==year_x & year_0==(year_x-1) & 
+                     strata==group_x & ages==age_x)
+    print(nrow(b_sub))
+    summary_df$IRR[i] = round(b_sub$ratio_of_ratios,2)
+    summary_df$IRR_lower[i] = round(b_sub$CI_lb,2)
+    summary_df$IRR_upper[i] = round(b_sub$CI_ub,2)
+  }
+  
+  if (year_x == 2019 | age_x=="All" | age_x=="50-64") {
+     summary_df$ROR[i] = NA
+     summary_df$ROR_lower[i] = NA
+     summary_df$ROR_upper[i] = NA
+  } else{
+    b_sub = subset(b, year_1==year_x & year_0==(year_x-1) & 
+                     strata==group_x & grepl(paste0("vs. ", age_x), ages))
+    print(nrow(b_sub))
+    summary_df$ROR[i] = round(b_sub$ratio_of_ratios,2)
+    summary_df$ROR_lower[i] = round(b_sub$CI_lb,2)
+    summary_df$ROR_upper[i] = round(b_sub$CI_ub,2)
+  }
+
+}
+summary_df_core = summary_df
+
+# Add data for sensitivity
+summary_df = data.frame(
+  year = rep(2021, 44),
+  group = rep(clinical_groups, each=4),
+  age_group = rep(c("All", "40-49", "50-64", "65-69"),11)
+)
+
+for (i in 1:nrow(summary_df)) {
+  year_x = summary_df$year[i]
+  group_x = summary_df$group[i]
+  age_x = summary_df$age_group[i]
+  
+  a_sub = subset(a, year==year_x & group==group_x & age_group==age_x)
+  print(nrow(a_sub))
+  summary_df$N[i] = a_sub$N
+  summary_df$N_vax[i] = a_sub$N_vax
+  summary_df$exposure[i] = a_sub$exposure
+  summary_df$prop_vax[i] = a_sub$prop_vax
+  summary_df$ir_py[i] = a_sub$ir_py
+  summary_df$ir_py_lower[i] = a_sub$ir_py_lower
+  summary_df$ir_py_upper[i] = a_sub$ir_py_upper
+  
+  if (year_x == 2019 | age_x=="All") {
+     summary_df$IRR[i] = NA
+     summary_df$IRR_lower[i] = NA
+     summary_df$IRR_upper[i] = NA
+  } else {
+    b_sub = subset(b, year_1==year_x & year_0==(year_x-1) & 
+                     strata==group_x & ages==age_x)
+    print(nrow(b_sub))
+    summary_df$IRR[i] = round(b_sub$ratio_of_ratios,2)
+    summary_df$IRR_lower[i] = round(b_sub$CI_lb,2)
+    summary_df$IRR_upper[i] = round(b_sub$CI_ub,2)
+  }
+  
+  if (year_x == 2019 | age_x=="All" | age_x=="50-64") {
+     summary_df$ROR[i] = NA
+     summary_df$ROR_lower[i] = NA
+     summary_df$ROR_upper[i] = NA
+  } else{
+    b_sub = subset(b, year_1==year_x & year_0==(year_x-1) & 
+                     strata==group_x & grepl(paste0("vs. ",age_x), ages))
+    print(nrow(b_sub))
+    summary_df$ROR[i] = round(b_sub$ratio_of_ratios,2)
+    summary_df$ROR_lower[i] = round(b_sub$CI_lb,2)
+    summary_df$ROR_upper[i] = round(b_sub$CI_ub,2)
+  }
+
+}
+summary_df$year = "2021_sens"
+summary_df_core = rbind(summary_df_core, summary_df)
+summary_df_core$ir_summary = paste0(summary_df_core$ir_py," (",
+                                    summary_df_core$ir_py_lower,"-",
+                                    summary_df_core$ir_py_upper,")"
+                                    )
+summary_df_core$IRR_summary = paste0(summary_df_core$IRR," (",
+                                    summary_df_core$IRR_lower,"-",
+                                    summary_df_core$IRR_upper,")"
+                                    )
+summary_df_core$IRR_summary[summary_df_core$IRR_summary=="NA (NA-NA)"] = NA
+summary_df_core$ROR_summary = paste0(summary_df_core$ROR," (",
+                                    summary_df_core$ROR_lower,"-",
+                                    summary_df_core$ROR_upper,")"
+                                    )
+summary_df_core$ROR_summary[summary_df_core$ROR_summary=="NA (NA-NA)"] = NA
+
+summary_selected = summary_df_core %>%
+  select(year, group, age_group, N, N_vax, exposure, prop_vax, ir_summary, IRR_summary, ROR_summary)
+write.csv(summary_selected, "supplement.csv")
+```
+
+# Figure 1
+```{r, fig.height=7.5, fig.width=6}
+a$season = NA
+a$season[a$year==2019] = "2019/20"
+a$season[a$year==2020] = "2020/21"
+a$season[a$year==2021] = "2021/22"
+a$season[a$year==2022] = "2022/23"
+a$season[a$year==2023] = "2023/24"
+
+a1 = subset(a, group=="All" & age_group!="All")
+g1 = ggplot(a1, aes(x = season, y = prop_vax, colour=age_group, group=age_group)) +
+  geom_point(size = 2, alpha=0.8) +
+  annotate("rect", xmin = 2, xmax = 4, ymin = 25, ymax = 100, alpha = .2, fill= "#3B9AB2") +
+  geom_line() +
+  scale_y_continuous(limits=c(25,100), breaks=c(25,50,75,100)) +
+  xlab("") + ylab("Coverage (%)") +
+  theme_bw() + 
+  scale_colour_manual(values = c( "#E1AF00", "#B40F20", "#3B9AB2"), guide = guide_legend(reverse = TRUE, title = "Age group (y)")) +
+  theme(axis.title = element_text(size=11), 
+          panel.spacing = unit(0.8, "lines"),
+          plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+          axis.text = element_text(size=10), 
+          axis.text.x = element_text(angle = 45, vjust = 1, hjust=1),
+          legend.title = element_text(size = 10), 
+          legend.text = element_text(size = 10), 
+          legend.position = "right")
+
+# Update clinical risk group names
+b$strata[b$strata=="diabetes"] = "Diabetes"
+b$strata[b$strata=="heart"] = "Chronic heart disease"
+b$strata[b$strata=="liver"] = "Chronic liver disease"
+b$strata[b$strata=="lung"] = "Chronic resp. disease"
+b$strata[b$strata=="kidney"] = "Chronic kidney disease"
+b$strata[b$strata=="asplenia"] = "Asplenia"
+b$strata[b$strata=="cns"] = "Chronic neur. disease"
+b$strata[b$strata=="asthma"] = "Asthma"
+b$strata[b$strata=="immuno_sup"] = "Immunosuppression"
+b$strata[b$strata=="sev_obesity"] = "Severe obesity"
+
+# Update comparisons
+b$years[b$years == "2019/20 vs. 2020/21"] = "2020/21 vs. 2019/20"
+b$years[b$years == "2019/20 vs. 2021/22"] = "2021/22 vs. 2019/20"
+b$years[b$years == "2020/21 vs. 2021/22"] = "2021/22 vs. 2020/21"
+b$years[b$years == "2021/22 vs. 2022/23"] = "2022/23 vs. 2021/22"
+b$years[b$years == "2022/23 vs. 2023/24"] = "2023/24 vs. 2022/23"
+
+b1 = subset(b, strata=="All" & ages %in% c("40-49", "50-64", "65-69") & years != "2021/22 vs. 2019/20")
+
+g2 = ggplot(b1, aes(x = years, y = ratio_of_ratios, colour=ages, group = ages)) +
+  geom_point(size = 2, alpha=0.6, position = position_dodge(width=0.5)) +
+  geom_hline(yintercept=1, linetype="dashed") +  
+  geom_errorbar(aes(ymin=CI_lb, ymax=CI_ub),  width = 0, position = position_dodge(width=0.5)) +
+  scale_y_continuous(limits=c(0.7,1.6), breaks=c(0.8,1,1.2,1.4)) +
+  xlab("") + ylab("IRR (95% CI)") +
+  scale_x_discrete(labels = c("2020/21 vs\n2019/20", "2021/22 vs\n2020/21", "2022/23 vs\n2021/22", "2023/24 vs\n2022/23")) +
+  theme_bw() + 
+  scale_colour_manual(values = c( "#E1AF00", "#B40F20", "#3B9AB2"), guide = guide_legend(reverse = TRUE, title = "Age group (y)")) +
+  theme(axis.title = element_text(size=11), 
+          panel.spacing = unit(0.8, "lines"),
+          plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+          axis.text = element_text(size=10), 
+          axis.text.x = element_text(angle = 45, vjust = 1, hjust=1),
+          legend.title = element_text(size = 10), 
+          legend.text = element_text(size = 10), 
+          legend.position = "right")
+
+b2 = subset(b, strata=="All" & !ages %in% c("40-49", "50-64", "65-69") & years != "2021/22 vs. 2019/20")
+
+g3 = ggplot(b2, aes(x = years, y = ratio_of_ratios, colour=ages, group = ages)) +
+  geom_point(size = 2, alpha=0.6, position = position_dodge(width=0.5)) +
+  geom_hline(yintercept=1, linetype="dashed") +  
+  geom_errorbar(aes(ymin=CI_lb, ymax=CI_ub),  width = 0, position = position_dodge(width=0.5)) +
+  scale_y_continuous(limits=c(0.8,1.3), breaks=c(0.8,0.9,1,1.1,1.2)) +
+  xlab("") + ylab("Ratio of IRRs (95% CI)") +
+  scale_x_discrete(labels = c("2020/21 vs\n2019/20", "2021/22 vs\n2020/21", "2022/23 vs\n2021/22", "2023/24 vs\n2022/23")) +
+  theme_bw() + 
+  scale_colour_manual(values = c( "#E1AF00", "#3B9AB2"), guide = guide_legend(reverse = TRUE, title = "Comparison")) +
+  theme(axis.title = element_text(size=11), 
+          panel.spacing = unit(0.8, "lines"),
+          plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+          axis.text = element_text(size=10), 
+          axis.text.x = element_text(angle = 45, vjust = 1, hjust=1),
+          legend.title = element_text(size = 10), 
+          legend.text = element_text(size = 10), 
+          legend.position = "right")
+
+plot_grid(g1,g2,g3, ncol=1,  align="v")
+```
+
+# Figure 2
+```{r, fig.height=10, fig.width=9}
+a$group[a$group=="diabetes"] = "Diabetes"
+a$group[a$group=="heart"] = "Chronic heart disease"
+a$group[a$group=="liver"] = "Chronic liver disease"
+a$group[a$group=="lung"] = "Chronic resp. disease"
+a$group[a$group=="kidney"] = "Chronic kidney disease"
+a$group[a$group=="asplenia"] = "Asplenia"
+a$group[a$group=="cns"] = "Chronic neur. disease"
+a$group[a$group=="asthma"] = "Asthma"
+a$group[a$group=="immuno_sup"] = "Immunosuppression"
+a$group[a$group=="sev_obesity"] = "Severe obesity"
+a$group = factor(a$group, levels = unique(a$group))
+
+g1 = ggplot(subset(a, age_group!="All" & group!="All"), aes(x = season, y = prop_vax, colour=age_group, group=age_group)) +
+  geom_point(size = 2, alpha=0.8) +
+  annotate("rect", xmin = 2, xmax = 4, ymin = 25, ymax = 100, alpha = .2, fill= "#3B9AB2") +
+  geom_line() +
+  facet_wrap(.~ group) +
+  scale_y_continuous(limits=c(25,100), breaks=c(25,50,75,100)) +
+  xlab("") + ylab("Coverage (%)") +
+  theme_bw() + 
+  scale_colour_manual(values = c( "#E1AF00", "#B40F20", "#3B9AB2"), guide = guide_legend(reverse = TRUE, title = "Age group (y)")) +
+  theme(axis.title = element_text(size=11), 
+          panel.spacing = unit(1, "lines"),
+          plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+          axis.text = element_text(size=10), 
+          axis.text.x = element_text(angle = 45, vjust = 1, hjust=1),
+          legend.title = element_text(size = 10), 
+          legend.text = element_text(size = 10), 
+          strip.background = element_blank(), 
+          strip.text = element_text(size=10), 
+       legend.position = "right")
+
+b$strata = factor(b$strata, levels = rev(levels(a$group)))
+b1 = subset(b, ages %in% c("40-49", "50-64", "65-69") & years != "2021/22 vs. 2019/20")
+
+g2 = ggplot(b1, aes(x = strata, y = ratio_of_ratios, colour=ages, group = ages)) +
+  geom_point(size = 2, alpha=0.6, position = position_dodge(width=0.5)) +
+  geom_hline(yintercept=1, linetype="dashed") +  
+  geom_errorbar(aes(ymin=CI_lb, ymax=CI_ub),  width = 0, position = position_dodge(width=0.5)) +
+  scale_y_log10(limits=c(0.5,2), breaks=c(0.5,0.67,1,1.5,2)) +
+  xlab("") + ylab("IRR (95% CI)") +
+  theme_bw() + 
+  facet_grid(.~years) +
+  coord_flip() + 
+  scale_colour_manual(values = c( "#E1AF00", "#B40F20", "#3B9AB2"), guide = guide_legend(reverse = TRUE, title = "Age group (y)")) +
+  theme(axis.title = element_text(size=11), 
+          panel.spacing = unit(0.8, "lines"),
+          plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+          axis.text = element_text(size=10), 
+          axis.text.x = element_text(angle = 45, vjust = 1, hjust=1),
+          legend.title = element_text(size = 10), 
+          legend.text = element_text(size = 10), 
+          strip.background = element_blank(), 
+          strip.text = element_text(size=10), 
+          legend.position = "right")
+
+plot_grid(g1,g2, ncol=1, rel_heights = c(1.2,1))
+```
+
+# Supp Fig
+```{r, fig.height=5, fig.width=10}
+b2 = subset(b, !ages %in% c("40-49", "50-64", "65-69") & years != "2021/22 vs. 2019/20")
+b2$strata = factor(b2$strata, levels=rev(levels(a$group)))
+
+g3 = ggplot(b2, aes(x = strata, y = ratio_of_ratios, colour=ages, group = ages)) +
+  geom_point(size = 2, alpha=0.6, position = position_dodge(width=0.5)) +
+  geom_hline(yintercept=1, linetype="dashed") +  
+  geom_errorbar(aes(ymin=CI_lb, ymax=CI_ub),  width = 0, position = position_dodge(width=0.5)) +
+  scale_y_log10(limits=c(0.5,2), breaks=c(0.5,0.67,1,1.5,2)) +
+  xlab("") + ylab("Ratio of IRRs (95% CI)") +
+  theme_bw() + 
+  facet_grid(.~years) +
+  coord_flip() + 
+  scale_colour_manual(values = c(  "#E1AF00", "#3B9AB2"), guide = guide_legend(reverse = TRUE, title = "Comparison")) +
+  theme(axis.title = element_text(size=11), 
+          panel.spacing = unit(0.8, "lines"),
+          plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+          axis.text = element_text(size=10), 
+          axis.text.x = element_text(angle = 45, vjust = 1, hjust=1),
+          legend.title = element_text(size = 10), 
+          legend.text = element_text(size = 10), 
+          strip.background = element_blank(), 
+          strip.text = element_text(size=10), 
+          legend.position = "right")
+g3
+```
+
+# Supp Fig - change
+```{r, fig.height=5, fig.width=6}
+c1 = subset(c, age_group!="All")
+c1$group = factor(c1$group, levels=rev(unique(c1$group)))
+g3 = ggplot(c1, aes(x = group, y = change, fill=age_group, fill = age_group)) +
+  geom_bar(stat='identity', position = position_dodge(width=0.5), width=0.5) +
+  geom_hline(yintercept=0, linetype="dashed") +  
+  xlab("") + ylab("Change in coverage (%), 2023/24 vs 2019/20") +
+  theme_bw() + 
+  ylim(-10,10) +
+  coord_flip() + 
+  scale_fill_manual(values = c( "#E1AF00", "#B40F20", "#3B9AB2"), guide = guide_legend(reverse = TRUE, title = "Age group (y)")) +
+  theme(axis.title = element_text(size=11), 
+          panel.spacing = unit(0.8, "lines"),
+          plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+          axis.text = element_text(size=10), 
+          axis.text.x = element_text(angle = 45, vjust = 1, hjust=1),
+          legend.title = element_text(size = 10), 
+          legend.text = element_text(size = 10), 
+          strip.background = element_blank(), 
+          strip.text = element_text(size=10), 
+          legend.position = "right")
+g3
+```
+
+
+
+

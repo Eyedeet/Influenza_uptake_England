@@ -1,0 +1,862 @@
+medcodeid snomedctconceptid term cat
+100438013 60446003 "thyrotoxic heart disease" old
+100681000006116 194868001 "thrombosis atrium,auric append&vent/curr comp foll acute mi" old
+102980010 61959006 "persistent truncus arteriosus" old
+103185010 62067003 "hypoplastic left heart syndrome" old
+106259013 63934006 "overriding aorta" old
+107545013 64715009 "hypertensive heart disease" old
+109700019 66052004 "benign hypertensive heart and renal disease" old
+109915012 66189004 "postmyocardial infarction syndrome" old
+109916013 66189004 "dressler's syndrome" old
+110659019 66610008 "malignant hypertensive heart and renal disease" old
+111625010 67189007 "acute pulmonary heart disease" old
+112265015 67599009 "pulmonary congestion" old
+116992017 70422006 "acute subendocardial infarction" old
+118831000006118 194856005 "subsequent myocardial infarction of unspecified site" old
+1216090015 40541001 "acute oedema of lung, unspecified" old
+1218860015 10273003 "acute papillary muscle infarction" old
+1221061012 14201006 "open angioplasty of coronary artery" old
+1221554018 232717009 "other autograft bypass of coronary artery" old
+1227364015 399261000 "[v]presence of coronary artery bypass graft - cabg" old
+1228282017 3546002 "saphenous vein graft replacement of coronary artery" old
+1229885017 42531007 "microinfarction of heart" old
+12321891000006112 412787009 "Intellectual disability, congenital heart disease, blepharophimosis, blepharoptosis and hypoplastic teeth" old
+1234005010 76593002 "acute inferoposterior infarction" old
+1234306015 79009004 "acute septal infarction" old
+1235125018 86299006 "fallot's tetralogy" old
+1235225010 87343002 "prinzmetal's angina" old
+1235655012 91335003 "mural thrombosis" old
+126311000006111 95441000 "stenosis of pulmonary artery" old
+129847011 78250005 "ectopia cordis" old
+13148012 7368005 "double outlet left ventricle" old
+132655012 79955004 "chronic cor pulmonale" old
+133392011 80387009 "roger's disease" old
+13341010 7484005 "double outlet right ventricle" old
+13343013 7484005 "taussig-bing syndrome" old
+137888010 204311009 "eisenmenger's complex" old
+138527014 83521008 "alcoholic cardiomyopathy" old
+139475013 84114007 "heart failure" old
+139482012 84114007 "cardiac failure" old
+141306010 85232009 "left ventricular failure" old
+142397010 85898001 cardiomyopathy old
+142431000006114 232719007 "single implantation thoracic artery into coronary artery nec" old
+143003017 86234004 "hypertensive heart and renal disease" old
+143042017 86252004 "congenital absence of pulmonary artery" old
+143123019 86299006 "tetralogy of fallot" old
+144819018 87343002 "variant angina pectoris" old
+145328019 87648004 "chronic rheumatic heart disease" old
+145620019 87837008 "chronic pulmonary heart disease" old
+147247018 88805009 "chronic congestive heart failure" old
+148461000006119 174822005 "senning correction for transposition of great vessels" old
+1484833014 390799004 "coronary heart disease review" old
+1484917012 390884006 "heart failure follow-up" old
+1484918019 390885007 "heart failure annual review" old
+1488382011 394659003 "acute coronary syndrome" old
+1488440011 394724007 "coronary heart disease medication review" old
+1488804017 395105005 "heart failure confirmed" old
+1489358014 395704004 "left ventricular diastolic dysfunction" old
+1490256017 40541001 "pulmonary oedema - acute" old
+1495417010 71892000 "asthma - cardiac" old
+150511013 415295002 "constrictive cardiomyopathy" old
+1539331000006118 1539331000006102 "h/o: coronary heart disease" old
+1539381000006117 1539381000006101 "heart failure lifestyle plan commenced" old
+1546231000006116 174815002 "rep tetralog fallot valved right ventricular outflow conduit" old
+1546241000006114 448302004 "rep tetralogy fallot right ventricular outflow conduit nec" old
+1546281000006115 232921000000108 "repair fallot-type pulmonary atresia aortopulmonary collater" old
+1546321000006114 224181000000101 "left ventricle aorta tunnel right ventricle pul art val con" old
+1546611000006113 395723006 "os other repair of transposition of great arteries" old
+1546641000006112 427188004 "repair double outlet right ventricle intraventricular tunnel" old
+1546791000006110 224111000000108 "total cavopulmonary con extrac inf cav vein pulmon art con" old
+1546811000006114 428411007 "radical aortopulmonary reconstr systemic-to-pulmon art shunt" old
+1546841000006113 233138003 "takedown of total cavopulmonary connection" old
+1546851000006110 224161000000105 "conversion atrial pulmonary anastomosis total pulmon connect" old
+1547311000006116 707828002 "percut translum cutting balloon angioplasty coronary artery" old
+1547631000006117 429639007 "perc translumin balloon angioplasty stenting coronary artery" old
+1547661000006114 429639007 "perc translum balloon angioplasty insert 1-2 stents cor art" old
+1547671000006119 429639007 "percutaneous cor balloon angiop 3 more stents cor art nec" old
+1547681000006116 429639007 "os perc translumina balloon angioplast stenting coronary art" old
+1547691000006118 429639007 "perc translum balloon angioplasty stenting coronary art nos" old
+158601000006116 194865003 "ruptur cardiac wall w'out haemopericard/cur comp fol ac mi" old
+158611000006118 194866002 "ruptur chordae tendinae/curr comp fol acute myocard infarct" old
+1587161000006114 265467003 "atrial inversion operations for transposition of great art" old
+1587171000006119 40250003 "recons atrium using atrial patch for transpos great arteries" old
+1587181000006116 174822005 "recons atrium using atrial wall for transpos great arteries" old
+1587191000006118 265467003 "os atrial inversion op for transposition of great arteries" old
+1587201000006115 265467003 "atrial inversion op for transposition of great arteries nos" old
+159001000006119 194867006 "rupture papillary muscle/curr comp fol acute myocard infarct" old
+161451000006116 3546002 "saphenous vein graft bypass of coronary artery" old
+161481000006112 3546002 "saphenous vein graft replacement of coronary artery os" old
+161491000006110 736966005 "saphenous vein graft replacement of four+ coronary arteries" old
+161591000006114 195033009 "sarcoid heart disease" old
+1647701000000118 446221000 "heart failure with normal ejection fraction" old
+1661371000000112 446221000 "hfnef - heart failure with normal ejection fraction" old
+1701611000006112 378121000000101 "aortopulm reconstruct with systemic to pulmon arterial shunt" old
+1703621000000112 764851000000102 "worsening pulmonary oedema" old
+1705371000000116 426300009 tachycardiomyopathy old
+1731551000000112 775161000000102 "angina self management plan commenced" old
+1731571000000115 775171000000109 "angina self management plan completed" old
+1738171000006114 399211009 "history of myocardial infarction" old
+1746171000000119 781051000000108 "has heart failure management plan" old
+1747691000006119 1747691000006103 "emergency heart failure admission since last appointment" old
+1752201000000116 704207005 "frequency of angina" old
+1774801000000114 736368003 "coronary heart disease care plan" old
+1778232017 398754006 "endomyocardial fibrosis" old
+1778488011 399020009 "congestive cardiomyopathy" old
+1780491019 401303003 "acute st segment elevation myocardial infarction" old
+1780501013 401314000 "acute non-st segment elevation myocardial infarction" old
+1784061000006118 789621000000105 "preferred place of care for next exacerbation heart failure" old
+1785743019 397193006 "rotary blade coronary angioplasty" old
+1786197015 398274000 "coronary thrombosis" old
+1786198013 398274000 "thrombosis - coronary" old
+1816101000006113 367363000 "right ventricular failure" old
+1823891000006113 1823891000006109 "coronary heart disease confirmed" old
+18472010 10633002 "acute congestive heart failure" old
+1850881000006117 1850881000006101 "reason for influenza vaccine - chronic heart disease" old
+1895641000006114 1895641000006105 "on coronary heart disease register" old
+1908831000006118 253546004 "left ventricular outflow tract obstruction" old
+1991651000006115 1991651000006104 "severe left ventricular systolic dysfunction" old
+206703015 128404006 "right heart failure" old
+208365015 129574000 "postoperative myocardial infarction" old
+2115181000000110 810681000000101 "coronary microvascular disease" old
+2115781000000114 810971000000105 "heart failure self-management plan review" old
+2117311000000111 811701000000105 "angina self-management plan review" old
+2117731000000119 811901000000107 "angina self-management plan agreed" old
+2117931000000116 812001000000102 "heart failure self-management plan agreed" old
+212061000006119 311792005 "postoperative transmural myocardial infarction anterior wall" old
+212071000006114 311793000 "postoperative transmural myocardial infarction inferior wall" old
+212081000006112 129574000 "postoperative transmural myocardial infarction other sites" old
+212091000006110 129574000 "postoperative transmural myocardial infarction unspec site" old
+2122191000000110 813991000000101 "education about deteriorating heart failure" old
+2159197017 407596008 "echocardiogram shows left ventricular systolic dysfunction" old
+2159198010 407597004 "echocardiogram shows left ventricular diastolic dysfunction" old
+2160021016 408471009 "cardiothoracic transplantation" old
+2160096015 408546009 "coronary artery bypass graft occlusion" old
+216207010 134401001 "left ventricular systolic dysfunction" old
+2173281000000112 837091000000100 "h/o acute coronary syndrome" old
+219521000000119 22298006 "attack - heart" old
+219531000000117 57054005 "mi - acute myocardial infarction" old
+2196311000000112 847041000000109 "amyloid cardiomyopathy" old
+2227501000000110 446221000 "heart failure with preserved ejection fraction" old
+223951000000112 56265001 "heart diseases" old
+223981000000118 84114007 "cardiac failure nos" old
+225671000006116 174809002 "piggyback transplantation of heart" old
+22613011 13213009 "congenital heart disease" old
+229851000006112 61959006 "persistent truncus arteriosus" old
+229861000006114 61959006 "persistent truncus arteriosus" old
+230021000006115 399211009 "personal history of myocardial infarction" old
+2352391000000117 915571000000102 "on optimal heart failure therapy" old
+238561000006119 175066001 "percut translum balloon angioplasty bypass graft coronary a" old
+238571000006114 85053006 "percut translum balloon angioplasty mult coronary arteries" old
+238581000006112 175071008 "percut translum coronary thrombolytic therapy- streptokinase" old
+238641000006117 68466008 "percut transluminal balloon angioplasty one coronary artery" old
+238651000006115 175071008 "percut transluminal coronary thrombolysis with streptokinase" old
+238821000006111 11101003 "percutaneous balloon coronary angioplasty" old
+247141000006114 63934006 "overriding aorta" old
+2475972010 253276007 "common atrium" old
+251679016 161504004 "h/o: angina pectoris" old
+251680018 161505003 "h/o: heart failure" old
+251691013 275544003 "h/o: heart disease nos" old
+251924010 161666008 "h/o: heart recipient" old
+25281016 14886009 "abdominal heart" old
+2534664018 414545008 "ischaemic heart disease" old
+2534674015 413844008 "chronic myocardial ischaemia" old
+2535176014 415070008 "percutaneous coronary intervention" old
+2535177017 414089002 "emergency percutaneous coronary intervention" old
+2536393012 443502000 "arteriosclerotic heart disease" old
+2536395017 53741008 "coronary artery disease" old
+2537480011 414545008 "ihd - ischaemic heart disease" old
+2537483013 413844008 "chronic coronary insufficiency" old
+253994013 162970000 "o/e - pulmonary oedema" old
+2544031000006117 2829000 "uhl's disease" old
+2544081000006116 2829000 "right ventricular hypoplasia" old
+2548656015 416158002 "right ventricular systolic dysfunction" old
+2549128016 416610007 "right ventricular diastolic dysfunction" old
+2549208013 416683003 "admit heart failure emergency" old
+256451015 164861001 "ecg: myocardial ischaemia nos" old
+256452010 164865005 "ecg: myocardial infarction" old
+256454011 164867002 "ecg: old myocardial infarction" old
+256455012 164868007 "ecg: antero-septal infarct." old
+256457016 164869004 "ecg:posterior/inferior infarct" old
+256458014 164870003 "ecg: subendocardial infarct" old
+256459018 164871004 "ecg: lateral infarction" old
+256460011 164865005 "ecg: myocardial infarct nos" old
+2571531000006110 4557003 "intermediate coronary syndrome" old
+2571561000006118 4557003 "pre-infarction syndrome" old
+2609111000000119 719678003 "non-obstructive coronary atherosclerosis" old
+2619021000006117 7484005 "dorv - double outlet right ventricle" old
+2619484018 194821006 "mi - myocardial infarction aborted" old
+264492012 170593007 "angina control" old
+264493019 170594001 "angina control - good" old
+264494013 170595000 "angina control - poor" old
+264495014 170596004 "angina control - improving" old
+264496010 170597008 "angina control - worsening" old
+264497018 170593007 "angina control nos" old
+2674238014 426300009 "tachycardia-induced cardiomyopathy" old
+2675255018 426611007 "congestive heart failure due to valvular disease" old
+2675365010 427109009 "repair of arteriovenous malformation of coronary artery" old
+2675432018 426911005 "repair of double chambered right ventricle" old
+2675456019 427318004 "repair of double outlet ventricle" old
+2675458018 425654008 "repair of univentricular heart" old
+2675459014 427585005 "biventricular repair of hypoplastic left heart syndrome" old
+2675832010 425785006 "repair of tetralogy of fallot with absent pulmonary valve" old
+2676611000006115 11101003 "balloon angioplasty of coronary artery" old
+2676621000006111 11101003 "percutaneous transluminal coronary balloon angioplasty" old
+2676631000006114 11101003 "ptca - percutaneous transluminal coronary angioplasty" old
+2676641000006116 11101003 "percutaneous angioplasty of coronary artery" old
+2692158014 428558001 "repositioning of transposed great arteries" old
+2694082015 427886002 "total cavopulmonary connection with lateral atrial tunnel" old
+2694523019 429589006 "left ventricular cardiac dysfunction" old
+270766014 174803001 "revision of transplantation of heart and lung" old
+270767017 174802006 "other specified transplantation of heart and lung" old
+270768010 174802006 "transplantation of heart and lung nos" old
+270769019 32413006 "other transplantation of heart" old
+270770018 232973007 "allotransplantation of heart nec" old
+270775011 174810007 "revision of implantation of prosthetic heart" old
+270776012 32413006 "revision of transplantation of heart nec" old
+270777015 32413006 "other specified other transplantation of heart" old
+270778013 32413006 "other transplantation of heart nos" old
+270779017 174814003 "repair of tetralogy of fallot" old
+270780019 174814003 "correction of tetralogy of fallot" old
+270787016 174818000 "revision of correction of tetralogy of fallot" old
+270788014 174814003 "other specified correction of tetralogy of fallot" old
+270789018 174814003 "correction of tetralogy of fallot nos" old
+270798015 395723006 "other correction of transposition of great vessels" old
+270800010 174826008 "repositioning of transposed great vessels" old
+270802019 395723006 "other correction of transposition of great vessels nos" old
+2709701000006119 13213009 "congenital anomaly of heart" old
+2709711000006116 13213009 "chd - congenital heart disease" old
+271073015 736967001 "saphenous vein graft replacement of one coronary artery" old
+271074014 736969003 "saphenous vein graft replacement of two coronary arteries" old
+271075010 736968006 "saphenous vein graft replacement of three coronary arteries" old
+271079016 3546002 "saphenous vein graft replacement coronary artery nos" old
+271080018 232717009 "other autograft replacement of coronary artery" old
+271081019 232719007 "autograft replacement of one coronary artery nec" old
+271082014 232720001 "autograft replacement of two coronary arteries nec" old
+271083016 232721002 "autograft replacement of three coronary arteries nec" old
+271084010 232722009 "autograft replacement of four of more coronary arteries nec" old
+271086012 232717009 "other autograft replacement of coronary artery nos" old
+271087015 175021005 "allograft bypass of coronary artery" old
+271088013 175021005 "allograft replacement of coronary artery" old
+271089017 736971003 "allograft replacement of one coronary artery" old
+271092018 736973000 "allograft replacement of two coronary arteries" old
+271093011 736972005 "allograft replacement of three coronary arteries" old
+271094017 736970002 "allograft replacement of four or more coronary arteries" old
+271095016 175021005 "other specified allograft replacement of coronary artery" old
+271096015 175021005 "allograft replacement of coronary artery nos" old
+271097012 175029007 "prosthetic bypass of coronary artery" old
+271098019 175029007 "prosthetic replacement of coronary artery" old
+271099010 736963002 "prosthetic replacement of one coronary artery" old
+271100019 736965009 "prosthetic replacement of two coronary arteries" old
+271101015 736964008 "prosthetic replacement of three coronary arteries" old
+271102010 736962007 "prosthetic replacement of four or more coronary arteries" old
+271103017 175029007 "other specified prosthetic replacement of coronary artery" old
+271104011 175029007 "prosthetic replacement of coronary artery nos" old
+271105012 175036008 "revision of bypass for coronary artery" old
+271106013 175037004 "revision of bypass for one coronary artery" old
+271107016 175038009 "revision of bypass for two coronary arteries" old
+271108014 175039001 "revision of bypass for three coronary arteries" old
+271109018 175040004 "revision of bypass for four or more coronary arteries" old
+271110011 175041000 "revision of connection of thoracic artery to coronary artery" old
+271111010 175042007 "revision of implantation of thoracic artery into heart" old
+271112015 175036008 "other specified revision of bypass for coronary artery" old
+271113013 175036008 "revision of bypass for coronary artery nos" old
+271114019 175045009 "connection of mammary artery to coronary artery" old
+271115018 175045009 "creation of bypass from mammary artery to coronary artery" old
+271126012 175050003 "single implantation of mammary artery into coronary artery" old
+271128013 175045009 "connection of mammary artery to coronary artery nos" old
+271129017 232717009 "connection of other thoracic artery to coronary artery" old
+271132019 232719007 "single anastomosis of thoracic artery to coronary artery nec" old
+271135017 232717009 "connection of other thoracic artery to coronary artery nos" old
+271148018 11101003 "transluminal balloon angioplasty of coronary artery nos" old
+271165010 232717009 "other replacement of coronary artery" old
+271166011 175085003 "replacement of coronary arteries using multiple methods" old
+271167019 232717009 "other specified replacement of coronary artery" old
+271168012 232717009 "replacement of coronary artery nos" old
+271169016 232717009 "other bypass of coronary artery" old
+271170015 232717009 "other specified other bypass of coronary artery" old
+271171016 232717009 "other bypass of coronary artery nos" old
+271197010 175115008 "transluminal maintenance of heart assist system" old
+2724981000006116 14201006 "coronary angioplasty by open chest approach" old
+2770281000006118 17024001 "ap - aortopulmonary window" old
+2805341000006119 19242006 "pulmonary edema" old
+2816931010 441541008 "stress cardiomyopathy" old
+2816932015 441541008 "takotsubo cardiomyopathy" old
+2855301000006112 22298006 "myocardial infarction" old
+2855341000006114 22298006 "mi - myocardial infarction" old
+2855351000006111 22298006 "myocardial infarct" old
+2878041000006119 23687008 "coronary spasm" old
+28815012 17024001 "aortic septal defect" old
+28816013 17024001 "aorticopulmonary septal defect" old
+2934111000006116 27097002 "familial amyloid cardiomyopathy" old
+294491014 191372008 "polycythaemia due to cyanotic heart disease" old
+2980331000006110 29843007 "coronary atherectomy by laser" old
+2980341000006117 29843007 "laser coronary angioplasty" old
+299570018 312591002 "other acute rheumatic heart disease" old
+299572014 312591002 "other acute rheumatic heart disease nos" old
+299573016 312591002 "acute rheumatic heart disease nos" old
+299630018 87648004 "other specified chronic rheumatic heart disease" old
+299633016 23685000 "other and unspecified rheumatic heart disease" old
+299634010 23685000 "rheumatic heart disease unspecified" old
+299636012 23685000 "other rheumatic heart disease nos" old
+299637015 87648004 "chronic rheumatic heart disease nos" old
+299650019 54225002 "malignant hypertensive heart disease nos" old
+299654011 36221001 "benign hypertensive heart disease nos" old
+299655012 64715009 "hypertensive heart disease nos" old
+299673010 194780003 "hypertensive heart and renal disease with renal failure" old
+299675015 86234004 "hypertensive heart and renal disease nos" old
+299707016 54329005 "other specified anterior myocardial infarction" old
+299708014 52035003 "acute anteroapical infarction" old
+299709018 54329005 "anterior myocardial infarction nos" old
+299710011 233838001 "posterior myocardial infarction nos" old
+299711010 58612006 "lateral myocardial infarction nos" old
+299712015 194802003 "true posterior myocardial infarction" old
+299714019 73795002 "inferior myocardial infarction nos" old
+299718016 57054005 "other acute myocardial infarction" old
+299719012 194809007 "acute atrial infarction" old
+299720018 57054005 "other acute myocardial infarction nos" old
+299721019 57054005 "acute myocardial infarction nos" old
+299723016 414545008 "other acute and subacute ischaemic heart disease" old
+299741012 4557003 "preinfarction syndrome nos" old
+299742017 194821006 "coronary thrombosis not resulting in myocardial infarction" old
+299745015 194823009 "acute coronary insufficiency" old
+299750014 414545008 "other acute and subacute ischaemic heart disease nos" old
+299757012 194828000 "angina pectoris" old
+299758019 194828000 stenocardia old
+299763015 59021001 "angina decubitus nos" old
+299765010 194828000 "angina pectoris nos" old
+299776014 413838009 "other chronic ischaemic heart disease" old
+299782012 194842008 "single coronary vessel disease" old
+299783019 194843003 "double coronary vessel disease" old
+299796018 194849004 "ischaemic cardiomyopathy" old
+299800012 413838009 "other specified chronic ischaemic heart disease" old
+299804015 413838009 "other specified chronic ischaemic heart disease nos" old
+299805019 413838009 "other chronic ischaemic heart disease nos" old
+299808017 194856005 "subsequent myocardial infarction" old
+299811016 194857001 "subsequent myocardial infarction of anterior wall" old
+299812011 194858006 "subsequent myocardial infarction of inferior wall" old
+299813018 194856005 "subsequent myocardial infarction of other sites" old
+299834013 414545008 "other specified ischaemic heart disease" old
+299835014 414545008 "ischaemic heart disease nos" old
+299848013 67189007 "acute pulmonary heart disease nos" old
+299851018 87837008 "other chronic pulmonary heart disease" old
+299853015 87837008 "other chronic pulmonary heart disease nos" old
+299871010 56265001 "other forms of heart disease" old
+300032019 85898001 "other primary cardiomyopathies" old
+300038015 195020003 "hypertrophic non-obstructive cardiomyopathy" old
+300040013 195021004 "primary dilated cardiomyopathy" old
+300041012 85898001 "other primary cardiomyopathy nos" old
+300042017 195023001 "nutritional and metabolic cardiomyopathies" old
+300046019 195027000 "mucopolysaccharidosis cardiomyopathy" old
+300052018 195029002 "cardiomyopathy in disease ec" old
+300053011 195030007 "cardiomyopathy in friedreich's ataxia" old
+300054017 195031006 "cardiomyopathy in myotonic dystrophy" old
+300055016 195032004 "dystrophic cardiomyopathy" old
+300057012 195029002 "cardiomyopathy in diseases ec, nos" old
+300061018 233880002 "cardiomyopathy due to drugs and other external agents" old
+300062013 85898001 "cardiomyopathy nos" old
+300179017 195111005 "decompensated cardiac failure" old
+300180019 195112003 "compensated cardiac failure" old
+300190010 195114002 "acute left ventricular failure" old
+300197013 56265001 "other specified heart disease" old
+300217019 195130005 "post cardiac operation heart failure nos" old
+300237015 56265001 "other ill-defined heart disease nos" old
+300238013 56265001 "other heart disease nos" old
+300239017 56265001 "heart disease nos" old
+300861019 312591002 "[x]other acute rheumatic heart disease" old
+300867015 23685000 "[x]other specified rheumatic heart diseases" old
+300874013 194828000 "[x]other forms of angina pectoris" old
+300876010 414545008 "[x]other forms of acute ischaemic heart disease" old
+300879015 413838009 "[x]other forms of chronic ischaemic heart disease" old
+300881018 194856005 "[x]subsequent myocardial infarction of other sites" old
+300882013 194856005 "[x]subsequent myocardial infarction of unspecified site" old
+300884014 274096000 "[x]other specified pulmonary heart diseases" old
+300886011 56265001 "[x]other forms of heart disease" old
+300910013 233873004 "[x]other hypertrophic cardiomyopathy" old
+300911012 90828009 "[x]other restrictive cardiomyopathy" old
+300912017 85898001 "[x]other cardiomyopathies" old
+300916019 195029002 "[x]cardiomyopathy in other diseases classified elsewhere" old
+300925013 56265001 "[x]other ill-defined heart diseases" old
+301689014 196115007 "pulmonary congestion and hypostasis" old
+301694014 19242006 "pulmonary oedema nos" old
+301695010 196115007 "pulmonary congestion and hypostasis nos" old
+301741013 40541001 "acute pulmonary oedema unspecified" old
+301743011 40541001 "acute pulmonary oedema nos" old
+3022111000006113 32413006 "heart transplantation" old
+3022121000006117 32413006 "heart transplant" old
+3022131000006119 32413006 "ctx - cardiac transplant" old
+3023081000006113 32477003 "heart and lung transplant" old
+308261000000111 202231000000106 "heart failure review completed" old
+308301000000118 872361000000105 "heart failure care plan discussed with patient" old
+313273015 204296002 "transposition of great vessels" old
+313277019 204297006 "total great vessel transposition" old
+313278012 7484005 "double outlet right ventricle, unspecified" old
+313279016 204299009 "dextratransposition of aorta" old
+313280018 204300001 "incomplete great vessel transposition" old
+313282014 7484005 "double outlet right ventricle nos" old
+313293011 204306007 "pentalogy of fallot" old
+313294017 86299006 "tetralogy of fallot nos" old
+313336016 204330009 "common atrioventricular-type ventricular septal defect" old
+313344016 13213009 "other congenital heart anomalies" old
+313351013 204342004 "congenital atresia of the pulmonary valve" old
+313353011 204342004 "congenital atresia of pulmonary valve nos" old
+313362013 204351007 "fallot's trilogy" old
+313387018 13213009 "obstructive heart anomaly nec" old
+313388011 13213009 "obstructive heart anomaly nec nos" old
+313400018 27885002 "congenital heart block, unspecified" old
+313403016 27885002 "congenital heart block nos" old
+313428012 204399007 hemicardia old
+313444015 13213009 "acyanotic congenital heart disease nos" old
+313448017 13213009 "congenital heart anomaly nos" old
+313492015 204443008 "pulmonary artery atresia" old
+313505013 204448004 "atresia of pulmonary artery with septal defect" old
+313513014 204456001 "subdiaphragmatic total anomalous pulmonary venous return" old
+313514015 204457005 "supradiaphragmatic total anomalous pulmonary venous return" old
+313515019 111323005 "total anomalous pulmonary venous return nos" old
+3147561000006112 40250003 "interatrial transposition of venous return" old
+3152691000006117 40541001 "acute pulmonary edema" old
+3152701000006117 40541001 "acute edema of lung" old
+3152721000006110 40541001 "pulmonary oedema - acute" old
+315686019 13213009 "[x]other specified congenital malformations of the heart" old
+316833010 206586007 "congenital cardiac failure" old
+3175111000006113 41893002 "left ventricular-right atrial communication" old
+3175121000006117 41893002 "right sided atrium connecting to left ventricle" old
+3182531000006110 42343007 "congestive heart disease" old
+3182541000006117 42343007 "congestive cardiac failure" old
+3182551000006115 42343007 "ccf - congestive cardiac failure" old
+3182561000006118 42343007 "chf - congestive heart failure" old
+32122016 19057007 "status anginosus" old
+3229411000006118 45227007 "obstructive cardiomyopathy" old
+3229421000006114 45227007 "hocm - hypertrophic obstructive cardiomyopathy" old
+3234311000006110 45503006 "single ventricle" old
+324808010 213037002 "mechanical complication of coronary bypass" old
+324974014 213151004 "heart transplant failure and rejection" old
+324975010 213152006 "heart-lung transplant failure and rejection" old
+3268641000006118 47535005 "coloboma, congenital heart disease, choanal atresia, growth retardation, genital hypoplasia, ear and hearing anomaly syndrome" old
+3343471000006116 52035003 "acute anteroapical myocardial infarction" old
+3371361000006117 53741008 "coronary arteriosclerosis" old
+3371381000006110 53741008 "cad - coronary artery disease" old
+3371411000006113 53741008 "chd - coronary heart disease" old
+3371421000006117 53741008 "coronary heart disease" old
+3381601000006117 54329005 "acute myocardial infarction of anterior wall" old
+33841000006115 395723006 "other correction of transposition of great vessels os" old
+3387271000006115 54682008 "congenital hypoplasia of pulmonary artery" old
+3387281000006117 54682008 "pulmonary artery hypoplasia" old
+338974012 225566008 "ischaemic chest pain" old
+3427201000006111 57054005 "ami - acute myocardial infarction" old
+3452181000006112 58612006 "acute myocardial infarction of lateral wall" old
+34556015 20529002 "secondary dilated cardiomyopathy" old
+3458791000006114 59021001 "anginal chest pain at rest" old
+348644016 232717009 "coronary artery bypass graft operations" old
+349252017 233112003 "repair of fallot-type double outlet right ventricle" old
+349283018 233126007 "repair of double outlet right ventricle" old
+349286014 233128008 "repair of double outlet left ventricle" old
+350346019 233817007 "triple vessel disease of the heart" old
+350348018 233819005 "stable angina" old
+350350014 233821000 "new onset angina" old
+350354017 233823002 "silent myocardial ischaemia" old
+350376014 233843008 "silent myocardial infarction" old
+350413012 233871002 "congestive obstructive cardiomyopathy" old
+350484012 233924009 "heart failure as a complication of care" old
+3506861000006112 61959006 "common arterial trunk (truncus arteriosus)" old
+3506871000006117 61959006 "common truncus arteriosus" old
+3508651000006113 62067003 "hlh - hypoplastic left heart syndrome" old
+3508661000006110 62067003 "hlhs - hypoplastic left heart syndrome" old
+3513911000006111 62377009 "puerperal cardiomyopathy" old
+3525945011 736962007 "bypass of four or more coronary arteries with prosthesis" old
+3525968019 736967001 "aortocoronary artery bypass of one coronary artery with saphenous vein graft" old
+3525970011 736968006 "saphenous vein graft bypass of three coronary arteries" old
+3525981014 736972005 "allograft bypass of three coronary arteries" old
+3552501000006119 64715009 "hypertensive cardiopathy" old
+3552521000006112 64715009 "hypertensive cardiovascular disease" old
+355741000000117 223301000000106 "relief of right ventricular outflow tract obstruction" old
+355821000000117 223341000000109 "relief of left ventricular outflow tract obstruction" old
+3565871000006113 65547006 "acute myocardial infarction of inferolateral wall" old
+3576371000006117 66189004 "postmyocardial infarction syndrome" old
+357761000000111 426902005 "atrial switch and arterial switch" old
+36036010 21470009 "syncope anginosa" old
+3614141000006115 68466008 "removal of coronary artery obstruction by percutaneous transluminal balloon, single vessel" old
+362461000006119 57054005 "[x]acute transmural myocardial infarction of unspecif site" old
+3641641000006116 70211005 "acute myocardial infarction of anterolateral wall" old
+36861000006113 232717009 "other autograft replacement of coronary artery os" old
+3699921000006110 73795002 "acute inferior myocardial infarction" old
+370261000006111 195029002 "[x]cardiomyopathy in infectious+parasitic diseases ce" old
+370271000006116 195023001 "[x]cardiomyopathy in metabolic diseases ce" old
+370281000006118 195023001 "[x]cardiomyopathy in nutritional diseases ce" old
+371021000006118 87648004 "[x]chronic rheumatic heart disease" old
+37443015 22298006 "heart attack" old
+3745741000006117 76593002 "acute myocardial infarction of inferoposterior wall" old
+375271000000119 83698002 "repair of tetralogy of fallot using transannular patch" old
+375371000000112 395723006 "other repair of transposition of great arteries" old
+376601000000116 425654008 "repair of univentricular heart nos" old
+377061000000111 427318004 "repair of double outlet ventricle nos" old
+377170014 13213009 "congenital insufficiency of heart valve nec" old
+377171013 13213009 "hypoplasia of heart nos" old
+377172018 253264007 "congenital heart disease, septal and bulbar anomalies" old
+377194014 253276007 "cor triloculare biventriculare" old
+377218015 204296002 "transposition of arterial trunk nec" old
+377219011 253297008 "transposition of aorta" old
+377498018 253514004 "dextraposition of aorta in fallot's tetralogy" old
+377499014 253515003 "ventricular septal defect in fallot's tetralogy" old
+377524013 253530007 "right ventricular outflow tract obstruction" old
+377550012 253546004 "left ventricular outflow tract obstruction" old
+3784911000006111 79009004 "acute myocardial infarction of septum" old
+3800291000006115 79955004 "cor - chronic cor pulmonale" old
+3807401000006112 80387009 "roger's disease" old
+3807421000006119 80387009 "maladie de roger" old
+3807431000006116 80387009 "small ventricular septal defect" old
+383061000000112 395723006 "other repair of transposition of great arteries nos" old
+384081000000117 427318004 "other specified repair of double outlet ventricle" old
+384121000000119 425654008 "other specified repair of univentricular heart" old
+3859091000006114 83521008 "dilated cardiomyopathy secondary to alcohol" old
+3859111000006117 83521008 "dilated cardiomyopathy caused by alcohol" old
+3863421000006112 83799000 "corrected transposition of great vessels" old
+3863451000006115 83799000 "discordant ventriculoarterial connection with discordant atrioventricular connection" old
+3868341000006118 84114007 "hf - heart failure" old
+3883421000006114 85053006 "percutaneous transluminal coronary angioplasty, multiple vessels" old
+3886041000006118 85232009 "left heart failure" old
+3886061000006119 85232009 "left-sided heart failure" old
+3886071000006114 85232009 "lvf - left ventricular failure" old
+3902031000006117 86234004 "cardiorenal disease" old
+3902341000006112 86252004 "agenesis of pulmonary artery" old
+3902361000006111 86252004 "pulmonary artery absent" old
+3903241000006114 86299006 "tof - tetralogy of fallot" old
+39111000006114 414545008 "other acute and subacute ischaemic heart disease" old
+3919991000006112 87343002 "prinzmetal angina" old
+3920001000006119 87343002 "variant angina pectoris" old
+3920011000006116 87343002 "variant angina" old
+3920021000006112 87343002 "coronary artery spasm angina" old
+394286010 265481001 "double anastomosis of mammary arteries to coronary arteries" old
+394541000006112 414545008 "[x]ischaemic heart diseases" old
+395756011 87837008 "chronic pulmonary heart disease nos" old
+395766015 398754006 "obscure african cardiomyopathy" old
+395767012 195023001 "nutritional and metabolic cardiomyopathy nos" old
+395768019 195029002 "secondary cardiomyopathy nos" old
+395772015 84114007 "heart failure nos" old
+395775018 56265001 "other ill-defined heart disease" old
+39767019 23685000 "rheumatic heart disease" old
+39773018 23687008 "coronary artery spasm" old
+3983931000006112 91335003 "mural thrombus of heart" old
+4005301000006110 92506005 "biventricular failure" old
+400797016 204296002 "other specified transposition of great vessels" old
+400798014 204296002 "great vessel transposition nos" old
+400799018 86299006 "tetralogy of fallot, unspecified" old
+400802010 268180007 "right hypoplastic heart syndrome" old
+400803017 268180007 "pseudotruncus arteriosus" old
+400805012 12770006 "cyanotic congenital heart disease nos" old
+401870011 11468004 "postoperative pulmonary oedema" old
+4031011 1755008 "old myocardial infarction" old
+403107019 269299003 "cardiac insufficiency as a complication of care" old
+4032016 1755008 "healed myocardial infarction" old
+404741000000119 247361000000100 "heart failure 6 month review" old
+405092018 232719007 "single anastomosis of mammary artery to coronary artery nec" old
+406233012 204299009 "dextraposition of aorta" old
+408571000006116 302049001 "[x]other current complicatns following acute myocard infarct" old
+411159010 275215001 "lima single anastomosis" old
+411160017 275216000 "rima single anastomosis" old
+411506018 275514001 "impaired left ventricular function" old
+411508017 275516004 "cardiomegaly - hypertensive" old
+411513018 275521001 "blue baby" old
+419130013 281170005 "arrhythmogenic right ventricular cardiomyopathy" old
+4194091000006114 111323005 "tapvc - total anomalous pulmonary venous connection" old
+4194101000006115 111323005 "tapvd - total anomalous pulmonary venous drainage" old
+424291000006117 39785005 "[x]pulmon heart disease & diseases of pulmonary circulation" old
+439931000006111 61959006 "absent septum between aorta and pulmonary artery" old
+442204010 300995000 "angina on effort" old
+447324018 304914007 "acute q-wave infarct" old
+450322013 307140009 "acute non-q wave infarction" old
+451132018 399261000 "[v]presence of coronary artery bypass graft" old
+451369010 308065005 "h/o: myocardial infarction in last year" old
+451370011 308066006 "h/o: angina in last year" old
+451372015 308068007 "h/o: treatment for ischaemic heart disease" old
+451425016 308117007 "antianginal therapy" old
+451426015 308118002 "cardiac failure therapy" old
+45179015 27012009 "hyperkinetic heart disease" old
+452187019 61959006 "truncus arteriosus" old
+452963015 309518001 "right ventricular thrombosis" old
+453099015 309634009 "h/o: heart failure in last year" old
+4540501000006118 161504004 "history of angina pectoris" old
+4540521000006111 161505003 "history of heart failure" old
+455422014 311796008 "postoperative subendocardial myocardial infarction" old
+455423016 129574000 "postoperative myocardial infarction, unspecified" old
+4555461000006110 162970000 "o/e - pulmonary edema" old
+455641000006112 70211005 "acute anterolateral infarction" old
+455651000006114 62695002 "acute anteroseptal infarction" old
+457531000006110 65547006 "acute inferolateral infarction" old
+458410010 314116003 "post infarct angina" old
+4586111000006115 164868007 "anteroseptal infarction on electrocardiogram" old
+4586131000006114 164868007 "ecg: anteroseptal infarction" old
+4586221000006118 164871004 "lateral infarction on electrocardiogram" old
+459487012 315025001 "refractory angina" old
+459488019 315026000 "transient myocardial ischaemia" old
+459859010 315348000 "asymptomatic coronary heart disease" old
+460126017 315608004 "cardiomyopathy in duchenne muscular dystrophy" old
+460133017 315614006 "coronary heart disease annual review" old
+460645013 161666008 "[v]heart transplanted" old
+460681000006116 57054005 "acute transmural myocardial infarction of unspecif site" old
+460686018 399261000 "[v]presence of aortocoronary bypass graft" old
+460687010 428375006 "[v]presence of coronary angioplasty implant and graft" old
+465591000000118 174814003 "other specified repair of tetralogy of fallot" old
+465721000000114 174814003 "repair of tetralogy of fallot nos" old
+465781000000110 174818000 "revision of repair of tetralogy of fallot" old
+4663791000006113 174802006 "allotransplant of heart and lung" old
+4663811000006112 174808005 "xenotransplant of heart" old
+4663821000006116 174809002 "heterotopic allotransplant of heart" old
+4663891000006119 174814003 "tof - repair of tetralogy of fallot" old
+4663901000006115 174814003 "repair of fallot's tetralogy" old
+4663911000006117 174814003 "correction of fallot's tetralogy" old
+4663981000006112 174822005 "senning operation" old
+4664001000006118 174826008 "arterial switch operation" old
+4664031000006114 174830006 "repair of total anomalous pulmonary venous connection" old
+4664061000006117 174830006 "tapvc - total anomalous pulmonary venous connection operation" old
+4664071000006112 174830006 "repair of total anomalous pulmonary venous drainage" old
+4664141000006117 174833008 "correction of total anomalous pulmonary venous connection to infracardiac vessel" old
+4665121000006111 174997007 "lvoto - operations for left ventricular outflow tract obstruction" old
+476311019 360481003 "common atrioventricular canal" old
+4775931000006111 194821006 "aborted myocardial infarction" old
+4775971000006114 194828000 angina old
+4775981000006112 194828000 "cardiac angina" old
+4776001000006111 194828000 "anginal syndrome" old
+4776021000006118 194828000 "ischemic heart disease - angina" old
+4776031000006115 194828000 "ischaemic heart disease - angina" old
+4776051000006110 194842008 "single vessel coronary artery disease" old
+4776071000006117 194843003 "two coronary vessel disease" old
+4776081000006119 194843003 "double vessel coronary artery disease" old
+4776121000006117 194849004 "generalised ischaemic myocardial dysfunction" old
+4776141000006112 194849004 "ischemic cardiomyopathy" old
+4776171000006116 194856005 "reinfarction of myocardium" old
+4777091000006118 195020003 "hypertrophic cardiomyopathy without obstruction" old
+4777111000006110 195020003 "hcm - hypertrophic non-obstructive cardiomyopathy" old
+478039018 17024001 "aortopulmonary window" old
+478111000006114 174802006 "allotransplantation of heart and lung" old
+480631000006119 16573007 "amyloid heart disease" old
+4824331000006114 204296002 "transposition of great arteries" old
+4824341000006116 204296002 "tga - transposition of great arteries" old
+4824431000006119 204312002 "ventricular septal defect between left ventricle and right atrium" old
+4824441000006112 204312002 "gerbode defect" old
+4824961000006118 204384007 "congenital incomplete atrioventricular heart block" old
+4825241000006110 204467000 "pulmonary vein atresia" old
+4825251000006112 204467000 "pa - pulmonary vein atresia" old
+482801000006110 241154007 "angina - abdominal" old
+482811000006113 59021001 "angina at rest" old
+482941000006119 194828000 "angina pectoris nos" old
+482961000006115 482961000006104 "anginal control: no attacks" old
+484402013 29843007 "percutaneous transluminal laser coronary angioplasty" old
+488481000006118 17024001 "aortic septal defect" old
+490972013 367363000 "right ventricular failure" old
+493287011 42343007 "congestive cardiac failure" old
+494260016 25106000 "impending infarction" old
+494261017 4557003 "worsening angina" old
+494438016 46109009 "subendocardial ischaemia" old
+494669012 46847001 "chronic pulmonary oedema" old
+496991000006111 72092001 "atherosclerotic cardiovascular disease" old
+497741000006115 204467000 "atresia of pulmonary vein" old
+497981000006111 265467003 "atrial inversion op for transposition of great vessels nos" old
+497991000006114 265467003 "atrial inversion op for transposition of great vessels os" old
+498001000006116 265467003 "atrial inversion ops for transposition of great vessels" old
+498031000006112 194863005 "atrial septal defect/curr comp folow acut myocardal infarct" old
+498101000006117 40250003 "atrium reconstruction atrial patch for transpos great vessel" old
+498111000006119 174822005 "atrium reconstruction atrial wall for transpos great vessels" old
+498328016 59021001 "angina at rest" old
+498953012 61179004 "beriberi heart disease" old
+5040091000006112 232717009 "cabg - coronary artery bypass graft" old
+5040101000006118 232717009 "cbg - coronary bypass graft" old
+5040111000006115 232717009 "coronary artery bypass grafting" old
+5040141000006116 232719007 "coronary artery bypass graft x 1" old
+5040151000006119 232719007 "cabg x 1 - coronary artery bypass graft x 1" old
+5040161000006117 232720001 "coronary artery bypass grafts x 2" old
+5040171000006112 232720001 "cabg x 2 - coronary artery bypass grafts x 2" old
+5040181000006110 232721002 "coronary artery bypass grafts x 3" old
+5040191000006113 232721002 "triple coronary bypass" old
+5040201000006111 232721002 "cabg x 3 - coronary artery bypass grafts x 3" old
+5040211000006114 232722009 "coronary artery bypass grafts x 4" old
+5040221000006118 232722009 "cabg x 4 - coronary artery bypass grafts x 4" old
+5040351000006116 232731009 "percutaneous thrombolysis of coronary artery" old
+5043981000006115 232973007 "allotransplant of heart" old
+5043991000006117 232973007 "cadaveric heart transplant" old
+5046011000006117 233112003 "dorv - repair of fallot-type double outlet right ventricle" old
+504901000006118 194767001 "benign hypertensive heart disease with ccf" old
+504911000006115 77970009 "benign hypertensive heart disease without ccf" old
+5056201000006111 233817007 "triple vessel coronary artery disease" old
+5056461000006113 233843008 "mi - silent myocardial infarction" old
+5056501000006113 233846000 "post-infarction ventricular septal defect" old
+5056831000006119 233873004 "hcm - hypertrophic cardiomyopathy" old
+5056951000006117 233885007 "pericarditis following myocardial infarction" old
+507003013 86252004 "pulmonary artery agenesis" old
+510016018 92506005 "biventricular failure" old
+512130019 95441000 "congenital stricture of pulmonary artery" old
+5331211000006115 253530007 "rvoto - right ventricular outflow tract obstruction" old
+5331461000006116 253546004 "lvoto - left ventricular outflow tract obstruction" old
+537751000006115 233847009 "cardiac rupture following myocardial infarction (mi)" old
+537931000006112 998008 "cardiomyopathy in chagas's disease" old
+537991000006111 62377009 "cardiomyopathy in the puerperium" old
+543291000006110 371068009 "certain current complication follow acute myocardial infarct" old
+5526281000006117 271573009 "congenital abnormality of thoracic aorta and pulmonary arteries" old
+5560071000006117 274096000 "pulmonary heart disease" old
+5573991000006118 275514001 "impaired left ventricular func" old
+55971000006117 174808005 "xenotransplantation of heart" old
+571261000006119 26780008 "coarctation of the pulmonary artery" old
+574801000006118 17024001 "common aorto-pulmonary trunk" old
+574811000006115 17024001 "common aorto-pulmonary trunk nos" old
+574911000006110 17024001 "common truncus" old
+5777016 2829000 "uhl's disease" old
+581261000006110 204383001 "congenital complete atrio-ventricular heart block" old
+582721000006116 13213009 "congenital heart anomaly nos" old
+583181000006114 204384007 "congenital incomplete atrio-ventricular heart block" old
+585631000000113 699245006 "admit ischaemic heart disease emergency" old
+5887611000006117 300995000 "exercise-induced angina" old
+5887631000006111 300995000 "exertional angina" old
+5887641000006118 300995000 "angina of effort" old
+589721000006114 175045009 "connection of mammary artery to coronary artery os" old
+5935321000006111 304914007 "acute q wave myocardial infarction" old
+595731000006114 443502000 "coronary atherosclerosis" old
+59588016 35728003 "familial cardiomyopathy" old
+596061000006112 448302004 "correct fallot tetralogy- right ventric outflow conduit nec" old
+596071000006117 174817005 "correct fallot tetralogy- right ventricular outflow patch" old
+596081000006119 174815002 "correct fallot tetralogy- valved right ventr outflow conduit" old
+596101000006110 174832003 "correct total anomal pulm venous connect to coronary sinus" old
+596111000006113 174833008 "correct total anomal pulm venous connect to infradiaph vess" old
+596121000006117 174831005 "correct total anomal pulm venous connect to supracard vessel" old
+596141000006112 83799000 "corrected great vessel transposition" old
+597051000006112 174830006 "correction of total anomalous pulmonary venous connection" old
+597061000006114 174830006 "correction of total anomalous pulmonary venous connection os" old
+597091000006118 174830006 "correction total anomalous pulmonary venous connection nos" old
+5974561000006110 308068007 "history of treatment for ischaemic heart disease" old
+5989831000006113 309518001 "right ventricular thrombus" old
+59952018 35928006 "nocturnal angina" old
+60444016 36221001 "benign hypertensive heart disease" old
+616081000006113 315287002 "diab mellit insulin-glucose infus acute myocardial infarct" old
+627951000006112 232720001 "double anastom thoracic arteries to coronary arteries nec" old
+628021000006118 175047001 "double implant of mammary arteries into coronary arteries" old
+628031000006115 232720001 "double implant thoracic arteries into coronary arteries nec" old
+634751000006116 164861001 "ecg: myocardial ischaemia" old
+635641000006111 164861001 "ecg:shows myocardial ischaemia" old
+637121000000110 341751000000103 "congenital dextroposition of heart" old
+6546111000006118 394659003 "acs - acute coronary syndrome" old
+6558171000006111 395723006 "tga - operation for transposition of great arteries" old
+6582571000006111 397153008 "repair of truncus arteriosus" old
+6583111000006116 397193006 "percutaneous transluminal coronary angioplasty by rotoablation" old
+6601121000006118 398274000 "coronary artery thrombosis" old
+6601131000006115 398274000 "ct - coronary thrombosis" old
+6611081000006118 398754006 "restrictive cardiomyopathy with endomyocardial fibrosis" old
+6615851000006116 399020009 "dilated cardiomyopathy" old
+6615891000006110 399020009 "dcm - dilated cardiomyopathy" old
+6619191000006115 399211009 "past history of myocardial infarction" old
+66470013 39905002 "scimitar syndrome" old
+6651221000006117 401303003 "stemi - st elevation myocardial infarction" old
+6651391000006114 401314000 "nstemi - non-st segment elevation mi" old
+67081000006119 233846000 "ventric septal defect/curr comp fol acut myocardal infarctn" old
+682481000006118 194821006 "myocardial infarction aborted" old
+6847761000006118 413838009 "chronic ischemic heart disease" old
+6860251000006115 414545008 "ischemic heart disease" old
+6860261000006118 414545008 "ihd - ischemic heart disease" old
+6869441000006114 415070008 "pci - percutaneous coronary intervention" old
+6873341000006113 415295002 "restrictive cardiomyopathy" old
+6873351000006110 415295002 "constrictive cardiomyopathy" old
+693591000006110 40250003 "mustard interatrial tr venous return" old
+6978012 3545003 "diastolic dysfunction" old
+70653017 42343007 "congestive heart failure" old
+7087601000006118 428375006 "history of coronary artery disease with stent placement" old
+7088221000006113 428411007 "aortopulmonary reconstruction with systemic-to-pulmonary arterial shunt" old
+7251481000006118 441541008 "takotsubo syndrome" old
+72571000006115 4557003 "unstable angina" old
+7278491000006111 443502000 "atherosclerosis of coronary artery" old
+728671000006119 83105008 "malignant hypertensive heart disease with ccf" old
+728681000006116 36315003 "malignant hypertensive heart disease without ccf" old
+72934016 43736008 "rheumatic left ventricular failure" old
+7321121000006119 446221000 "heart failure with preserved ejection fraction" old
+741661000006118 64715009 "hypertensive heart disease nos" old
+741681000006111 64715009 "hypertensive heart disease nos with ccf" old
+741691000006114 64715009 "hypertensive heart disease nos without ccf" old
+741701000006114 194779001 "hypertensive heart&renal dis wth (congestive) heart failure" old
+748061000006117 309519009 "left ventricular thrombosis" old
+748971000006111 41893002 "left ventricle to right atrial communication" old
+75410014 45227007 "hypertrophic obstructive cardiomyopathy" old
+75863013 45503006 "common ventricle" old
+76126013 45650007 "kyphoscoliotic heart disease" old
+77703015 46619002 "congenital heart block" old
+784061000006118 31019002 "implantation of prosthetic heart" old
+784191000006110 275514001 "impaired left ventricular function" old
+7844010 4557003 "preinfarction syndrome" old
+7845011 4557003 "unstable angina" old
+7847015 4557003 "crescendo angina" old
+788771000006118 54682008 "hypoplasia of the pulmonary artery" old
+789941000006117 194781004 "hyperten heart&renal dis+both(congestv)heart and renal fail" old
+7966931000006114 791000119109 "angina associated with type 2 diabetes mellitus" old
+801451000006114 204312002 "gerbode's defect" old
+810811000006116 161502000 "h/o: myocardial infarct <60" old
+810821000006112 161503005 "h/o: myocardial infarct >60" old
+813961000006116 194862000 "haemopericardium/current comp folow acut myocard infarct" old
+818521000006112 39785005 "heart disease - pulmonary" old
+818821000006110 88797001 "heart transplant with complication, without blame" old
+82584011 49584005 "acute cor pulmonale" old
+850841000006111 61959006 "truncus arteriosus" old
+854491000006113 854491000006109 "unstable angina" old
+855991000006115 855991000006104 "angina control - stable" old
+856011000006116 856011000006100 "angina control - unsatisfactory" old
+864951000006119 586351000000102 "heart transplant" old
+865181000006111 3546002 "coronary artery venous graft" old
+865191000006114 175029007 "insertn coronary artery stent" old
+865201000006112 175036008 "coronary a revasc. by-pass" old
+865211000006110 175045009 "heart: int. mammary a implant" old
+865281000006115 14201006 "angioplasty of coronary artery" old
+865291000006117 11101003 "coronary angioplasty" old
+865301000006116 68466008 "percut angiopl coronary artery" old
+883951000006115 646091000000109 "acute rh. heart disease nos" old
+883981000006111 87648004 "chronic rheumatic heart diseas" old
+884101000006118 654281000000105 "rheumatic heart disease nos" old
+884131000006114 86234004 "hypertensive renal + heart dis" old
+884141000006116 57054005 "coronary thrombosis" old
+884151000006119 57054005 "myocardial infarction" old
+884181000006110 274096000 "pulmonary heart disease" old
+884191000006113 87837008 "chronic pulmonary heart dis." old
+884201000006111 639401000000103 "pulmonary heart disease nos" old
+884211000006114 79955004 "other pulmonary heart disease" old
+892921000006117 204342004 "congenital pulmonary atresia" old
+89332015 443502000 "atherosclerotic heart disease" old
+89711000006118 11101003 "transluminal balloon angioplasty of coronary artery" old
+89731000006112 11101003 "transluminal balloon angioplasty of coronary artery os" old
+90135019 54225002 "malignant hypertensive heart disease" old
+90421000006112 32477003 "transplantation of heart and lung" old
+905351000006113 905351000006109 "[rfc] myocardial infarction (mi)" old
+905361000006110 905361000006106 "[rfc] chronic heart disease (chd)" old
+905381000006117 905381000006101 "[rfc] angina" old
+905391000006119 905391000006103 "[rfc] cardiac failure" old
+905441000006115 905441000006104 "[rfc] congenital heart disease" old
+908791000006113 908791000006109 "[rfc] coronary heart disease" old
+931961000006117 194823009 "acute coronary syndrome" old
+933021000006113 582911000000104 "angioplasty of coronary artery" old
+939571000006115 939571000006104 "diastolic dysfunction" old
+94251011 56675007 "acute heart failure" old
+94884017 57054005 "acute myocardial infarction" old
+960181000006111 960181000006107 "anginal pain" old
+967931000006114 15990001 "acute posterolateral myocardial infarction" old
+96991000006117 111323005 "total anomalous pulmonary venous return - tapvr" old
+98087016 59021001 "angina decubitus" old
+987711000006115 175045009 "int.mammary coronary a by-pass" old
+989111000006113 630501000000105 "rheumatic heart disease nos" old
+12624751000006119 1109671000000103 "Referral to cardiothoracic transplantation service" old
+13930031000006112 827164008 "Delayed postmyocardial infarction pericarditis" old
+13935201000006115 836294006 "Acute apical myocardial infarction of heart" old
+14056221000006114 17073005 "CAVG - coronary artery vein graft" old
+14441821000006110 1148765006 "Chronic rheumatic carditis" old
+5331161000006112 253528005 "Arrhythmogenic right ventricular cardiomyopathy" old
+8313221000006113 892771000000109 "Cardiothoracic transplantation service" old
+8032161000006112 103011000119106 "Coronary arteriosclerosis in patient with history of previous myocardial infarction" old
+6546751000006118 394710008 "First myocardial infarction" old
+1705016 368009 "Valvular heart disease" new
+12276271000006112 371806006 "Progressive angina" new
+13930051000006117 827164008 "Dressler's syndrome" new
+14196331000006118 83291003 "Pulmonary heart disease" new
+3166141000006114 41334000 "Angina, class II" new
+3499001000006116 61490001 "Angina, class I" new
+3886751000006118 85284003 "Angina, class III" new
+3951991000006119 89323001 "Angina, class IV" new
+9868481000006117 15960141000119102 "Angina co-occurrent and due to coronary arteriosclerosis" new
+6360391000006118 371807002 "Atypical angina" new
+3083811000006116 36222008 "Carcinoid heart disease" new
+4406081000006117 128238001 "Chronic heart disease" new
+8313681000006114 893341000000106 "Congenital heart disease service" new
+7316011000006113 445928005 "Eisenmenger's syndrome" new
+7316021000006117 445928005 "Eisenmenger syndrome" new
+7105241000006116 429559004 "Typical angina" new
+9868461000006110 15960061000119102 "Unstable angina co-occurrent and due to coronary arteriosclerosis" new

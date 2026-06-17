@@ -1,0 +1,849 @@
+﻿medcodeid,snomedctconceptid,term,t1,t2
+12086281000006113,769244003,diabetic maculopathy of right eye,,
+12086321000006119,769245002,maculopathy of left eye due to diabetes mellitus,,
+12086331000006116,769245002,diabetic maculopathy of left eye,,
+12086341000006114,769245002,disorder of left macula co-occurrent and due to diabetes mellitus,,
+121589010,73211009,diabetes mellitus,,
+12166111000006116,4855003,retinopathy due to diabetes mellitus,,
+12180791000006114,39058009,diabetic lumbosacral plexopathy,,
+12185421000006113,49455004,polyneuropathy due to diabetes mellitus,,
+12189891000006110,59276001,pdr - proliferative diabetic retinopathy,,
+12221251000006114,232020009,maculopathy due to diabetes mellitus,,
+12224761000006115,312905005,severe npdr (nonproliferative diabetic retinopathy),,
+1223147012,237599002,insulin treated type ii diabetes mellitus,,1
+1223148019,237599002,insulin treated non-insulin dependent diabetes mellitus,,1
+1227774019,284350006,[v]dietary counselling in diabetes mellitus,,
+1230890017,50620007,autonomic neuropathy due to diabetes,,
+1230929011,51002006,secondary pancreatic diabetes mellitus,,
+12702381000006118,739681000,diabetic oculopathy due to type i diabetes mellitus,1,
+127041000006110,190447002,steroid induced diabetes,,
+12704401000006110,25093002,diabetic oculopathy,,
+12704411000006113,421895002,peripheral circulatory disorder associated with diabetes mellitus,,
+12704971000006113,421326000,neurologic disorder associated with type 2 diabetes mellitus,,1
+12704991000006114,421847006,ketoacidotic coma in type 2 diabetes mellitus,,1
+12705071000006113,713702000,gastroparesis due to type 1 diabetes mellitus,1,
+12705081000006111,713703005,gastroparesis due to type 2 diabetes mellitus,,1
+127051000006112,190416008,steroid induced diabetes mellitus without complication,,
+13751000006117,385041000000108,other specified diabetes mellitus with multiple comps,,
+13761000006115,422088007,other specified diabetes mellitus with neurological comps,,
+13771000006110,25093002,other specified diabetes mellitus with ophthalmic complicatn,,
+13781000006113,73211009,other specified diabetes mellitus with other spec comps,,
+13791000006111,421895002,other specified diabetes mellitus with periph circ comps,,
+13811000006110,74627003,other specified diabetes mellitus with unspecified comps,,
+1484867016,390834004,non proliferative diabetic retinopathy,,
+1484887015,390854003,o/e - diabetic maculopathy present both eyes,,
+1488393013,394671009,o/e - right diabetic foot at low risk,,
+1488394019,394672002,o/e - right diabetic foot at high risk,,
+1488395018,394673007,o/e - right diabetic foot - ulcerated,,
+1488396017,394674001,o/e - left diabetic foot - ulcerated,,
+1488397014,394675000,o/e - left diabetic foot at low risk,,
+1488398016,394676004,o/e - left diabetic foot at high risk,,
+1488403015,394681008,o/e - left diabetic foot at moderate risk,,
+1488404014,394682001,o/e - right diabetic foot at moderate risk,,
+1488405010,394683006,diabetic foot risk assessment,,
+1488441010,394725008,diabetes medication review,,
+1488898011,395204000,hyperosmolar non-ketotic state in type 2 diabetes mellitus,,1
+149278011,90054000,iatrogenic hyperinsulinism,,
+15518018,8801005,secondary diabetes mellitus,1,
+1658861000000113,754101000000103,type i diabetic dietary review,1,
+1658901000000118,754121000000107,type ii diabetic dietary review,,1
+1665721000000112,754121000000107,type 2 diabetic dietary review,,1
+1665751000000119,754101000000103,type 1 diabetic dietary review,1,
+1666911000000113,756381000000100,o/e - left diabetic foot at increased risk,,
+1666931000000117,756391000000103,o/e - right diabetic foot at increased risk,,
+1667891000000113,395204000,hyperosmolar non-ketotic state in type ii diabetes mellitus,,1
+1667921000000117,713703005,type ii diabetes mellitus with gastroparesis,,1
+1667941000000112,713702000,type i diabetes mellitus with gastroparesis,1,
+169731000006118,4855003,retinal abnormality - diabetes related,,
+1734281000000117,473209001,diabetic erectile dysfunction review,,
+1734721000000114,473208009,diabetic assessment of erectile dysfunction,,
+1780311019,401110002,type 1 diabetes mellitus with persistent microalbuminuria,1,
+1780386019,401191002,diabetic foot examination,,
+1785163015,312907002,high risk proliferative diabetic retinopathy,,
+1785332013,390834004,background diabetic retinopathy,,
+178800012,111558006,insulin coma,,
+189721000000113,8801005,secondary diabetes mellitus without complication,,
+1966311000006116,976341000000101,diabetic on oral treatment and glucagon-like peptide 1,,
+1966321000006112,976361000000100,diabetic on insulin and glucagon-like peptide 1,,
+1968641000006114,609572000,maturity onset diabetes of the young type 5,,
+197761014,44054006,type 2 diabetes mellitus,,1
+197984010,46635009,type 1 diabetes mellitus,1,
+198461000000116,51002006,secondary pancreatic diabetes mellitus without complication,,
+19931010,11530004,brittle diabetes,,
+205225016,127013003,diabetic nephropathy,,
+2115761000000117,810961000000103,diabetes self-management plan review,,
+2117891000000114,811981000000102,diabetes self-management plan agreed,,
+213141000006111,385051000000106,"pre-existing diabetes mellitus, unspecified",,
+214921000006116,49455004,polyneuropathy in diabetes,,
+2159170012,407569005,patient on maximal tolerated therapy for diabetes,,
+2159948010,408384004,diabetic retinopathy 12 month review,,
+2159949019,408385003,diabetic retinopathy 6 month review,,
+2159973010,408409007,o/e - right eye background diabetic retinopathy,,
+2159974016,408410002,o/e - left eye background diabetic retinopathy,,
+2159975015,408411003,o/e - right eye preproliferative diabetic retinopathy,,
+2159976019,408412005,o/e - left eye preproliferative diabetic retinopathy,,
+2159977011,408413000,o/e - right eye proliferative diabetic retinopathy,,
+2159978018,408414006,o/e - left eye proliferative diabetic retinopathy,,
+2159979014,769244003,o/e - right eye diabetic maculopathy,,
+2159980012,769245002,o/e - left eye diabetic maculopathy,,
+2160090014,408540003,diabetes mellitus induced by non-steroid drugs,,
+216195015,243860001,diabetes care by hospital only,,
+2168881000000114,180178009,subcutaneous infusion with insulin pump,,
+223291000000111,44054006,maturity onset diabetes,,
+2243331000000115,867891000000101,erectile dysfunction due to diabetes mellitus,,
+2262341000000113,876361000000109,conversion to insulin in secondary care,,
+2262381000000117,876381000000100,conversion to insulin by diabetes specialist nurse,,
+2287311000000111,887861000000105,diabetes year of care annual review,,
+2287971000000119,703136005,diabetes mellitus in remission,,
+2288011000000114,703137001,type i diabetes mellitus in remission,1,
+2288041000000110,703137001,type 1 diabetes mellitus in remission,1,
+2288061000000111,703138006,type ii diabetes mellitus in remission,,1
+2288071000000116,703138006,type 2 diabetes mellitus in remission,,1
+2359401000000111,918891000000108,conversion to non-insulin injectable medication,,
+2415191000000113,944141000000108,diabetic peripheral neuropathic pain,,
+2460251000000115,719566006,diabetic on non-insulin injectable medication,,
+2474334019,736284000,diabetes clinical management plan,,
+2476117016,609562003,maturity onset diabetes in youth type 1,,
+2500921000000110,983451000000106,diabetic carbohydrate counting diet,,
+251892015,161649006,h/o: insulin therapy,,
+2532976019,414890007,o/e - left chronic diabetic foot ulcer,,
+2532977011,414906009,o/e - right chronic diabetic foot ulcer,,
+2548271013,703040004,diabetes care plan agreed,,
+2549896013,417677008,o/e - sight threatening diabetic retinopathy,,
+2576431000006117,4855003,dr - diabetic retinopathy,,
+2622193012,420422005,diabetes mellitus with ketoacidosis,,
+264679015,170745003,diabetic on diet only,,
+264681018,170746002,diabetic on oral treatment,,
+264682013,170747006,diabetic on insulin,,
+264704018,170760000,diabetic drug side effects,,
+264705017,170761001,diabetic treatment changed,,
+264706016,170762008,conversion to insulin,,
+264707013,170763003,diabetic - good control,,
+264716012,268519009,diabetic - poor control nos,,
+264717015,170769004,diabetic - cooperative patient,,
+264718013,170770003,diabetic-uncooperative patient,,
+264720011,170772006,date diabetic treatment start,,
+264726017,170742000,diabetes management plan given,,
+264727014,170777000,diabetic annual review,,
+264728016,170778005,annual diabetic blood test,,
+2674067015,426875007,latent autoimmune diabetes mellitus in adult,,
+2683561000006119,11530004,brittle diabetes mellitus,,
+2683581000006112,11530004,labile diabetes,,
+2683591000006110,11530004,unstable diabetes mellitus,,
+278718015,180178009,continuous subcutaneous infusion of insulin,,
+280511000006113,719216001,non-insulin dependent diabetes mellitus with hypoglyca coma,,1
+280521000006117,420436000,non-insulin dependent diabetes mellitus with mononeuropathy,,1
+280531000006119,420279001,non-insulin dependent diabetes mellitus with nephropathy,,1
+280541000006112,713706002,non-insulin dependent diabetes mellitus with polyneuropathy,,1
+280551000006114,190389009,non-insulin dependent diabetes mellitus with ulcer,,1
+280561000006111,314902007,non-insulin-dependent d m with peripheral angiopath,,1
+280571000006116,44054006,non-insulin dependent diabetes mellitus,,1
+280581000006118,190388001,non-insulin-dependent diabetes mellitus with multiple comps,,1
+280591000006115,421326000,non-insulin-dependent diabetes mellitus with neuro comps,,1
+281161000006114,420756003,non-insulin depend diabetes mellitus with diabetic cataract,,1
+281171000006119,443694000,non-insulin dependent diabetes mellitus - poor control,,1
+281181000006116,314904008,non-insulin dependent d m with neuropathic arthropathy,,1
+281211000006117,421631007,non-insulin dependent diabetes mellitus with gangrene,,1
+282570016,182781000,diabetic stabilisation,,
+283544013,183472000,admit diabetic emergency,,
+283584016,183506001,non-urgent diabetic admission,,
+2900951000006115,25093002,diabetic eye disease,,
+292466013,111552007,diabetes mellitus with no mention of complication,,
+292475010,111552007,diabetes mellitus nos with no mention of complication,,
+292478012,420422005,other specified diabetes mellitus with ketoacidosis,,
+292479016,420422005,diabetes mellitus nos with ketoacidosis,,
+292480018,422126006,diabetes mellitus with hyperosmolar coma,,
+292482014,190330002,"diabetes mellitus, juvenile type, with hyperosmolar coma",,
+292483016,190331003,"diabetes mellitus, adult onset, with hyperosmolar coma",,
+292484010,422126006,diabetes mellitus nos with hyperosmolar coma,,
+292488013,420662003,other specified diabetes mellitus with coma,,
+292489017,420422005,diabetes mellitus nos with ketoacidotic coma,,
+292495016,127013003,other specified diabetes mellitus with renal complications,,
+292496015,127013003,diabetes mellitis with nephropathy nos,,
+292503016,25093002,diabetes mellitus nos with ophthalmic manifestation,,
+292512019,422088007,diabetes mellitus nos with neurological manifestation,,
+292523015,421895002,diabetes mellitus nos with peripheral circulatory disorder,,
+292538019,190368000,type i diabetes mellitus with ulcer,1,
+292540012,190368000,type 1 diabetes mellitus with ulcer,1,
+292541011,420825003,type 1 diabetes mellitus with gangrene,1,
+292543014,420825003,type i diabetes mellitus with gangrene,1,
+292548017,444073006,type 1 diabetes mellitus - poor control,1,
+292550013,444073006,type i diabetes mellitus - poor control,1,
+292551012,190372001,type i diabetes mellitus maturity onset,1,
+292553010,190372001,type 1 diabetes mellitus maturity onset,1,
+292565014,385041000000108,unspecified diabetes mellitus with multiple complications,,
+292576013,190388001,type ii diabetes mellitus with multiple complications,,1
+292577016,190388001,type 2 diabetes mellitus with multiple complications,,1
+292579018,190389009,type 2 diabetes mellitus with ulcer,,1
+292581016,190389009,type ii diabetes mellitus with ulcer,,1
+292582011,421631007,type ii diabetes mellitus with gangrene,,1
+292583018,421631007,type 2 diabetes mellitus with gangrene,,1
+292589019,443694000,type ii diabetes mellitus - poor control,,1
+292590011,443694000,type 2 diabetes mellitus - poor control,,1
+292606016,190406000,malnutrition-related diabetes mellitus with ketoacidosis,,
+292617015,74627003,diabetes mellitus with other specified manifestation,,
+292621010,73211009,diabetes mellitus nos with other specified manifestation,,
+292622015,74627003,diabetes mellitus with unspecified complication,,
+292626017,74627003,diabetes mellitus nos with unspecified complication,,
+293756010,73211009,[x]other specified diabetes mellitus,,
+293759015,127013003,[x]unspecified diabetes mellitus with renal complications,,
+297492014,193141005,diabetic mononeuritis multiplex,,
+297510017,193141005,diabetic mononeuritis nos,,
+297550019,193183000,acute painful diabetic neuropathy,,
+297551015,193184006,chronic painful diabetic neuropathy,,
+297552010,193185007,asymptomatic diabetic neuropathy,,
+297754014,193349004,preproliferative diabetic retinopathy,,
+297755010,193350004,advanced diabetic maculopathy,,
+297758012,4855003,diabetic retinopathy nos,,
+297964010,193489006,diabetic iritis,,
+299191000000110,198471000000107,insulin needles changed daily,,
+299211000000114,198481000000109,insulin needles changed for each injection,,
+299261000000111,198501000000100,diabetic 6 month review,,
+299601000000114,713702000,type 1 diabetes mellitus with gastroparesis,1,
+299621000000117,713703005,type 2 diabetes mellitus with gastroparesis,,1
+301161000000113,199291000000104,insulin needles changed less than once a day,,
+302011,127014009,diabetic peripheral angiopathy,,
+303846016,197605007,nephrotic syndrome in diabetes mellitus,,
+303847013,197605007,kimmelstiel - wilson disease,,
+305158015,309426007,[x]glomerular disorders in diabetes mellitus,,
+306112011,385051000000106,"pre-existing diabetes mellitus, insulin-dependent",,
+306113018,199230006,"pre-existing diabetes mellitus, non-insulin-dependent",,
+306114012,199231005,pre-existing malnutrition-related diabetes mellitus,,
+308110013,385051000000106,"[x]pre-existing diabetes mellitus, unspecified",,
+308360012,200687002,cellulitis in diabetic foot,,
+309177010,201250006,ischaemic ulcer diabetic foot,,
+309179013,201251005,neuropathic diabetic ulcer - foot,,
+309180011,201252003,mixed diabetic ulcer - foot,,
+309737011,201723002,diabetic cheiroarthropathy,,
+309738018,201723002,diabetic cheiropathy,,
+317347010,195302000,[d]gangrene of toe in diabetic,,
+317348017,195303005,[d]widespread diabetic foot gangrene,,
+3209431000006116,44054006,diabetes mellitus type ii,,2
+3209441000006114,44054006,diabetes mellitus type 2,,2
+3253231000006110,46635009,diabetes mellitus type i,1,
+3253241000006117,46635009,diabetes mellitus type 1,1,
+3319861000006118,50620007,diabetic autonomic neuropathy,,
+345486016,230572002,diabetic neuropathy,,
+345487013,230572002,diabetes mellitus with neuropathy,,
+345492010,230577008,diabetic mononeuropathy,,
+347657010,232020009,diabetic maculopathy,,
+3537388019,739681000,diabetic oculopathy due to type 1 diabetes mellitus,1,
+354508018,236500003,clinical diabetic nephropathy,,
+354509014,236500003,proteinuric diabetic nephropathy,,1
+356085010,237604008,maturity onset diabetes in youth type 2,,
+358035014,238894004,insulin lipohypertrophy,,
+358036010,238894004,insulin site lipohypertrophy,,
+3690681000006114,73211009,dm - diabetes mellitus,,
+377001000006117,73211009,[x]diabetes mellitus,,
+3963911000006115,90054000,iatrogenic hyperinsulinism,,
+3963921000006111,90054000,iatrogenic hyperinsulinaemia,,
+399419012,267604001,myasthenic syndrome due to diabetic amyotrophy,,
+401531012,268519009,diabetic - poor control,,
+411891014,11530004,unstable diabetes,,
+429970018,290002008,unstable type i diabetes mellitus,1,
+429971019,290002008,unstable type 1 diabetes mellitus,1,
+429972014,11530004,unstable insulin dependent diabetes mellitus,1,
+4392141000006116,127012008,lipoatrophic diabetes,,
+4392201000006111,127014009,diabetic peripheral vascular disease,,
+4392221000006118,127014009,peripheral angiopathy due to diabetes mellitus,,
+451410016,308105005,o/e - right diabetic foot at risk,,
+451411017,308106006,o/e - left diabetic foot at risk,,
+452078013,308755006,subcutaneous injection of insulin,,
+453100011,309635005,h/o: admission in last year for diabetes foot problem,,
+455408014,311782002,advanced diabetic retinal disease,,
+457156014,876361000000109,[v]admitted for conversion to insulin,,
+457157017,345041000000101,[v]admitted for commencement of insulin,,
+457325013,313435000,type i diabetes mellitus without complication,1,
+457326014,313435000,type 1 diabetes mellitus without complication,1,
+457327017,111552007,insulin-dependent diabetes without complication,1,
+457328010,313436004,non-insulin-dependent diabetes mellitus without complication,,1
+457329019,313436004,type 2 diabetes mellitus without complication,,1
+457330012,313436004,type ii diabetes mellitus without complication,,1
+458512016,314194001,diabetic on insulin and oral treatment,,
+459161015,314771006,type 1 diabetes mellitus with hypoglycaemic coma,1,
+459162010,237632004,insulin dependent diabetes mellitus with hypoglycaemic coma,1,
+459163017,314771006,type i diabetes mellitus with hypoglycaemic coma,1,
+459167016,719216001,type 2 diabetes mellitus with hypoglycaemic coma,,1
+459169018,719216001,type ii diabetes mellitus with hypoglycaemic coma,,1
+459292011,314893005,type 1 diabetes mellitus with arthropathy,1,
+459293018,39710007,insulin dependent diabetes mellitus with arthropathy,1,
+459294012,314893005,type i diabetes mellitus with arthropathy,1,
+459296014,71771000119100,type 1 diabetes mellitus with neuropathic arthropathy,1,
+459306016,314902007,type ii diabetes mellitus with peripheral angiopathy,,1
+459308015,314902007,type 2 diabetes mellitus with peripheral angiopathy,,1
+459309011,314903002,non-insulin dependent diabetes mellitus with arthropathy,,1
+459310018,314903002,type 2 diabetes mellitus with arthropathy,,1
+459311019,314903002,type ii diabetes mellitus with arthropathy,,1
+459312014,314904008,type ii diabetes mellitus with neuropathic arthropathy,,1
+459313016,314904008,type 2 diabetes mellitus with neuropathic arthropathy,,1
+459695017,315208005,diabetic weight reducing diet,,
+4636411000006110,170745003,diet controlled diabetes mellitus,,
+472901000000116,703972004,insulin dose changed,,1
+4758011000006112,190331003,type 2 diabetes mellitus with hyperosmolar coma,,1
+4758121000006115,190372001,insulin-dependent diabetes maturity onset,,
+4771421000006116,193349004,ppdr - preproliferative diabetic retinopathy,,
+479511000000117,279291000000109,diabetes type 1 review,1,
+479571000000110,279321000000104,diabetes type 2 review,,1
+4796321000006113,199230006,pre-existing type 2 diabetes mellitus,,1
+4807571000006117,201250006,ischemic ulcer diabetic foot,,
+4808881000006117,201723002,diabetic hand syndrome,,
+4808891000006119,201723002,diabetic cheirarthropathy,,
+4808921000006113,201724008,diabetic neuropathic arthropathy,,
+483882011,609561005,diabetes mellitus autosomal dominant,,
+483886014,609561005,maturity onset diabetes in youth,,
+493773010,44054006,niddm - non-insulin dependent diabetes mellitus,,1
+493774016,44054006,type ii diabetes mellitus,,1
+494564012,46635009,type i diabetes mellitus,1,
+494831000000119,426705001,cystic fibrosis related diabetes mellitus,,
+5109461000006115,237599002,diabetes type 2 on insulin,,1
+5109561000006119,237604008,"maturity onset diabetes of the young, type 2",,
+5109611000006116,237604008,mody - maturity onset diabetes in youth type 2,,
+5109621000006112,237604008,mody - maturity onset diabetes glucokinase-related,,
+5110071000006112,237632004,hypoglycaemic event in diabetes,,
+5110081000006110,237632004,hypoglycemic event in diabetes,,
+5505651000006113,268519009,diabetes mellitus uncontrolled,,
+5634901000006116,280137006,diabetic foot,,
+5754581000006110,290002008,brittle type 1 diabetes mellitus,1,
+587111000006111,422099009,non-insulin-dependent diabetes mellitus with ophthalm comps,,1
+587521000006111,420279001,non-insulin-dependent diabetes mellitus with renal comps,,1
+5981421000006112,308755006,insulin injection,,
+6022721000006112,312907002,proliferative diabetic retinopathy - high risk,,
+6030001000006116,313435000,insulin-dependent diabetes without complication,,
+6050041000006115,314771006,insulin dependent diabetes mellitus with hypoglycaemic coma,,
+616081000006113,315287002,diab mellit insulin-glucose infus acute myocardial infarct,,
+616241000006112,190447002,diabetes mellitus induced by steroids,,
+616351000006115,422275004,diabetes mellitus with gangrene,,
+616381000006111,26298008,diabetes mellitus with ketoacidotic coma,,
+616391000006114,422088007,diabetes mellitus with neurological manifestation,,
+616421000006118,25093002,diabetes mellitus with ophthalmic manifestation,,
+616441000006113,421895002,diabetes mellitus with peripheral circulatory disorder,,
+616451000006110,49455004,diabetes mellitus with polyneuropathy,,
+616461000006112,127013003,diabetes mellitus with renal manifestation,,
+616481000006119,421326000,"diabetes mellitus, adult onset, + neurological manifestation",,
+616491000006116,422099009,"diabetes mellitus, adult onset, + ophthalmic manifestation",,
+616501000006112,422014003,"diabetes mellitus, adult onset, + unspecified complication",,
+616511000006110,313436004,"diabetes mellitus, adult onset, no mention of complication",,
+616531000006116,421750000,"diabetes mellitus, adult onset, with ketoacidosis",,
+616541000006114,421847006,"diabetes mellitus, adult onset, with ketoacidotic coma",,
+616551000006111,420279001,"diabetes mellitus, adult onset, with renal manifestation",,
+616561000006113,421631007,"diabetes mellitus, adult with gangrene",,
+616571000006118,73211009,"diabetes mellitus, adult, + other specified manifestation",,
+616581000006115,422166005,"diabetes mellitus, adult, + peripheral circulatory disorder",,
+616591000006117,421365002,"diabetes mellitus, juvenile +peripheral circulatory disorder",,
+616601000006113,739681000,"diabetes mellitus, juvenile type, + ophthalmic manifestation",,
+616611000006111,420868002,"diabetes mellitus, juvenile type, + unspecified complication",,
+616621000006115,313435000,"diabetes mellitus, juvenile type, no mention of complication",,
+616641000006110,420270002,"diabetes mellitus, juvenile type, with ketoacidosis",,
+616651000006112,421075007,"diabetes mellitus, juvenile type, with ketoacidotic coma",,
+616661000006114,421893009,"diabetes mellitus, juvenile type, with renal manifestation",,
+616671000006119,421468001,"diabetes mellitus, juvenile, + neurological manifestation",,
+616681000006116,73211009,"diabetes mellitus, juvenile, + other specified manifestation",,
+616831000006118,422275004,diabetes with gangrene,,
+616921000006113,39058009,diabetic amyotrophy,,
+616971000006114,201724008,diabetic charcot arthropathy,,
+622221000000118,335621000000101,maternally inherited diabetes mellitus,,
+641581000006115,422034002,non-insulin-dependent diabetes mellitus with retinopathy,,1
+646031000000112,345041000000101,insulin treatment initiated,,
+6515171000006112,390834004,nonproliferative diabetic retinopathy,,
+6515201000006111,390834004,npdr - non proliferative diabetic retinopathy,,
+6515211000006114,390834004,bdr - background diabetic retinopathy,,
+6515451000006111,390854003,on examination - diabetic maculopathy present both eyes,,
+6546241000006111,394671009,on examination - right diabetic foot at low risk,,
+6546261000006110,394672002,on examination - right diabetic foot at high risk,,
+6546281000006117,394673007,on examination - right diabetic foot - ulcerated,,
+6546321000006111,394675000,on examination - left diabetic foot at low risk,,
+6546341000006116,394676004,on examination - left diabetic foot at high risk,,
+6546411000006113,394681008,on examination - left diabetic foot at moderate risk,,
+6546431000006119,394682001,on examination - right diabetic foot at moderate risk,,
+65526011,39058009,diabetic amyotrophy,,
+674961000006118,422166005,niddm with peripheral circulatory disorder,,1
+6761781000006114,408409007,on examination - right eye background diabetic retinopathy,,
+6761801000006113,408410002,on examination - left eye background diabetic retinopathy,,
+6761821000006115,408411003,on examination - right eye preproliferative diabetic retinopathy,,
+6761841000006110,408412005,on examination - left eye preproliferative diabetic retinopathy,,
+6761861000006114,408413000,on examination - right eye proliferative diabetic retinopathy,,
+6761881000006116,408414006,on examination - left eye proliferative diabetic retinopathy,,
+6866541000006117,414894003,on examination - left eye stable treated proliferative diabetic retinopathy,,
+6866781000006116,414906009,on examination - right chronic diabetic foot ulcer,,
+6866901000006111,414910007,on examination - right eye stable treated proliferative diabetic retinopathy,,
+6951091000006110,420270002,diabetes type 1 with ketoacidosis,1,
+6953861000006110,420422005,diabetic ketoacidosis,,
+6953871000006115,420422005,ketoacidosis in diabetes mellitus,,
+6953891000006119,420422005,diabetic acidosis,,
+6953901000006115,420422005,dka - diabetic ketoacidosis,,
+6954991000006112,420486006,exudative maculopathy associated with type i diabetes mellitus,,
+6959811000006110,420756003,diabetes type 2 with cataract,,1
+6969931000006116,421326000,diabetes type 2 with neurological disorder,,1
+6977421000006110,421750000,ketoacidosis in type ii diabetes mellitus,,1
+6977431000006113,421750000,diabetes type 2 with ketoacidosis,,1
+6977971000006119,421779007,exudative maculopathy associated with type ii diabetes mellitus,,1
+6982521000006119,422034002,diabetes type 2 with retinopathy,,1
+6985411000006117,422183001,diabetic skin ulcer,,
+7065531000006115,426875007,latent autoimmune diabetes mellitus in adult (lada),,
+719531000006118,75524006,malnutrition-related diabetes mellitus,,
+719541000006111,420996007,malnutrition-related diabetes mellitus with coma,,
+719601000006110,190410002,malnutritn-relat diabetes melitus wth periph circul complctn,,
+72651000006114,11530004,unstable insulin dependent diabetes mellitus,,
+72711000006117,290002008,unstable type 1 diabetes mellitus,1,
+72721000006113,290002008,unstable type i diabetes mellitus,1,
+7281511000006118,443694000,type 2 diabetes mellitus uncontrolled,,1
+7287611000006113,444073006,type 1 diabetes mellitus uncontrolled,1,
+7287621000006117,444073006,type i diabetes mellitus uncontrolled,1,
+73294018,43959009,diabetic cataract,,
+73466011,44054006,non-insulin dependent diabetes mellitus,,1
+746791000006111,111552007,insulin-dependent diabetes without complication,,
+7500191000006118,609562003,"maturity onset diabetes of the young, type 1",,
+7500201000006115,609562003,mody1,,
+7500351000006110,609572000,renal cysts and diabetes syndrome,,
+764191000006112,280137006,foot abnormality - diabetes related,,
+764201000006110,280137006,foot abnormality - diabetes related,,
+7708051000006112,713702000,gastroparesis due to diabetes mellitus type i,,
+771331000006116,39710007,insulin dependent diabetes mellitus with arthropathy,1,
+771341000006114,43959009,insulin dependent diabetes mellitus with diabetic cataract,1,
+771351000006111,422275004,insulin dependent diabetes mellitus with gangrene,1,
+771361000006113,237632004,insulin dependent diabetes mellitus with hypoglycaemic coma,1,
+771371000006118,230577008,insulin dependent diabetes mellitus with mononeuropathy,1,
+771381000006115,385041000000108,insulin dependent diabetes mellitus with multiple complicatn,1,
+771391000006117,127013003,insulin dependent diabetes mellitus with nephropathy,1,
+771401000006115,49455004,insulin dependent diabetes mellitus with polyneuropathy,1,
+771411000006117,4855003,insulin dependent diabetes mellitus with retinopathy,1,
+771421000006113,422183001,insulin dependent diabetes mellitus with ulcer,1,
+771481000006112,422088007,insulin-dependent diabetes mellitus with neurological comps,1,
+771491000006110,25093002,insulin-dependent diabetes mellitus with ophthalmic comps,1,
+771501000006119,127013003,insulin-dependent diabetes mellitus with renal complications,1,
+772131000006111,201724008,insulin dependent diab mell with neuropathic arthropathy,1,
+772141000006118,421895002,insulin dependent diab mell with peripheral angiopathy,1,
+772151000006116,73211009,insulin dependent diabetes maturity onset,1,
+772161000006119,73211009,insulin dependent diabetes mellitus,1,
+772171000006114,73211009,insulin dependent diabetes mellitus,1,
+772181000006112,268519009,insulin dependent diabetes mellitus - poor control,1,
+777231000006119,268517006,injection sites - diabetic,,
+77727018,73211009,insulin dependent diabetes mellitus,1,
+787101000006114,421895002,iddm with peripheral circulatory disorder,,1
+787111000006112,73211009,iddm-insulin dependent diabetes mellitus,,1
+8084961000006111,279321000000104,diabetes type ii review,,1
+82373015,49455004,diabetic polyneuropathy,,
+840951000006119,237599002,insulin treated type 2 diabetes mellitus,,1
+840971000006112,237604008,diabetes mellitus autosomal dominant type 2,,1
+841011000006112,312905005,high risk non proliferative diabetic retinopathy,,
+841351000006110,237599002,insulin treated type ii diabetes mellitus,,1
+84281000006115,46635009,type 1 diabetes mellitus,1,
+84291000006117,444073006,type 1 diabetes mellitus - poor control,1,
+84301000006116,190372001,type 1 diabetes mellitus maturity onset,1,
+84311000006118,314893005,type 1 diabetes mellitus with arthropathy,1,
+84321000006114,421920002,type 1 diabetes mellitus with diabetic cataract,1,
+84331000006112,420825003,type 1 diabetes mellitus with gangrene,1,
+84341000006119,314771006,type 1 diabetes mellitus with hypoglycaemic coma,1,
+84361000006115,422228004,type 1 diabetes mellitus with multiple complications,1,
+84371000006110,421893009,type 1 diabetes mellitus with nephropathy,1,
+84381000006113,421468001,type 1 diabetes mellitus with neurological complications,1,
+84391000006111,71771000119100,type 1 diabetes mellitus with neuropathic arthropathy,1,
+84401000006113,739681000,type 1 diabetes mellitus with ophthalmic complications,1,
+84421000006115,713705003,type 1 diabetes mellitus with polyneuropathy,1,
+84431000006117,421893009,type 1 diabetes mellitus with renal complications,1,
+84441000006110,420789003,type 1 diabetes mellitus with retinopathy,1,
+84451000006112,190368000,type 1 diabetes mellitus with ulcer,1,
+84461000006114,313435000,type 1 diabetes mellitus without complication,1,
+84471000006119,44054006,type 2 diabetes mellitus,,1
+84481000006116,443694000,type 2 diabetes mellitus - poor control,,1
+84491000006118,314903002,type 2 diabetes mellitus with arthropathy,,1
+84501000006114,420756003,type 2 diabetes mellitus with diabetic cataract,,1
+84511000006112,421631007,type 2 diabetes mellitus with gangrene,,1
+84521000006116,719216001,type 2 diabetes mellitus with hypoglycaemic coma,,1
+84531000006118,420436000,type 2 diabetes mellitus with mononeuropathy,,1
+84541000006111,190388001,type 2 diabetes mellitus with multiple complications,,1
+84551000006113,420279001,type 2 diabetes mellitus with nephropathy,,1
+84561000006110,421326000,type 2 diabetes mellitus with neurological complications,,1
+84571000006115,314904008,type 2 diabetes mellitus with neuropathic arthropathy,,1
+84581000006117,422099009,type 2 diabetes mellitus with ophthalmic complications,,1
+84591000006119,314902007,type 2 diabetes mellitus with peripheral angiopathy,,1
+84601000006110,713706002,type 2 diabetes mellitus with polyneuropathy,,1
+84611000006113,420279001,type 2 diabetes mellitus with renal complications,,1
+84621000006117,422034002,type 2 diabetes mellitus with retinopathy,,1
+84631000006119,190389009,type 2 diabetes mellitus with ulcer,,1
+84641000006112,313436004,type 2 diabetes mellitus without complication,,1
+84651000006114,46635009,type i diabetes mellitus,1,
+84661000006111,444073006,type i diabetes mellitus - poor control,1,
+84671000006116,190372001,type i diabetes mellitus maturity onset,1,
+84681000006118,314893005,type i diabetes mellitus with arthropathy,1,
+84691000006115,421920002,type i diabetes mellitus with diabetic cataract,1,
+84701000006115,420825003,type i diabetes mellitus with gangrene,1,
+84711000006117,314771006,type i diabetes mellitus with hypoglycaemic coma,1,
+84721000006113,420918009,type i diabetes mellitus with mononeuropathy,1,
+84731000006111,422228004,type i diabetes mellitus with multiple complications,1,
+84741000006118,421893009,type i diabetes mellitus with nephropathy,1,
+84751000006116,421468001,type i diabetes mellitus with neurological complications,1,
+84761000006119,71771000119100,type i diabetes mellitus with neuropathic arthropathy,1,
+84771000006114,739681000,type i diabetes mellitus with ophthalmic complications,1,
+84781000006112,31211000119101,type i diabetes mellitus with peripheral angiopathy,1,
+84791000006110,713705003,type i diabetes mellitus with polyneuropathy,1,
+84801000006111,421893009,type i diabetes mellitus with renal complications,1,
+84811000006114,420789003,type i diabetes mellitus with retinopathy,1,
+84821000006118,190368000,type i diabetes mellitus with ulcer,1,
+84831000006115,313435000,type i diabetes mellitus without complication,1,
+84841000006113,44054006,type ii diabetes mellitus,,1
+84851000006110,443694000,type ii diabetes mellitus - poor control,,1
+84861000006112,314903002,type ii diabetes mellitus with arthropathy,,1
+84871000006117,420756003,type ii diabetes mellitus with diabetic cataract,,1
+84881000006119,421631007,type ii diabetes mellitus with gangrene,,1
+84891000006116,719216001,type ii diabetes mellitus with hypoglycaemic coma,,1
+84901000006117,420436000,type ii diabetes mellitus with mononeuropathy,,1
+84911000006119,190388001,type ii diabetes mellitus with multiple complications,,1
+84921000006110,420279001,type ii diabetes mellitus with nephropathy,,1
+84931000006113,421326000,type ii diabetes mellitus with neurological complications,,1
+84941000006115,314904008,type ii diabetes mellitus with neuropathic arthropathy,,1
+84951000006118,422099009,type ii diabetes mellitus with ophthalmic complications,,1
+84961000006116,314902007,type ii diabetes mellitus with peripheral angiopathy,,1
+84971000006111,713706002,type ii diabetes mellitus with polyneuropathy,,1
+84981000006114,420279001,type ii diabetes mellitus with renal complications,,1
+84991000006112,422034002,type ii diabetes mellitus with retinopathy,,1
+85001000006117,190389009,type ii diabetes mellitus with ulcer,,1
+85011000006119,313436004,type ii diabetes mellitus without complication,,1
+850691000006118,395204000,hyperosmolar non-ketotic state in type 2 diabetes mellitus,,1
+881441000006111,73211009,diabetes mellitus - juvenile,,
+881461000006110,420422005,diabetes+ketoacidosis -no coma,,
+881471000006115,26298008,diabetes with coma,,
+881481000006117,127013003,diabetes + nephropathy,,
+881491000006119,25093002,diabetes + eye manifestation,,
+881501000006110,230572002,diabetes + neuropathy,,
+881511000006113,422275004,diabetes + periph.circulat.dis,,
+9093013,4855003,diabetic retinopathy,,
+913441000006119,127013003,insulin-dependent diabetes mellitus with renal complications,1,
+913451000006117,421893009,type 1 diabetes mellitus with renal complications,1,
+913461000006115,421893009,type i diabetes mellitus with renal complications,1,
+913471000006110,25093002,insulin-dependent diabetes mellitus with ophthalmic comps,1,
+913481000006113,739681000,type 1 diabetes mellitus with ophthalmic complications,1,
+913491000006111,739681000,type i diabetes mellitus with ophthalmic complications,1,
+913501000006115,422088007,insulin-dependent diabetes mellitus with neurological comps,1,
+913511000006117,421468001,type 1 diabetes mellitus with neurological complications,1,
+913521000006113,421468001,type i diabetes mellitus with neurological complications,1,
+913531000006111,385041000000108,insulin dependent diabetes mellitus with multiple complicat,1,
+913541000006118,422228004,type 1 diabetes mellitus with multiple complications,1,
+913551000006116,422228004,type i diabetes mellitus with multiple complications,1,
+913591000006110,422183001,insulin dependent diabetes mellitus with ulcer,1,
+913621000006112,422275004,insulin dependent diabetes mellitus with gangrene,1,
+913651000006115,4855003,insulin dependent diabetes mellitus with retinopathy,1,
+913661000006118,420789003,type 1 diabetes mellitus with retinopathy,1,
+913671000006113,420789003,type i diabetes mellitus with retinopathy,1,
+913681000006111,268519009,insulin dependent diabetes mellitus - poor control,1,
+913711000006112,73211009,insulin dependent diabetes maturity onset,1,
+913771000006115,230577008,insulin dependent diabetes mellitus with mononeuropathy,1,
+913781000006117,420918009,type 1 diabetes mellitus with mononeuropathy,1,
+913791000006119,420918009,type i diabetes mellitus with mononeuropathy,1,
+913801000006118,49455004,insulin dependent diabetes mellitus with polyneuropathy,1,
+913811000006115,713705003,type 1 diabetes mellitus with polyneuropathy,1,
+913821000006111,713705003,type i diabetes mellitus with polyneuropathy,1,
+913831000006114,127013003,insulin dependent diabetes mellitus with nephropathy,1,
+913841000006116,421893009,type 1 diabetes mellitus with nephropathy,1,
+913851000006119,421893009,type i diabetes mellitus with nephropathy,1,
+913891000006113,43959009,insulin dependent diabetes mellitus with diabetic cataract,1,
+913901000006112,421920002,type 1 diabetes mellitus with diabetic cataract,1,
+913911000006110,421920002,type i diabetes mellitus with diabetic cataract,1,
+913921000006119,421895002,insulin dependent diab mell with peripheral angiopathy,1,
+913931000006116,31211000119101,type 1 diabetes mellitus with peripheral angiopathy,1,
+913941000006114,31211000119101,type i diabetes mellitus with peripheral angiopathy,1,
+913981000006115,201724008,insulin dependent diab mell with neuropathic arthropathy,1,
+914031000006118,420279001,type 2 diabetes mellitus with renal complications,,1
+914041000006111,420279001,type ii diabetes mellitus with renal complications,,1
+914051000006113,422099009,type 2 diabetes mellitus with ophthalmic complications,,1
+914061000006110,422099009,type ii diabetes mellitus with ophthalmic complications,,1
+914071000006115,421326000,type 2 diabetes mellitus with neurological complications,,1
+914081000006117,421326000,type ii diabetes mellitus with neurological complications,,1
+914151000006112,422034002,type 2 diabetes mellitus with retinopathy,,1
+914161000006114,422034002,type ii diabetes mellitus with retinopathy,,1
+914221000006113,420436000,type 2 diabetes mellitus with mononeuropathy,,1
+914231000006111,420436000,type ii diabetes mellitus with mononeuropathy,,1
+914241000006118,713706002,type 2 diabetes mellitus with polyneuropathy,,1
+914251000006116,713706002,type ii diabetes mellitus with polyneuropathy,,1
+914261000006119,420279001,type 2 diabetes mellitus with nephropathy,,1
+914271000006114,420279001,type ii diabetes mellitus with nephropathy,,1
+914301000006111,420756003,type 2 diabetes mellitus with diabetic cataract,,1
+914311000006114,420756003,type ii diabetes mellitus with diabetic cataract,,1
+914391000006116,237599002,insulin treated type 2 diabetes mellitus,,1
+928461000006119,420514000,type 1 diabetes mellitus with persistent proteinuria,1,
+928471000006114,420514000,type i diabetes mellitus with persistent proteinuria,1,
+928491000006110,401110002,type i diabetes mellitus with persistent microalbuminuria,1,
+928501000006119,420270002,type 1 diabetes mellitus with ketoacidosis,1,
+928511000006116,420270002,type i diabetes mellitus with ketoacidosis,1,
+928521000006112,421075007,type 1 diabetes mellitus with ketoacidotic coma,1,
+928531000006110,421075007,type i diabetes mellitus with ketoacidotic coma,1,
+928541000006117,421986006,type 2 diabetes mellitus with persistent proteinuria,,1
+928551000006115,421986006,type ii diabetes mellitus with persistent proteinuria,,1
+928561000006118,420715001,type 2 diabetes mellitus with persistent microalbuminuria,,1
+928571000006113,420715001,type ii diabetes mellitus with persistent microalbuminuria,,1
+928581000006111,421750000,type 2 diabetes mellitus with ketoacidosis,,1
+928591000006114,421750000,type ii diabetes mellitus with ketoacidosis,,1
+928601000006118,421847006,type 2 diabetes mellitus with ketoacidotic coma,,1
+928611000006115,421847006,type ii diabetes mellitus with ketoacidotic coma,,1
+938301000006114,420486006,type 1 diabetes mellitus with exudative maculopathy,1,
+938311000006112,420486006,type i diabetes mellitus with exudative maculopathy,1,
+938321000006116,421779007,type 2 diabetes mellitus with exudative maculopathy,,1
+938331000006118,421779007,type ii diabetes mellitus with exudative maculopathy,,1
+967631000006115,413183008,dm induced by non-steroid drugs without complication,,
+967701000006116,127012008,lipoatrophic diabetes mellitus,,
+975251000006111,414910007,o/e - right eye stable treated prolif diabetic retinopathy,,
+975261000006113,414894003,o/e - left eye stable treated prolif diabetic retinopathy,,
+98476015,59276001,proliferative diabetic retinopathy,,
+354316011,127013003,Kidney disorder due to diabetes mellitus,,
+12218471000006119,126534007,Mixed sensorimotor polyneuropathy co-occurrent and due to diabetes mellitus,,
+13949641000006117,860710002,No maculopathy of right eye due to diabetes mellitus,,
+733161000000116,373041000000101,Impaired vision due to diabetic retinopathy,,
+257623014,269823000,Hb. A1C - diabetic control,,
+1177721000000112,527691000000107,Diabetic on subcutaneous treatment,,
+1732691000000113,775661000000106,Insulin dose,,
+881451000006113,532411000000102,Diabetes mellitus -adult onset,,
+932641000006116,630521000000101,Diabetes with coma,,
+1550571000000114,75524006,Jamaica type diabetes,,
+719571000006115,190407009,Malnutrition-related diabetes mellitus with renal complications,,
+719481000006116,421256007,Malnutrit-related diabetes mellitus wth ophthalmic complicat,,
+719591000006119,420683009,Malnutrition-related diabetes mellitus wth neuro complicatns,,
+719561000006110,190411003,Malnutrition-related diabetes mellitus with multiple comps,,
+292612014,190412005,Malnutrition-related diabetes mellitus without complications,,
+719471000006119,190411003,Malnutrit-related diabetes mellitus with unspec complics,,
+720311000006119,190411003,Malnutrit-relat diabetes mellitus with other spec comps,,
+2160089017,408539000,Insulin autoimmune syndrome,,
+189701000000116,408539000,Insulin autoimmune syndrome without complication,,
+189711000000119,112991000000101,Lipoatrophic diabetes mellitus without complication,,
+881521000006117,658011000000104,Diabetes + other complications,,
+933231000006118,658061000000102,Hypo states in diabetes,,
+396661000006115,190411003,Malnutrition-related diabetes mellitus with multiple complications,,
+396671000006110,190411003,[X]Malnutrit-related diabetes mellitus with unspec complics,,
+640011000006114,640011000006105,Emergency Diabetic Admission since last appointment,,
+1855341000006113,1855341000006109,Conversion to insulin by hospital,,
+1822391000006114,1822391000006105,Date other antidiabetic drug started,,
+1839671000006113,1839671000006109,Diabetic short review,,
+1876341000006117,1876341000006101,Diabetic 3 month review,,
+1696331000006114,238982009,Diabetic dermopathy,,
+1804191000006114,1804191000006105,Diabetic retinopathy screen done by optician,,
+1573121000006119,1573121000006103,Insulin started by GP,,
+1996751000006117,1996751000006101,Insulin injection technique checked,,
+1763421000006116,1763421000006100,Insulin dose,,
+1694761000006113,405749004,Newly diagnosed diabetes,,
+987441000006113,987441000006109,Six month diabetic review,,
+856531000006119,856531000006103,Diabetic - GP eye check,,
+856551000006114,856551000006105,Diabetic - hospital eye check,,
+856611000006114,856611000006105,Laser treated diabetic retinopathy,,
+857421000006119,857421000006103,Right laser treated diabetic retinopathy,,
+857431000006116,857431000006100,Right diabetic maculopathy,,
+857441000006114,857441000006105,Right advanced diabetic retinal disease,,
+356119011,237620003,Abnormal metabolic state in diabetes mellitus,,
+10928019,5969009,Diabetes mellitus associated with genetic syndrome,,
+178798017,111556005,Diabetic ketoacidosis without coma,,
+356121018,237621004,Diabetic severe hyperglycaemia,,
+454092018,310505005,Diabetic hyperosmolar non-ketotic state,,
+454093011,310505005,HONKS - Diabetic hyperosmolar non-ketotic state,,
+9986011,5368009,Drug-induced diabetes mellitus,,
+2817479019,441656006,Hyperglycaemic crisis in diabetes mellitus,,
+2156000010,237608006,"Lipodystrophy, partial, with Rieger anomaly, short stature, and insulinopenic diabetes mellitus",,
+356078011,237601000,Secondary endocrine diabetes mellitus,,
+887971000006115,199223000,Preg.+ diabetes mellitus,,
+1856661000006112,1856661000006108,Diabetes treatment type,,
+902201000006112,293190009,Reaction: insulin/antidiabetic,,
+3514795011,735537007,Hyperosmolar hyperglycaemic coma due to diabetes mellitus without ketoacidosis,,
+3527174019,737212004,Diabetes mellitus caused by chemical,,
+3636751012,762489000,Acute complication with diabetes mellitus,,
+3636752017,762489000,Acute complication co-occurrent and due to diabetes mellitus,,
+12078971000006112,768794008,Bilateral diabetic cataracts,,
+12085801000006113,769219006,Macular oedema due to type 1 diabetes mellitus,1,
+12085841000006110,769220000,Macular oedema due to type 2 diabetes mellitus,,1
+12119681000006110,1102351000000105,Ketosis-prone diabetes mellitus,,
+12119701000006113,1102351000000105,KPD - ketosis-prone diabetes mellitus,,
+12180901000006116,39181008,DRPN - diabetic radiculoplexus neuropathy,,
+12224771000006110,312910009,Vitreous haemorrhage with diabetes mellitus,,
+12224971000006112,314015001,Mixed maculopathy due to diabetes mellitus,,
+12363701000006117,713704004,Gastroparesis with diabetes mellitus,,
+12370381000006111,1511000119107,Peripheral neuropathy with type 2 diabetes,,1
+13790071000006114,201724008,Neuropathic arthropathy due to diabetes mellitus,,
+13791991000006116,236500003,Proteinuric nephropathy due to diabetes mellitus,,
+13810021000006111,309426007,Glomerulopathy due to diabetes mellitus,,
+13810171000006113,312910009,Vitreous haemorrhage due to diabetes mellitus,,
+13810181000006111,312912001,Macular oedema due to diabetes mellitus,,
+13833601000006113,422126006,Hyperosmolar coma due to diabetes mellitus,,
+13916191000006119,789480007,Insulin dose,,
+13949731000006118,860712005,Bilateral maculopathy due to diabetes mellitus present,,
+13966631000006113,870528001,Newly diagnosed type 1 diabetes mellitus,1,
+13966641000006115,870528001,Newly diagnosed diabetes mellitus type 1,1,
+13973601000006116,871778008,Centrally involved macular oedema due to diabetes mellitus,,
+14015311000006110,16891151000119103,Coronary artery disease due to type 2 diabetes mellitus,,1
+14056961000006112,26298008,Ketoacidotic coma due to diabetes mellitus,,
+14057771000006116,39058009,Lumbosacral radiculoplexus neuropathy due to diabetes mellitus,,
+14057821000006112,39181008,Radiculoplexus neuropathy due to diabetes mellitus,,
+14058781000006117,50620007,Autonomic neuropathy due to diabetes mellitus,,
+14058811000006115,51002006,Pancreatogenic type 3c diabetes mellitus,,
+14060651000006114,74627003,Complication due to diabetes mellitus,,
+14067521000006117,126534007,Mixed sensorimotor polyneuropathy due to diabetes mellitus,,
+14071201000006110,190331003,Hyperosmolar coma due to type 2 diabetes mellitus,,1
+14071211000006113,190388001,Multiple complications due to type 2 diabetes mellitus,,1
+14071341000006117,193185007,Asymptomatic neuropathy due to diabetes mellitus,,
+14071371000006113,193350004,Advanced maculopathy due to diabetes mellitus,,
+14072461000006116,230572002,Neuropathy due to diabetes mellitus,,
+14073061000006116,237620003,Abnormal metabolic state due to diabetes mellitus,,
+14073071000006111,237621004,Severe hyperglycaemia due to diabetes mellitus,,
+14073081000006114,237632004,Hypoglycaemic event due to diabetes,,
+14073091000006112,237633009,Hypoglycaemia due to diabetes mellitus,,
+14073101000006118,237635002,Nocturnal hypoglycaemia due to diabetes mellitus,,
+14077381000006115,310505005,Hyperosmolar non-ketotic state due to diabetes mellitus,,
+14077471000006114,311782002,Advanced retinal disease due to diabetes mellitus,,
+14077871000006111,314014002,Ischaemic maculopathy due to diabetes mellitus,,
+14078401000006119,314903002,Arthropathy due to type 2 diabetes mellitus,,1
+14079871000006119,395204000,Hyperosmolar non-ketotic state due to type 2 diabetes mellitus,,1
+14083741000006114,420270002,Ketoacidosis due to type 1 diabetes mellitus,1,
+14083761000006113,420436000,Mononeuropathy due to type 2 diabetes mellitus,,1
+14083771000006118,420486006,Exudative maculopathy due to type 1 diabetes mellitus,1,
+14083781000006115,420514000,Persistent proteinuria due to type 1 diabetes mellitus,1,
+14083791000006117,420662003,Coma due to diabetes mellitus,,
+14083811000006118,420715001,Persistent microalbuminuria due to type 2 diabetes mellitus,,1
+14083831000006112,420789003,Retinopathy due to type 1 diabetes mellitus,1,
+14083841000006119,420825003,Gangrene due to type 1 diabetes mellitus,1,
+14083861000006115,420918009,Mononeuropathy due to type 1 diabetes mellitus,1,
+14083881000006113,421075007,Ketoacidotic coma due to type 1 diabetes mellitus,1,
+14083901000006110,421305000,Persistent microalbuminuria due to type 1 diabetes mellitus,1,
+14083931000006119,421437000,Hypoglycaemic coma due to type 1 diabetes mellitus,1,
+14083961000006111,421631007,Gangrene due to type 2 diabetes mellitus,,1
+14083991000006115,421750000,Ketoacidosis due to type 2 diabetes mellitus,,1
+14084001000006112,421779007,Exudative maculopathy due to type 2 diabetes mellitus,,1
+14084021000006119,421893009,Renal disorder due to type 1 diabetes mellitus,1,
+14084031000006116,421966007,Non-ketotic non-hyperosmolar coma due to diabetes mellitus,,
+14084041000006114,421986006,Persistent proteinuria due to type 2 diabetes mellitus,,1
+14084061000006113,422034002,Retinopathy due to type 2 diabetes mellitus,,1
+14084111000006114,422166005,Peripheral circulatory disorder due to type 2 diabetes mellitus,,1
+14084121000006118,422183001,Skin ulcer due to diabetes mellitus,,
+14084131000006115,422228004,Multiple complications due to type 1 diabetes mellitus,1,
+14085781000006119,445170001,Macroalbuminuric nephropathy due to diabetes mellitus,,
+14090011000006118,719216001,Hypoglycaemic coma due to type 2 diabetes mellitus,,1
+14094571000006111,781000119106,Neuropathic arthropathy due to type 2 diabetes mellitus,,1
+14136361000006117,890171006,Ketosis-prone diabetes mellitus,,
+14174261000006117,368201000119100,Nephropathy due to drug induced diabetes mellitus,,
+14174321000006116,368461000119103,Chronic kidney disease stage 5 due to drug induced diabetes mellitus,,
+14628111000006115,237604008,GCK (glucokinase) monogenic diabetes mellitus,,
+14728721000006117,1196922005,Neovascular glaucoma due to diabetes mellitus type 2,,1
+14765381000006118,1217674007,Diabetic neurotrophic keratitis,,
+14918541000006116,1515601000000101,Mean total daily basal insulin dose,,
+14918941000006112,1516021000000108,Insulin priming dose,,
+14918961000006111,1516031000000105,Uses continuous subcutaneous automated insulin delivery system,,
+14918981000006118,1516051000000103,Basal insulin regime,,
+14918991000006115,1516061000000100,Basal-bolus insulin regime,,
+14919001000006115,1516071000000107,Premixed insulin regime,,
+14919011000006117,1516081000000109,Basal-plus preprandial insulin regime,,
+14920291000006115,1597821000000102,Closed loop insulin delivery using continuous automated insulin delivery system active,,
+11633221000006116,530558861000132104,ADM - atypical diabetes mellitus,,
+7966931000006114,791000119109,Angina associated with type 2 diabetes mellitus,,1
+11633211000006112,530558861000132104,Atypical diabetes mellitus,,
+7306751000006110,445353002,Brittle type 2 diabetes mellitus,,1
+3292081000006115,48951005,Bullosis diabeticorum,,
+7318191000006115,446047003,Change in insulin dose,,
+7966611000006114,711000119100,Chronic kidney disease stage 5 due to type 2 diabetes mellitus,,1
+7966641000006113,721000119107,Chronic kidney disease stage 4 due to type 2 diabetes mellitus,,1
+7966691000006116,731000119105,Chronic kidney disease stage 3 due to type 2 diabetes mellitus,,1
+7966761000006115,741000119101,Chronic kidney disease stage 2 due to type 2 diabetes mellitus,,1
+7966791000006111,751000119104,Chronic kidney disease stage 1 due to type 2 diabetes mellitus,,1
+8027391000006115,90721000119101,Chronic kidney disease stage 1 due to type 1 diabetes mellitus,1,
+8027411000006115,90731000119103,Chronic kidney disease stage 2 due to type 1 diabetes mellitus,1,
+8027451000006119,90741000119107,Chronic kidney disease stage 3 due to type 1 diabetes mellitus,1,
+8027471000006112,90751000119109,Chronic kidney disease stage 4 due to type 1 diabetes mellitus,1,
+8027491000006113,90761000119106,Chronic kidney disease stage 5 due to type 1 diabetes mellitus,1,
+7481691000006114,473033004,Complication associated with insulin pump,,
+8283131000006114,841621000000104,Date insulin pump therapy started,,
+8283141000006116,841631000000102,Date insulin pump therapy stopped,,
+2906401000006113,25412000,Diabetic retinal microaneurysm,,
+3115111000006117,38205001,Diarrhoea in diabetes,,
+3459801000006118,59079001,Diabetes mellitus associated with hormonal aetiology,,
+4383621000006112,126534007,Diabetic mixed sensory-motor polyneuropathy,,
+4392131000006114,127011001,Diabetic sensory polyneuropathy,,
+5030771000006114,232023006,Diabetic traction retinal detachment,,
+5109901000006112,237621004,Diabetic severe hyperglycemia,,
+5128751000006113,238983004,Diabetic thick skin syndrome,,
+5128771000006115,238984005,Diabetic rubeosis,,
+6022831000006119,312910009,Diabetic vitreous haemorrhage,,
+6022841000006112,312910009,Diabetic vitreous hemorrhage,,
+6022921000006114,312912001,Diabetic macular oedema,,
+6022931000006112,312912001,Diabetic macular edema,,
+6047101000006117,314537004,Diabetic optic papillopathy,,
+6630591000006111,399866003,Diabetic retinal venous beading,,
+6630631000006111,399868002,Diabetic intraretinal microvascular anomaly,,
+6718121000006115,405751000,Diabetes type,,
+7032031000006112,424736006,Diabetic peripheral neuropathy,,
+7066051000006114,426907004,Diabetes type 1 with small vessel disease,1,
+7081131000006113,427943001,Diabetic ophthalmoplegia,,
+7613941000006113,707221002,Diabetic glomerulosclerosis,,
+7741101000006113,716020005,Diabetic embryopathy,,
+7828041000006115,722161008,Diabetic retinal eye exam,,
+7851731000006116,724136006,Diabetic mastopathy,,
+7861581000006118,724810001,Diabetic radiculoplexus neuropathy,,
+7968751000006116,1481000119100,Diabetes mellitus type 2 without retinopathy,,1
+7968821000006118,1491000119102,Diabetic vitreous haemorrhage associated with type II diabetes mellitus,,1
+7968831000006115,1491000119102,Diabetic vitreous hemorrhage associated with type II diabetes mellitus,,1
+7968951000006118,1511000119107,Diabetic peripheral neuropathy associated with type II diabetes mellitus,,1
+8014501000006115,31321000119102,Diabetes mellitus type 1 without retinopathy,1,
+8064411000006119,204061000000100,Diabetic with adequate control,,
+8440231000006115,1067201000000106,Eating disorder co-occurrent with diabetes mellitus type 1,1,
+8275381000006118,828901000000109,Endocrinology and diabetes,,
+7708081000006116,713704004,Gastroparesis due to diabetes mellitus,,
+5513671000006116,269823000,Hemoglobin A1C - diabetic control interpretation,,
+5110091000006113,237633009,Hypoglycaemic state in diabetes,,
+5110101000006119,237633009,Hypoglycemic state in diabetes,,
+8037841000006115,120731000119103,Hypoglycaemia due to type 2 diabetes mellitus,,1
+8040331000006118,127991000119101,Hypertension concurrent and due to end stage renal disease on dialysis due to type 2 diabetes mellitus,,1
+8043301000006116,137931000119102,Hyperlipidaemia due to type 2 diabetes mellitus,,1
+8043321000006114,137941000119106,Hyperlipidaemia due to type 1 diabetes mellitus,1,
+8044011000006117,140101000119109,Hypertension in chronic kidney disease stage 5 due to type 2 diabetes mellitus,,1
+8044041000006118,140111000119107,Hypertension in chronic kidney disease stage 4 due to type 2 diabetes mellitus,,1
+8044061000006119,140121000119100,Hypertension in chronic kidney disease stage 3 due to type 2 diabetes mellitus,,1
+8118151000006112,367261000119100,Hyperosmolarity co-occurrent and due to drug induced diabetes mellitus,,
+8119331000006114,367991000119101,Hyperglycaemia due to type 1 diabetes mellitus,1,
+8119451000006114,368051000119109,Hyperglycaemia due to type 2 diabetes mellitus,,1
+8120401000006111,368601000119102,Hyperosmolar coma due to secondary diabetes mellitus,,
+3938481000006117,88512005,Impaired glucose tolerance associated with insulin receptor abnormality,,
+2768101000006111,16890009,Insulin measurement,,
+3603911000006118,67866001,Insulin,,
+3634971000006115,69805005,Insulin pump,,
+3941571000006114,88705004,Insulin C-peptide measurement,,
+4071011000006119,96367001,Insulin human,,
+4938911000006118,225302006,Insulin regime,,
+5127711000006113,238894004,Insulin injection pad,,
+5127801000006119,238901000,Insulin lipoatrophy,,
+5231271000006117,246491008,Insulin used,,
+5833331000006119,296849000,Insulin overdose,,
+5833351000006114,296851001,Intentional insulin overdose,,
+6443841000006111,385794009,Insulin administration management,,
+6823401000006118,412210000,Insulin lispro,,
+7381691000006117,450657002,Insulin pump present,,
+6041411000006117,314014002,Ischaemic diabetic maculopathy,,
+6041421000006113,314014002,Ischemic diabetic maculopathy,,
+2649991000006110,9414007,Latent diabetes,,
+8034861000006113,110171000119107,Leg ulcer due to type 2 diabetes mellitus,,1
+7863801000006113,724997001,Lumbosacral plexopathy co-occurrent and due to diabetes mellitus,,
+7863811000006111,724997001,Lumbosacral plexopathy with diabetes mellitus,,
+2843291000006110,21584002,Maternal diabetes syndrome,,
+7303881000006118,445170001,Macroalbuminuric diabetic nephropathy,,
+8030601000006119,97331000119101,Macular oedema and retinopathy due to type 2 diabetes mellitus,,1
+8240001000006116,769581000000107,Mean total daily insulin dose,,
+5095031000006114,236499007,Microalbuminuric diabetic nephropathy,,
+6041431000006111,314015001,Mixed diabetic maculopathy,,
+7966561000006111,701000119103,Mixed hyperlipidaemia due to type 2 diabetes mellitus,,1
+7969211000006115,1571000119104,Mixed hyperlipidaemia due to type 1 diabetes mellitus,1,
+8006221000006115,18521000119106,Microalbuminuria due to type 1 diabetes mellitus,1,
+8027521000006110,90781000119102,Microalbuminuria due to type 2 diabetes mellitus,,1
+3416171000006118,56391002,Necrobiosis lipoidica diabeticorum,,
+7704351000006117,713457002,Neovascular glaucoma due to diabetes mellitus,,
+8044171000006110,140381000119104,Neuropathic toe ulcer due to type 2 diabetes mellitus,,1
+8120381000006111,368581000119106,Neuropathy due to type 2 diabetes mellitus,,1
+3735951000006116,75994008,Nondiabetic gastroparesis,,
+8060931000006110,201141000000103,No diabetic retinopathy,,
+8242821000006115,777601000000102,No diabetic autonomic neuropathy,,
+8022481000006112,71791000119104,Peripheral neuropathy due to type 1 diabetes mellitus,1,
+5914321000006117,303059007,Postpancreatectomy hypoinsulinaemia,,
+3511581000006114,62260007,Pretibial pigmental patches in diabetes,,
+8048421000006113,157141000119108,Proteinuria due to type 2 diabetes mellitus,,1
+8077141000006113,243421000119104,Proteinuria due to type 1 diabetes mellitus,1,
+7861571000006116,724810001,Radiculoplexoneuropathy due to diabetes mellitus,,
+8024771000006113,82581000119105,Rubeosis iridis due to type 1 diabetes mellitus,1,
+6811591000006115,411531001,Short-acting insulin,,
+7069481000006115,427134009,Small vessel disease due to type 2 diabetes mellitus,,1
+8241041000006113,773001000000103,Symptomatic diabetic peripheral neuropathy,,
+7287641000006112,444074000,Type 1 diabetes mellitus well controlled,1,
+7288191000006110,444110003,Type 2 diabetes mellitus well controlled,,1
+8012061000006117,24471000000103,Type 2 diabetic on insulin,,1
+8012071000006112,24471000000103,Type II diabetes on insulin,,1
+7306781000006119,445353002,Unstable type II diabetes mellitus,,1
+6630701000006110,399871005,Visually threatening diabetic retinopathy,,

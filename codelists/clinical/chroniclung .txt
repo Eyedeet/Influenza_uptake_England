@@ -1,0 +1,471 @@
+medcodeid snomedctconceptid term cat
+105519017 63480004 "chronic bronchitis" old
+111723011 67242002 bagassosis old
+113497011 68328006 "centrilobular emphysema" old
+1148241000000114 515631000000107 "cystic fibrosis annual review" old
+1174311000000111 526071000000104 "arthropathy in cystic fibrosis" old
+1174361000000113 526091000000100 "cystic fibrosis with distal intestinal obstruction syndrome" old
+1174401000000116 445090007 "fibrosing colonopathy" old
+11932331000006115 11932331000006104 "copd gold group a" old
+11932341000006113 11932341000006109 "copd gold group b" old
+11932351000006110 11932351000006106 "copd gold group c" old
+11932361000006112 11932361000006108 "copd gold group d" old
+121482015 73144008 "talc pneumoconiosis" old
+121968010 73448002 "fish-meal workers' lung" old
+1222334016 13645005 "other specified chronic obstructive pulmonary disease" old
+1222335015 13645005 "chronic obstructive pulmonary disease nos" old
+1223250017 24369008 "sarcoidosis of lung" old
+1224939016 25897000 "malt workers' lung" old
+1227346010 190905008 "cystic fibrosis with combined manifestations" old
+1230190015 45145000 "macleod's unilateral emphysema" old
+1233152013 69339004 "bird-fancier's lung" old
+1235159019 86638007 "maple bark strippers' lung" old
+123588010 74417001 "mucopurulent chronic bronchitis" old
+124281000006119 13394002 "suberosis ( cork-handlers' lung )" old
+128792019 77593006 "congenital bronchiectasis" old
+130626012 78723001 cannabinosis old
+13455018 7548000 "rheumatic pneumonia" old
+139979010 84409004 "fetid chronic bronchitis" old
+141566014 85407005 "pigeon-fanciers' lung" old
+141591000006118 805002 "silica and silicate pneumoconiosis" old
+142162019 85761009 byssinosis old
+142759013 86092005 "cystic fibrosis with meconium ileus" old
+142869013 40122008 "occupational lung disease" old
+14610012 8247009 berylliosis old
+1488423019 394702007 "chronic obstructive pulmonary disease follow-up" old
+1488424013 394703002 "chronic obstructive pulmonary disease annual review" old
+1494601017 394702007 "coad follow-up" old
+1495466012 81423003 "cystic fibrosis with no meconium ileus" old
+1495490013 86092005 "meconium ileus in cystic fibrosis" old
+149741000006116 23315001 "sequoiosis (red-cedar asthma)" old
+161781000006116 45145000 "sawyer - jones syndrome" old
+162301000006117 398726004 "rheumatoid lung" old
+1683181000000112 760601000000107 "chronic obstructive pulmonary disease 3 monthly review" old
+1683221000000119 760621000000103 "chronic obstructive pulmonary disease 6 monthly review" old
+1699821000006113 383611000000102 "at risk of chronic obstructive pulmonary diseas exacerbation" old
+1708971000006117 1708971000006101 "cystic fibrosis annual review" old
+1709341000006117 1709341000006101 "liver disease due to cystic fibrosis" old
+1711491000006119 1711491000006103 "post-transplant bronchiolitis obliterans syndrome" old
+1736361000000112 776981000000103 "cystic fibrosis related cirrhosis" old
+1747711000000111 711379004 "interstitial lung disease due to connective tissue disease" old
+1763651000006110 1763651000006106 "pancreatic sufficient cystic fibrosis" old
+1765681000000110 270473001 "history of chronic obstructive pulmonary disease" old
+1771201000006116 1771201000006100 "chronic obstructive pulmonary disease multidisciplinary review" old
+1778239014 398726004 "rheumatoid lung disease" old
+1783891000006115 473202005 "chronic obstructiv pulmonary disease medication optimisation" old
+178500017 37471005 "extrinsic allergic alveolitis" old
+1786131000006116 700250006 "idiopathic pulmonary fibrosis" old
+1786505011 398640008 "caplan's syndrome" old
+1786545019 398726004 "rheumatoid lung" old
+1800881000000119 805261000000101 "post-transplant bronchiolitis obliterans syndrome" old
+1811661000006110 811961000000106 "copd self-management plan agreed" old
+1811741000006117 810951000000101 "copd self-management plan review" old
+1823851000006119 1823851000006103 "chronic obstructive pulmonary disease confirmed" old
+183191000006115 195949008 "recurrent wheezy bronchitis" old
+1850871000006115 1850871000006104 "reason for influenza vaccine - chronic respiratory disease" old
+1854771000006117 1854771000006101 "cystic fibrosis manifested by failure to thrive" old
+1854791000006116 1854791000006100 "cystic fibrosis with liver manifestations" old
+1854801000006115 1854801000006104 "cystic fibrosis manifested by pancreatitis" old
+1854811000006117 1854811000006101 "cystic fibrosis manifested by acute/persistent respiratory symp." old
+1854831000006111 1854831000006107 "cystic fibrosis manifested by bronchiectasis" old
+1854851000006116 1854851000006100 "cystic fibrosis manifested by male infertility" old
+1854861000006119 1854861000006103 "cystic fibrosis manifested by malnutrition" old
+1854881000006112 1854881000006108 "cystic fibrosis manifested by intestinal obstruction" old
+1854901000006114 1854901000006105 "cystic fibrosis manifested by malabsorption" old
+1854911000006112 1854911000006108 "cystic fibrosis manifested by nasal polyp/sinus disease" old
+1882421000006113 1882421000006109 "1 copd exacerbation in past year" old
+1882431000006111 1882431000006107 "3+ copd exacerbations in past year" old
+1882441000006118 1882441000006102 "2 copd exacerbations in past year" old
+1882451000006116 1882451000006100 "no copd exacerbations in past year" old
+189221016 37471005 "hypersensitivity pneumonitis" old
+19421011 77690003 "interstitial emphysema" old
+1948051000006112 10692761000119107 "asthma-chronic obstructive pulmonary disease overlap syndrom" old
+196654011 700250006 "cryptogenic fibrosing alveolitis" old
+2009451000006113 2009451000006109 "chronic obstructive pulmonary disease post discharge review" old
+2010061000006113 847091000000104 "acute non-infective exacerbation of chronic obstructive pulmonary disease" old
+207831000006116 90610005 "prematurity with interstitial pulmonary fibrosis" old
+20833017 12088005 "budgerigar-fanciers' lung" old
+211391000006118 266368002 "postinflammatory pulmonary fibrosis" old
+21163015 12295008 bronchiectasis old
+2152091000000112 827571000000106 "has chronic obstructive pulmonary disease care plan" old
+2156690018 404807005 "cheese-washers' lung" old
+2160051010 408501008 "admit copd emergency" old
+216596014 135836000 "end stage chronic obstructive airways disease" old
+219651000006116 40122008 pneumoconioses old
+2222561000000111 859041000000103 "exacerbation of cystic fibrosis" old
+2404941000000118 939431000000108 "h/o: bronchiectasis" old
+2411019 805002 silicosis old
+2475606014 196125002 "usual interstitial pneumonitis" old
+24973018 14700006 "bauxite fibrosis of lung" old
+2511231000006117 805002 "pneumoconiosis due to silica" old
+2578881000006118 4981000 "panacinar emphysema" old
+264537018 170628003 "airways obstructn irreversible" old
+2670341000006112 10713006 "diffuse interstitial rheumatoid disease of lung" old
+2675247013 427022004 "liver disease due to cystic fibrosis" old
+2676188013 427123006 "interstitial lung disease due to collagen vascular disease" old
+268099017 88039007 "other specified transplantation of lung" old
+268100013 88039007 "transplantation of lung nos" old
+2692491000006117 12088005 "budgerigar-fanciers' disease" old
+269761000006112 196027008 "obliterative bronchiolitis due to chemical fumes" old
+27096010 16003001 "giant bullous emphysema" old
+2716231000006114 13645005 "chronic obstructive lung disease" old
+2716241000006116 13645005 "chronic airway obstruction" old
+2716261000006117 13645005 "chronic airflow obstruction" old
+2716271000006112 13645005 "cafl - chronic airflow limitation" old
+2716291000006113 13645005 "cao - chronic airflow obstruction" old
+2716301000006114 13645005 "chronic airflow limitation" old
+2716321000006116 13645005 "copd - chronic obstructive pulmonary disease" old
+2716341000006111 13645005 "chronic airway disease" old
+2716351000006113 13645005 "cold - chronic obstructive lung disease" old
+2732761000006118 14700006 "bauxite fibrosis of lung" old
+2732781000006111 14700006 "bauxite pneumoconiosis" old
+2796641000006119 18690003 "mouldy hay disease" old
+2796661000006115 18690003 "farmers lung" old
+28128015 16623004 "coffee-workers' lung" old
+285100019 185086009 "emphysematous bronchitis" old
+285104011 185086009 "obstructive chronic bronchitis" old
+2860341000006111 22607003 "asbestos pneumoconiosis" old
+2860351000006113 22607003 "pulmonary asbestosis" old
+2867041000006113 23022004 "post-tuberculous bronchiectasis" old
+287930013 187233002 "sarcoidosis of lung with sarcoidosis of lymph nodes" old
+291961000006112 48347002 "'ventilation' pneumonitis" old
+293528019 190905008 "cystic fibrosis" old
+293530017 190905008 "fibrocystic disease" old
+293532013 190905008 mucoviscidosis old
+293537019 190909002 "cystic fibrosis with intestinal manifestations" old
+293539016 190905008 "cystic fibrosis nos" old
+29395011 17385007 "graphite fibrosis of lung" old
+2973161000006118 29422001 "coal worker's lung" old
+299001000000116 198401000000104 "chronic obstructive pulmonary disease disturbs sleep" old
+299031000000110 198411000000102 "chronic obstructive pulmonary disease does not disturb sleep" old
+301127010 40100001 "obliterating fibrous bronchiolitis" old
+301444018 61937009 "simple chronic bronchitis nos" old
+301448015 74417001 "mucopurulent chronic bronchitis nos" old
+301450011 195949008 "chronic asthmatic bronchitis" old
+301451010 195949008 "chronic wheezy bronchitis" old
+301453013 195951007 "acute exacerbation of chronic obstructive airways disease" old
+301455018 185086009 "obstructive chronic bronchitis nos" old
+301456017 195953005 "mixed simple and mucopurulent chronic bronchitis" old
+301457014 63480004 "other chronic bronchitis" old
+301458016 63480004 "other chronic bronchitis nos" old
+301459012 63480004 "chronic bronchitis nos" old
+301460019 195957006 "chronic bullous emphysema" old
+301463017 195958001 "segmental bullous emphysema" old
+301464011 195959009 "zonal bullous emphysema" old
+301468014 195957006 "chronic bullous emphysema nos" old
+301469018 87433001 "other emphysema" old
+301470017 195963002 "acute vesicular emphysema" old
+301477019 87433001 "emphysema nos" old
+301524014 195984007 "recurrent bronchiectasis" old
+301525010 195985008 "post-infective bronchiectasis" old
+301526011 12295008 "bronchiectasis nos" old
+301527019 69339004 "bird-fancier's lung nos" old
+301528012 37471005 "other allergic alveolitis" old
+301529016 195989002 "pituitary snuff-takers' disease" old
+301530014 195990006 "air-conditioner and humidifier lung" old
+301531013 37471005 "other allergic alveolitis nos" old
+301532018 37471005 "allergic alveolitis and pneumonitis nos" old
+301533011 37471005 "allergic extrinsic alveolitis nos" old
+301534017 37471005 "hypersensitivity pneumonitis nos" old
+301539010 13645005 "other specified chronic obstructive airways disease" old
+301545019 13645005 "chronic obstructive airways disease nos" old
+301552017 22607003 "asbestosis nos" old
+301555015 40640008 "massive silicotic fibrosis" old
+301556019 805002 "silica pneumoconiosis nos" old
+301557011 17996008 "pneumoconiosis due to other inorganic dust" old
+301558018 17996008 "pneumoconiosis due to inorganic dust nos" old
+301559014 74015002 "pneumopathy due to inhalation of other dust" old
+301561017 74015002 "pneumopathy due to inhalation of other dust nos" old
+301562012 40122008 "pneumoconiosis nos" old
+301563019 196017002 "pneumoconiosis associated with tuberculosis" old
+301571015 69454006 "chronic respiratory conditions due to chemical fumes" old
+301572010 196026004 "chronic emphysema due to chemical fumes" old
+301575012 196028003 "chronic pulmonary fibrosis due to chemical fumes" old
+301576013 50963007 "chronic respiratory conditions due to chemical fumes nos" old
+301609011 196049002 "chronic pulmonary radiation disease" old
+301610018 196049002 "chronic pulmonary radiation disease nos" old
+301611019 196051003 "drug-induced interstitial lung disorders" old
+301613016 196053000 "chronic drug-induced interstitial lung disorders" old
+301709019 700250006 "idiopathic fibrosing alveolitis nos" old
+301716018 196133001 "lung disease with systemic sclerosis" old
+301718017 196135008 "pulmonary amyloidosis" old
+301719013 196136009 "lung disease with polymyositis" old
+301720019 196137000 "lung disease with sjogren's disease" old
+301721015 196138005 "lung disease with systemic lupus erythematosus" old
+301795015 196190001 "chronic pulmonary insufficiency following surgery" old
+301835010 87433001 "[x]other emphysema" old
+301836011 13645005 "[x]other specified chronic obstructive pulmonary disease" old
+301838012 805002 "[x]pneumoconiosis due to other dust containing silica" old
+301839016 40122008 "[x]pneumoconiosis due to other specified inorganic dusts" old
+301852014 233703007 "[x]other interstitial pulmonary diseases with fibrosis" old
+3103601000006113 37471005 "allergic alveolitis" old
+3103611000006111 37471005 "allergic pneumonitis" old
+311496011 10713006 "fibrosing alveolitis associated with rheumatoid arthritis" old
+3145221000006111 40100001 "obliterative bronchiolitis" old
+3145231000006114 40100001 "ob - obliterative bronchiolitis" old
+31510012 18690003 "farmers' lung" old
+3152501000006111 40527005 "iph - idiopathic pulmonary hemosiderosis" old
+3154151000006111 40640008 "massive silicotic fibrosis of lung" old
+3228301000006115 45145000 "unilateral emphysema" old
+3228331000006111 45145000 "swyer-james syndrome" old
+3282201000006119 48347002 "humidifier lung" old
+3282211000006116 48347002 "air conditioner lung" old
+3282221000006112 48347002 "ventilation pneumonitis" old
+3336391000006117 51615001 "fibrosis of lung" old
+3336411000006117 51615001 "cirrhosis of lung" old
+348547019 232657004 "single lung transplant" old
+348550016 232658009 "double lung transplant" old
+350120014 233659006 "asbestos-induced pleural plaque" old
+350121013 233659006 "pleural plaque disease due to asbestosis" old
+350255018 233749003 "progressive massive fibrosis" old
+3513691000006110 62371005 "pulmonary siderosis" old
+3513801000006119 62371005 "iron pneumoconiosis" old
+3611791000006110 68328006 "centriacinar emphysema" old
+362091000000110 429332008 "single lobe lung transplant" old
+3627671000006117 69339004 "bird fanciers' disease" old
+3627721000006114 69339004 "bird fanciers lung" old
+3657901000006117 71193007 "fibrosis of lung following radiation" old
+3689711000006118 73144008 "pneumoconiosis due to talc" old
+3764021000006117 77690003 "interstitial emphysema of lung" old
+37941013 22607003 asbestosis old
+38677017 23022004 "tuberculous bronchiectasis" old
+3873191000006110 84409004 "fetid chronic bronchitis" old
+3888281000006116 85407005 "pigeon-fanciers' disease" old
+3888321000006110 85407005 "pigeon breeders' lung" old
+3907561000006119 86555001 "pulmonary cystic fibrosis" old
+3921361000006112 87433001 "emphysema of lung" old
+3930661000006110 88039007 "transplant of lung" old
+3955621000006112 89549007 "catarrhal bronchitis" old
+396108018 266355005 "bullous emphysema with collapse" old
+396109014 266356006 "atrophic (senile) emphysema" old
+396110016 87433001 "other emphysema nos" old
+405080018 270473001 "h/o: chr.obstr. airway disease" old
+405121000000111 741056003 "health education - chronic obstructive pulmonary disease" old
+40879015 24369008 "pulmonary sarcoidosis" old
+424365019 285381006 "acute infective exacerbation of chronic obstructive airways disease" old
+4510801000006114 135836000 "end stage chronic obstructive pulmonary disease" old
+451084014 190905008 "cystic fibrosis with other manifestations" old
+457168017 313296004 "mild chronic obstructive pulmonary disease" old
+457169013 313297008 "moderate chronic obstructive pulmonary disease" old
+457171013 313299006 "severe chronic obstructive pulmonary disease" old
+457581000006111 77690003 "acute interstitial emphysema" old
+460650019 161672008 "[v]lung transplanted" old
+4733021000006111 185086009 "obstructive chronic bronchitis" old
+4733031000006114 185086009 "chronic obstructive bronchitis" old
+474819014 719218000 "cryptogenic organising pneumonia" old
+474828010 719218000 "bronchiolitis obliterans organising pneumonia" old
+475431013 13645005 "chronic obstructive pulmonary disease" old
+4760431000006115 190905008 "cf - cystic fibrosis" old
+477131000006116 37471005 "allergic alveolitis and pneumonitis nos" old
+4781421000006111 195951007 "acute exacerbation of copd" old
+4781431000006114 195951007 "acute exacerbation of chronic obstructive pulmonary disease" old
+4781461000006117 195957006 "emphysematous bulla" old
+4781471000006112 195957006 "bullous emphysema" old
+4781831000006111 196027008 "toxic bronchiolitis obliterans" old
+4782051000006118 196051003 "drug-induced interstitial lung disorder" old
+4782341000006118 196125002 "fibrosing alveolitis" old
+4782361000006119 196125002 "uip - usual interstitial pneumonitis" old
+4782401000006112 196133001 "scleroderma lung disease" old
+4782481000006115 196137000 "lung disease with sjÃƒÂƒÃ‚Â¶gren disease" old
+49227017 29422001 "coal workers' pneumoconiosis" old
+492443010 40100001 "bronchiolitis obliterans" old
+492658013 40527005 "idiopathic pulmonary haemosiderosis" old
+494669012 46847001 "chronic pulmonary oedema" old
+499259012 62371005 siderosis old
+5055241000006116 233749003 "complicated pneumoconiosis" old
+506053014 84409004 "purulent chronic bronchitis" old
+508561017 61937009 "simple chronic bronchitis" old
+508562012 89549007 "chronic catarrhal bronchitis" old
+516801000000112 293991000000106 "very severe chronic obstructive pulmonary disease" old
+5516841000006119 270473001 "history of chronic obstructive airway disease" old
+553211000006119 195951007 "chron obstruct pulmonary dis wth acute exacerbation, unspec" old
+555461000006119 196001008 "chronic obstruct pulmonary dis with acute lower resp infectn" old
+555471000006114 13645005 "chronic obstructive airways disease" old
+55602016 33325001 "compensatory emphysema" old
+556271000006115 71193007 "chronic pulmonary fibrosis following radiation" old
+606441000006110 86555001 "cystic fibrosis with pulmonary manifestations" old
+618361000000112 428173007 "chronic type 1 respiratory failure" old
+618371000000117 426896000 "chronic type 2 respiratory failure" old
+621121000006112 196125002 "diffuse pulmonary fibrosis" old
+640491000006111 87433001 emphysema old
+67242018 39871006 "chronic respiratory failure" old
+6763251000006114 408501008 "emergency hospital admission for copd (chronic obstructive pulmonary disease)" old
+7065871000006119 426896000 "chronic hypercapnic respiratory failure" old
+7065881000006116 426896000 "chronic type ii respiratory failure" old
+7084411000006112 428173007 "chronic hypoxaemic respiratory failure" old
+7084441000006111 428173007 "chronic type i respiratory failure" old
+73655011 44165003 "complication of transplanted lung" old
+75302014 700250006 "idiopathic fibrosing alveolitis" old
+7532701000006115 700250006 "usual interstitial pneumonia" old
+786581000006114 40527005 "idiopathic pulmonary haemosiderosis" old
+79212010 47515009 "simple silicosis" old
+8058301000006110 198401000000104 "copd (chronic obstructive pulmonary disease) disturbs sleep" old
+8125721000006119 383611000000102 "at risk of copd (chronic obstructive pulmonary disease) exacerbation" old
+8235101000006114 760601000000107 "copd (chronic obstructive pulmonary disease) 3 monthly review" old
+8235131000006118 760621000000103 "copd (chronic obstructive pulmonary disease) 6 monthly review" old
+8258171000006110 805261000000101 "bronchiolitis obliterans syndrome after lung transplantation" old
+8260631000006112 810951000000101 "copd (chronic obstructive pulmonary disease) self-management plan review" old
+8287171000006115 847091000000104 "acute non-infective exacerbation of copd (chronic obstructive pulmonary disease)" old
+83019014 49840000 "complicated silicosis" old
+839001000006111 390891009 "copd self-management plan given" old
+845451000006118 394702007 "copd follow-up" old
+851261000006116 851261000006100 "chronic bronchitis, acute exac" old
+85415012 51277007 stannosis old
+85960018 51615001 "pulmonary fibrosis" old
+85961019 266368002 "cirrhosis of lung" old
+861571000006118 88039007 "lung transplant" old
+87088014 52333004 "mushroom workers' lung" old
+87480013 52571006 "chronic tracheobronchitis" old
+885281000006118 74417001 "mucopurulent chr. bronchitis" old
+885331000006110 29422001 "coalworker's pneumoconiosis" old
+885371000006113 196025000 "chronic chemical resp. disease" old
+885431000006115 71193007 "radiation lung fibrosis" old
+885491000006116 51615001 "pulmonary fibrosis" old
+90511000006115 88039007 "transplantation of lung" old
+907501000006111 907501000006107 "[rfc] pneumoconiosis" old
+909711000006111 909711000006107 "[rfc] chronic obstructive pulmonary disease (copd)" old
+909721000006115 909721000006104 "[rfc] emphysema" old
+909731000006117 909731000006101 "[rfc] pulmonary fibrosis" old
+9317331000006113 10692761000119107 "asthma-copd overlap syndrome (acos)" old
+9317341000006115 10692761000119107 "acos - asthma-chronic obstructive pulmonary disease overlap syndrome" old
+9337016 4981000 "panlobular emphysema" old
+939991000006112 939991000006108 "copd medication review" old
+966841000006111 736283006 "chronic obstructive pulmonary disease clini management plan" old
+977891000006112 413845009 "copd accident and emergency attendance since last visit" old
+977901000006111 414087000 "emergency copd admission since last appointment" old
+977911000006114 723245007 "number of copd exacerbations in past year" old
+990641000006110 13645005 "chronic obst. pulm. dis. nos" old
+990651000006112 13645005 "chr. airway obstruction nos" old
+998281000006115 198901000000105 "multiple copd emergency hospital admissions" old
+714531000006117 265736004 "McFaddin disarticulation of knee" old
+714541000006110 1704001 "McFarland bone graft pseudoarthrosis of tibia" old
+20971000000116 10331000000105 "GPCF1/2 - section 63 expenses" old
+20981000000119 10341000000101 "GPCF1 - GP's - sent to FPC" old
+20991000000117 10351000000103 "GPCF1 - payment from FPC" old
+21001000000118 10361000000100 "GPCF2 - staff - sent to FPC" old
+21011000000116 10371000000107 "GPCF2 - payment from FPC" old
+21021000000110 5061000000107 "GPCF1/2 - NOS" old
+175141000006119 186202007 "Resp TB unspcf,w'out mention/bacterial or histol confrmtn" old
+81561000006112 40733004 "Unspecf streptococ/cause/diseases classified/oth chapters" old
+81271000006115 56038003 "Unspcfd staphlococ/cause/diseases classified/oth chapters" old
+825861000006116 186708007 "HIV disease resulting/unspcf infectious+parasitic disease" old
+1757561000006111 1757561000006107 "Adverse reaction to Pecfent" old
+1898871000006112 1898871000006108 "Adverse reaction to Tecfidera" old
+424881000006119 186192006 "[X]Resp tuberculos unspcfd,confirmd bacteriolog+histologicly" old
+424871000006117 186202007 "[X]Resp TB unspcf,w'out mention/bacterial or histol confrmtn" old
+405141000006111 936051000000104 "[X]Oth specfd viral infectn charact/skin+mucocutaneous lesns" old
+389111000006119 186708007 "[X]HIV disease resulting/unspcf infectious+parasitic disease" old
+430411000006119 40733004 "[X]Unspecf streptococ/cause/diseases classified/oth chapters" old
+430291000006113 56038003 "[X]Unspcfd staphlococ/cause/diseases classified/oth chapters" old
+680761000006117 255048006 "Neo/uncertn+unknwn behav/lymph,h'matopetc+rel tiss,unspcf" old
+404801000006116 94047004 "[X]Oth malignant neoplasm/skin of oth+unspecfd parts of face" old
+405081000006118 269475001 "[X]Oth spcf mal neoplsm/lymphoid,haematopoietic+rltd tissue" old
+370161000006116 92594000 "[X]Carcinoma in situ of other+unspcfd female genital organs" old
+366781000006117 20376005 "[X]Ben lipomatous neoplsm/skin+subcut tissu/oth+unspcf sites" old
+405091000006115 118616009 "[X]Oth spcf neo/uncrt+unknwn behav/lymph,h'matopetic+rel tis" old
+399621000006119 255048006 "[X]Neo/uncertn+unknwn behav/lymph,h'matopetc+rel tiss,unspcf" old
+1874391000006117 1874391000006101 "Newborn blood spot test (CF) - laboratory received specimen" old
+1874401000006115 1874401000006104 "Newborn blood spot test (CF) - screening declined" old
+1874411000006117 1874411000006101 "Newborn blood spot test (CF) - further sample required" old
+1874421000006113 1874421000006109 "Newborn blood spot test (CF) - condition not suspected" old
+1874431000006111 1874431000006107 "Newborn blood spot test (CF) - carrier" old
+1874441000006118 1874441000006102 "Newborn blood spot (CF) not suspected,other disorder follow up" old
+1874451000006116 1874451000006100 "Newborn blood spot test (CF) - condition suspected" old
+1874461000006119 1874461000006103 "Newborn blood spot test (CF) - not screened or incomplete" old
+496414017 52702003 "CFS - Chronic fatigue syndrome" old
+504911000006115 77970009 "Benign hypertensive heart disease without CCF" old
+741691000006114 64715009 "Hypertensive heart disease NOS without CCF" old
+741681000006111 64715009 "Hypertensive heart disease NOS with CCF" old
+149571000006118 195239002 "Sequelae of stroke,not specfd as h'morrhage or infarction" old
+543141000006110 20059004 "Cerebrl infarctn due/unspcf occlusn or sten/cerebrl artrs" old
+370701000006118 20059004 "[X]Cerebrl infarctn due/unspcf occlusn or sten/cerebrl artrs" old
+426321000006116 195239002 "[X]Sequelae of stroke,not specfd as h'morrhage or infarction" old
+405111000006112 362971004 "[X]Oth spcfd noninfectv disordrs/lymphatc vessls+lymph nodes" old
+1791611000006110 1791611000006106 CFO old
+1791621000006119 1791621000006103 CFORD&SS old
+1791631000006116 1791631000006100 CFS old
+405101000006114 52515009 "[X]Oth spcfd abdominal hernia without obstructn or gangrene" old
+384471000006116 49416000 "[X]Failed medical abortion,wth other+unspcfied complications" old
+405751000006112 609446006 "[X]Oth+unspcf failed inducd abort,complct gen tract+pelv inf" old
+417381000006111 49416000 "[X]Other+unspcf failed induced abortion,complicated/embolism" old
+405761000006114 609446006 "[X]Oth+unspcf failed inducd abortn,wth oth+unspcf complicatn" old
+417391000006114 609492009 "[X]Other+unspcf failed induced abortion,without complication" old
+417401000006111 267204006 "[X]Other+unspcf genitourinary tract infection in pregnancy" old
+396911000006112 409131000000107 "[X]Maternal care/oth spcf known or suspected fetal problems" old
+417371000006113 237353000 "[X]Other+unspcf disorders/breast associated with childbirth" old
+405071000006116 173300003 "[X]Oth spcf dis+conditns complicat preg,childbirth+puerperum" old
+430281000006110 40275004 "[X]Unspcfd contact dermatitis due to other chemical products" old
+316340019 60125001 "Perinatal interstitial emphysema and related conditions" old
+99889013 60125001 "Perinatal interstitial emphysema" old
+234431000006115 60125001 "Perinatal interstitial emphysema or related condition OS" old
+316342010 60125001 "Perinatal interstitial emphysema or related condition NOS" old
+830081000006112 276508000 "Hydrops fetalis due to other+unspcfd haemolytic disease" old
+399671000006118 10877007 "[X]Neonatal jaundice from other+unspcf hepatocellular damage" old
+597151000006111 211817005 "Corros/unspecf degree/shoulder+upper limb,except wrist+hand" old
+1722071000006112 1722071000006108 "Limitation status: No BFT/CFT/ACFT" old
+1724171000006116 1724171000006100 "Limitation status: Unfit BCFT" old
+1724191000006115 1724191000006104 "Rescinded: Unfit BCFT" old
+1722091000006113 1722091000006109 "Rescinded: No BFT/CFT/ACFT" old
+12734721000006119 143891000000107 "CFT - compassion-focused therapy" old
+13486331000006115 1325091000000109 "PCFS (Post-COVID-19 Functional Status) Scale patient self-report" old
+13486351000006110 1325101000000101 "Assessment using PCFS (Post-COVID-19 Functional Status) Scale patient self-report" old
+13486371000006117 1325121000000105 "PCFS (Post-COVID-19 Functional Status) Scale patient self-report final scale grade" old
+13486391000006116 1325131000000107 "PCFS (Post-COVID-19 Functional Status) Scale structured interview final scale grade" old
+13486411000006116 1325141000000103 "Assessment using PCFS (Post-COVID-19 Functional Status) Scale structured interview" old
+13486431000006110 1325151000000100 "PCFS (Post-COVID-19 Functional Status) Scale structured interview" old
+5058471000006117 233986009 "Aneurysm of CFA - common femoral artery" old
+7385811000006113 450956008 "B lymphoblastic leukaemia lymphoma with t(1;19)(q23;p13.3); E2A-PBX1 (TCF3-PBX1)" old
+3182551000006115 42343007 "CCF - Congestive cardiac failure" old
+5904271000006110 302213007 "CCF - carotid cavernous fistula" old
+4701281000006110 181347005 "CFA - Common femoral artery" old
+5048921000006111 233307006 "CFA - Endarterectomy of the common femoral artery" old
+5320581000006118 252737003 "CFAM - Continuous monitoring using cerebral function analysing monitor" old
+5475261000006110 264349002 "CFAM - Cerebral function analysing monitor" old
+5836851000006114 297149007 "CFA - Common femoral artery thrombosis" old
+8412391000006118 1031371000000108 "Chlamydia group CFT (complement fixation test)" old
+7007911000006110 423462008 "Dural CCF" old
+7981611000006118 5061000000107 "GPCF1/2 - section 63 claim status" old
+7992031000006114 10331000000105 "GPCF1/2 section 63 expenses form" old
+7992051000006119 10341000000101 "GPCF1 general practitioner form sent to family practitioner committee" old
+7992071000006112 10351000000103 "GPCF1 payment from Family Practitioner Committee form" old
+7992151000006115 10371000000107 "GPCF2 payment from Family Practitioner Committee form" old
+5446001000006114 261834004 ICF old
+3265311000006116 47337003 "PCF - Posterior capsular fibrosis" old
+3476431000006119 60125001 "Perinatal interstitial emphysema" old
+3476441000006112 60125001 "Perinatal pulmonary interstitial emphysema" old
+3476451000006114 60125001 "PIE - Perinatal pulmonary interstitial emphysema" old
+293422015 39011001 Haemosiderosis new
+301612014 196052005 "Acute drug-induced interstitial lung disorders" new
+301758015 233703007 "Interstitial lung disease" new
+1786171000006118 129451001 "Respiratory bronchiolitis associated interstitial lung disease" new
+3527101011 737181009 "Interstitial lung disease due to systemic disease" new
+3527106018 737183007 "Interstitial lung disease due to metabolic disease" new
+3635300011 762194005 "Ruptured emphysematous bleb" new
+13936791000006111 836477007 "Chronic emphysema due to vapour" new
+13943951000006114 840493007 "Bilateral congenital lobar emphysema" new
+14536101000006113 1162677006 "Rheumatoid arthritis with rheumatoid lung disease" new
+4374671000006119 125294002 "Acute emphysema" new
+4782081000006114 196052005 "Acute drug-induced interstitial lung disorder" new
+5053671000006110 233628009 "Acquired bronchiectasis" new
+7715861000006113 714203003 "Acute bronchitis co-occurrent with bronchiectasis" new
+3327421000006113 51068008 "Adult bronchiectasis" new
+3650871000006116 70756004 "Bronchial atresia with segmental pulmonary emphysema" new
+4426671000006115 129451001 "Bronchiolitis with interstitial lung disease" new
+4374681000006116 125295001 "Chronic emphysema" new
+5054301000006113 233675009 "Chemical emphysema" new
+3274861000006119 47895001 "Congenital emphysema" new
+3589231000006114 66987001 "Congenital lobar emphysema" new
+5053661000006115 233627004 "Congenital cystic bronchiectasis" new
+3858081000006116 83457000 "Cylindrical bronchiectasis" new
+3295361000006115 49158009 Emphysema new
+3344841000006112 52123000 "Emphysematous cystitis" new
+5468391000006110 263747008 Emphysematous new
+5053681000006113 233629001 "Idiopathic bronchiectasis" new
+2767421000006111 16846004 "Obstructive emphysema" new
+5053691000006111 233630006 "Obstructive bronchiectasis" new
+3013801000006116 31898008 "Paraseptal emphysema" new
+8102191000006119 319841000119107 "Rheumatoid lung disease with rheumatoid arthritis" new
+3139921000006119 39784009 "Secondary haemosiderosis" new
+5054811000006115 233713004 "Seasonal cryptogenic organising pneumonia with biochemical cholestasis" new
+3013821000006114 31898008 "Subpleural emphysema" new
+5054291000006112 233675009 "Toxic emphysema" new

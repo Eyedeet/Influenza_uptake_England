@@ -1,0 +1,135 @@
+medcodeid snomedctconceptid term cat
+102233012 61535006 "transplantation of spleen" old
+110881000006115 26682008 "thalassaemia major - cooley's anaemia" old
+111440018 67097003 "partial splenectomy" old
+12218521000006116 127040003 "sickle cell-haemoglobin ss disease" old
+125791000006113 66187002 "steatorrhea - idiopathic" old
+131661000006114 396331005 "sprue - nontropical" old
+135701000006115 210193004 "spleen massive parenchyma disruption + open wound to cavity" old
+135711000006117 234506007 "spleen massive parenchymal disruption no open wound cavity" old
+137496011 82893001 "splenic atrophy" old
+141181000006110 127040003 "sickle-cell anaemia" old
+141191000006113 127040003 "sickle-cell anaemia nos" old
+141201000006111 127040003 "sickle-cell anaemia of unspecified type" old
+141211000006114 417425009 "sickle-cell anaemia with crisis" old
+141221000006118 35434009 "sickle-cell anaemia with haemoglobin c disease" old
+141231000006115 25472008 "sickle-cell anaemia with haemoglobin d disease" old
+141241000006113 47024008 "sickle-cell anaemia with haemoglobin e disease" old
+141251000006110 416180004 "sickle-cell anaemia with no crisis" old
+141261000006112 127041004 "sickle-cell thalassaemia" old
+1651921000000116 750911000000105 "coeliac disease annual review declined" old
+1689421000000115 473213008 "coeliac disease annual review" old
+1745891000006111 1745891000006107 "coeliac disease annual review declined" old
+1747711000006116 1747711000006100 "coeliac disease annual review" old
+1772803017 396331005 "coeliac disease" old
+1785538011 396331005 "gluten enteropathy" old
+2005411000006110 2005411000006106 "sickle cell disease annual review" old
+215631000000118 707147002 asplenia old
+221181000000119 45259000 "gee - herter disease" old
+222151000000115 300564004 "absent spleen" old
+23676016 13886001 "sickle cell nephropathy" old
+2584231000006117 5300004 "alpha thalassaemia major" old
+270731012 174776001 "total splenectomy" old
+270732017 174776001 "total excision of spleen" old
+270738018 234319005 "splenectomy nec" old
+270740011 174776001 "other specified total excision of spleen" old
+270741010 174776001 "total excision of spleen nos" old
+270742015 234319005 "other excision of spleen" old
+270743013 234319005 "other specified other excision of spleen" old
+270744019 234319005 "other excision of spleen nos" old
+270747014 174789007 "embolisation of spleen" old
+2759411000006117 16360009 "f thalassaemia" old
+2816277010 441482006 "history of sickle cell anaemia" old
+2866521000006111 22996003 "splenic infarction" old
+2907451000006110 25472008 "sickle cell anaemia with haemoglobin d disease" old
+2927331000006118 26682008 "homozygous beta thalassaemia" old
+297780010 193370005 "proliferative retinopathy due to sickle cell disease" old
+300558010 195340002 "embolism and thrombosis of the splenic artery" old
+303686010 197478000 "congenital coeliac disease" old
+303687018 197479008 "acquired coeliac disease" old
+303690012 396331005 "coeliac disease nos" old
+3145291000006113 40108008 thalassemia old
+315505011 205735005 "hypoplasia of spleen" old
+3230001000006118 45259000 "coeliac infantilism" old
+3230021000006111 45259000 "gee-herter disease" old
+3230071000006112 45259000 "infant coeliac disease" old
+3260101000006113 47024008 "sickle cell anaemia with haemoglobin e disease" old
+351150014 234383000 "homozygous alpha thalassaemia" old
+3620681000006118 68913001 "alpha thalassaemia" old
+3620691000006115 68913001 "alpha thalassemia" old
+3726951000006114 75451007 "homozygous thalassemia" old
+3848581000006111 82893001 "atrophy of spleen" old
+38632019 22996003 "splenic infarction" old
+39894011 23761004 hyposplenism old
+399206011 75451007 "thalassaemia major nec" old
+399209016 40108008 "thalassaemia nos" old
+411383013 275404008 "coeliac rickets" old
+413591000006113 417357006 "[x]other sickle-cell disorders" old
+4392811000006113 127040003 "sickle cell anemia" old
+4392861000006111 127040003 "haemoglobin s disease" old
+4392891000006115 127040003 "hb s disease" old
+4392911000006118 127041004 "sickle cell-beta-thalassaemia" old
+456172014 1027611000000101 "homozygous ss genotype" old
+458412019 314118002 "laparoscopic total splenectomy" old
+4663711000006115 174778000 "total splenectomy and reimplantation of fragments" old
+474030011 127041004 "thalassaemia with haemoglobin s disease" old
+4761471000006110 191189009 "beta thalassemia intermedia" old
+477758018 16360009 "delta-beta thalassaemia" old
+492446019 40108008 thalassaemia old
+500051000006110 61535006 "auto-transplantation of spleen" old
+501134015 68913001 "alpha thalassaemia" old
+510081000006116 191189009 "beta intermedia thalassaemia" old
+510091000006118 26682008 "beta major thalassaemia" old
+6567671000006110 396331005 "celiac disease" old
+6567681000006113 396331005 "cd - coeliac disease" old
+6567711000006114 396331005 "idiopathic steatorrhoea" old
+6567721000006118 396331005 "coeliac syndrome" old
+6567731000006115 396331005 "cd - celiac disease" old
+6567821000006113 396331005 "gluten-sensitive enteropathy" old
+6888451000006115 416180004 "haemoglobin ss disease without crisis" old
+6888471000006113 416180004 "sickle cell disease without crisis" old
+6905681000006114 417357006 "sickling disorder due to haemoglobin s" old
+6905701000006112 417357006 "sickle cell disease" old
+6906631000006115 417425009 "haemoglobin ss disease with crisis" old
+6906641000006113 417425009 "hemoglobin ss disease with crisis" old
+6906651000006110 417425009 "sickle cell crisis" old
+6906661000006112 417425009 "sickle cell anemia with crisis" old
+711521000006117 40108008 "mediterranean anaemia" old
+711531000006119 40108008 "mediterranean anaemia" old
+811751000006115 161626009 "h/o: splenectomy" old
+881981000006110 40108008 thalassaemias old
+93330015 56118002 "congenital syphilitic splenomegaly" old
+93688010 56338005 "splenic fibrosis" old
+97491000006113 174778000 "total excision of spleen and replantation of fragments" old
+98381000006117 174776001 "total splenectomy" old
+914631000006113 441831003 "Gluten intolerance" old
+738971000000117 442728009 "Non-coeliac gluten intolerance" old
+14056171000006115 16360009 "Delta beta thalassaemia" old
+15239831000006117 1269424006 "Gluten intolerance" old
+3502581000006118 61712006 "Transient gluten intolerance" old
+2164217010 385472000 "RBC's - sickle cells present" new
+79003019 47384003 "Tropical sprue" new
+738961000000112 442728009 "Non-coeliac gluten sensitivity" new
+12084841000006111 769167005 "Vaso-occlusive pain episode in sickle cell disease" new
+12084851000006113 769167005 "Vaso-occlusive pain co-occurrent and due to sickle cell disease" new
+12084861000006110 769167005 "Vasoocclusive pain episode in sickle cell disease" new
+7288151000006116 444108000 "Acute sickle cell splenic sequestration crisis" new
+3572571000006111 65959000 "Beta thalassemia" new
+7769041000006118 718196002 "Beta thalassemia X-linked thrombocytopenia syndrome" new
+6567641000006119 396330006 "Coeliac crisis" new
+2808521000006111 19442009 "Heterozygous thalassemia" new
+7233831000006119 440206000 "Hemoglobin SS disease with vasoocclusive crisis" new
+2684701000006112 11603001 "Sickle cell retinopathy" new
+2907361000006118 25472008 "Sickle cell-haemoglobin D disease" new
+3070701000006112 35434009 "Sickle cell-haemoglobin C disease" new
+3070711000006110 35434009 "Sickle cell-hemoglobin C disease" new
+3070821000006114 35434009 "Sickle cell haemoglobin C" new
+3260051000006113 47024008 "Sickle cell-haemoglobin E disease" new
+3308541000006113 49938009 "Sickle cell" new
+6897941000006112 416826005 "Sickle cell-thalassemia disease with crisis" new
+6904731000006115 417279003 "Sickle cell anemia crisis" new
+6904741000006113 417279003 "Sickle cell anaemia crisis" new
+6910501000006110 417683006 "Sickle cell-haemoglobin C disease without crisis" new
+3828711000006113 81704009 Sprue new
+3576331000006115 66187002 Steatorrhea new
+2808561000006117 19442009 "Thalassemia minor" new

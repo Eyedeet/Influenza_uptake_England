@@ -1,0 +1,50 @@
+﻿Column1,Column3,Column4,Column5,Column6,Column7
+medcodeid,originalreadcode,cleansedreadcode,term,snomedctconceptid,snomedctdescriptionid
+268812014,7609,7609.00,Open operations on oesophageal varices,173617001,268812014
+737961000006116,76093,7609300,Ligation of oesophageal varices,67364009,199882015
+862771000006116,76094-99,7609499,Oesophageal varices injected,173621008,862771000006116
+114801000006118,7609y-1,7609y11,Tanner devascularisation for bleeding varices,173617001,268812014
+268827014,7609z,7609z00,Open operation on oesophageal varices NOS,173617001,268812014
+268885015,760C5,760C500,Fibreoptic endoscopic banding of oesophageal varices,173641003,268885015
+987751000006119,760F3-99,760F399,Oesophageal varices injected,173660005,987751000006119
+268957016,760F4,760F400,Rigid oesophagoscopic banding of oesophageal varices,173661009,268957016
+1544611000006117,761D8,761D800,Fibreoptic endoscopic rubber band ligation of upper gastrointestinal tract varices,426841006,2676215014
+48003016,G85-1,G85..11,Oesophageal varices,28670008,48003016
+1216060010,G850,G850.00,Oesophageal varices with bleeding,17709002,1216060010
+24192017,G851,G851.00,Oesophageal varices without bleeding,14223005,24192017
+300775019,G852,G852.00,Oesophageal varices in diseases EC,195474004,300775019
+300776018,G8520,G852000,Oesophageal varices with bleeding in diseases EC,195475003,300776018
+300779013,G8521,G852100,Oesophageal varices without bleeding in diseases EC,195476002,300779013
+451442010,G8522,G852200,Oesophageal varices in cirrhosis of the liver,308129003,451442010
+453265010,G8523,G852300,Oesophageal varices in alcoholic cirrhosis of the liver,309783001,453265010
+300784019,G852z,G852z00,Oesophageal varices in diseases EC NOS,195474004,300774015
+350682019,G855-1,G855.11,Broad ligament varices,234054006,350682019
+150964016,G857,G857.00,Gastric varices,91109007,150964016
+456800015,G858,G858.00,Oesophageal varices NOS,28670008,48003016
+990631000006117,G858-99,G858.99,Oesophageal varices,675401000000103,990631000006117
+300993011,Gyu94,Gyu9400,[X]Oesophageal varices in diseases classified elsewhere,28670008,48000018
+14146411000006112,^ESCT1414641,NA,Oesophageal varices due to cirrhosis of liver,897004000,4030029017
+14146421000006116,^ESCT1414642,NA,Oesophageal varices due to cirrhosis of liver caused by alcohol,897005004,4030032019
+15325021000006118,^ESCT1532502,NA,Oesophageal varices due to alcoholic cirrhosis of liver,897005004,5249434013
+7329261000006119,^ESCTBA732926,NA,Banding of gastric varices,446740007,2882519014
+2781011000006119,^ESCTBL278101,NA,Bleeding oesophageal varices,17709002,478405010
+2781021000006110,^ESCTBL278102,NA,Bleeding esophageal varices,17709002,29937010
+2896171000006116,^ESCTBL289617,NA,Bleeding gastric varices,24807004,41573017
+3427151000006119,^ESCTBL342715,NA,Bleeding varices,57052009,94882018
+7813031000006112,^ESCTDO781303,NA,Downhill varices of oesophagus,721160006,3324487018
+5914691000006111,^ESCTDU591469,NA,Duodenal varices,303086007,445153013
+3691701000006116,^ESCTEN369170,NA,Endoscopic injection of oesophageal varices,73282006,502391015
+7329201000006115,^ESCTEN732920,NA,Endoscopy of upper gastrointestinal tract and banding of oesophageal varices,446739005,2882444016
+7329361000006112,^ESCTEN732936,NA,Endoscopy of upper gastrointestinal tract and banding of gastric varices,446743009,2882534015
+2960621000006118,^ESCTES296062,NA,Esophageal varices,28670008,48000018
+4656781000006112,^ESCTFI465678,NA,Fibreoptic oesophagoscopy and banding of oesophageal varices,173641003,268883010
+4656791000006110,^ESCTFI465679,NA,Fiberoptic endoscopic banding of esophageal varices,173641003,268884016
+7065101000006116,^ESCTFI706510,NA,Fiberoptic endoscopic rubber band ligation of upper gastrointestinal tract varices,426841006,2676216010
+7763571000006119,^ESCTGA776357,NA,Gastric varices without bleeding,717865007,3310464017
+2865961000006117,^ESCTME286596,NA,Mesenteric varices,22949006,38552012
+2781041000006115,^ESCTOE278104,NA,Oesophageal varices with haemorrhage,17709002,478406011
+5076631000006115,^ESCTOP507663,NA,Operation on oesophageal varices,235184005,352498013
+2960631000006115,^ESCTOV296063,NA,OV - Oesophageal varices,28670008,1216262012
+4657171000006111,^ESCTRI465717,NA,Rigid oesophagoscopy and banding of oesophageal varices,173661009,268954011
+4657181000006114,^ESCTRI465718,NA,Rigid esophagoscopic banding of esophageal varices,173661009,268955012
+7857521000006118,^ESCTVA785752,NA,Varices of small intestine,724535001,3439174013
