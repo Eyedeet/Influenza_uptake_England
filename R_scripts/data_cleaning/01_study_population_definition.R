@@ -28,8 +28,8 @@ pop <- pop[age_fuend >= 18]
 nrow(pop) #
 
 #checks on dob
-min(pop$dob) #1905-07-01 - 114.2y at start of follow-up
-max(pop$dob) #2005-07-01 - 18.8y at end of follow-up
+min(pop$dob) 
+max(pop$dob)
 
 #----check registration dates
 #remove patients who were not registered before that start of the study period
