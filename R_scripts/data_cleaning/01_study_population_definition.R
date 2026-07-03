@@ -19,7 +19,7 @@ pop[, dob := as.Date(paste0("01/07/", as.character(yob)), format = "%d/%m/%Y")]
 
 #remove patients older than 115 on the 1st of September 2019
 pop[, age_fustart := as.numeric(difftime(as.Date("01/09/2019", format = "%d/%m/%Y"), dob, units = "weeks"))/52.25]
-pop <- pop[age_fustart <115]
+pop <- pop[age_fustart <= 115]
 nrow(pop) #
 
 #remove patients younger than 18 on the 31st of March 2024
@@ -85,7 +85,7 @@ for (i in 1:nfiles) {
 check_flu_season <- function(date_season, pop){
   #check age
   #min 18 at start of season
-  df1 <- pop[(difftime(as.Date(date_season, format = "%d/%m/%Y"), dob, units = "weeks")/52.25) >=18]
+  df1 <- pop[(difftime(as.Date(date_season, format = "%d/%m/%Y"), dob, units = "weeks")/52.25) >= 18]
   print(nrow(df1)) #
   #max 115
   df1 <- df1[(difftime(as.Date(date_season, format = "%d/%m/%Y"), dob, units = "weeks")/52.25) <= 115]
