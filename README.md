@@ -34,23 +34,27 @@ The contains different folders for different parts of the analysis in the /R_scr
 * data_cleaning
 * analysis_age_difference
 * analysis_liver
-* analysis_severity
+* Multimorbidity_stata
 
-#R_scripts/data_cleaning
+# R_scripts/data_cleaning
 This folder contains all the code to clean the raw data from the clinical practice research data link using "define"-files. It created the study cohorts for each influenza season and creates all covariates of interest.
 
-#R_scripts/age_difference
+# R_scripts/age_difference
 This folder includes the analysis to investigate differences in vaccine uptake by age groups 40-49, 50-64 and 65-69 years in individuals in a clinical risk group for influenza. The eligibility for the influenza vaccine was expanded in the seasons 2020/21, 2021/22 and 2022/23 to everyone above the age of 50 years.
 
-#R_scripts/analysis_liver
+# R_scripts/analysis_liver
+This folder includes the analysis to investigate differences in vaccine uptake
+by severity of chronic liver disease, comparing severity in general and aetiology
+of chronic liver disease during the influenza seasons 2019/20-2023/24.
+
+# R_scripts/Multimorbidity_stata
+This folder includes the analysis to investigate differences in vaccine uptake by 
+multimorbidity and severity of diabetes during the influenza seasons 2019/20-2023/24. Please note, that the main analysis was carried out in STATA
+with an initial script converting the R files from the data cleaning process into
+STATA files.  
 
 
-#R_scripts/analysis_severity
-
-
-
-
-##Figures
+## Figures
 Figure for the analysis of uptake comparing age groups across different influenza seasons with and without expanded age eligiblity can be found in the following script.
 ```
 source('/R_scripts/analysis_age_difference/16_data_visualisation.Rmd')
