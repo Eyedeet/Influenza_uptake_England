@@ -1,4 +1,4 @@
-# Influenza_uptake_England_public
+# Influenza_uptake_England
 
 
 This Github repository contains the analysis code to analyse the influenza uptake by age group and underlying clinical risk group between the years 2019-2024 in England. 
