@@ -1,0 +1,247 @@
+---
+title: "Plot code review"
+output: html_document
+editor_options: 
+  chunk_output_type: console
+---
+
+#### Input files
+-   Monthly facility-level data
+-   Reference rates for AEs
+
+```{r setup, include=FALSE}
+# Set Rmarkdown not to print the code in the html output 
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message=FALSE)
+
+## Import libraries
+library('tidyverse')
+library('cowplot')
+library('scales')
+library("readxl")
+library("gridExtra")
+
+## Import data
+d19 <- read_excel("File path for 2019 results") %>% mutate(season = "2019/20")
+d20 <- read_excel("File path for 2020 results") %>% mutate(season = "2020/21")
+d21 <- read_excel("File path for 2021 results") %>% mutate(season = "2021/22")
+d22 <- read_excel("File path for 2022 results") %>% mutate(season = "2022/23")
+d23 <- read_excel("File path for 2023 results") %>% mutate(season = "2023/24")
+
+# Combine to single dataset
+full <- rbind(d19, d20, d21, d22, d23)
+
+# Update variable names
+full$subgroup[full$subgroup=="Multi-morbidity"] = "Multimorbidity"
+full$Measure[full$Measure=="Multi-morbidity"] = "Multimorbidity"
+full$Measure[full$Measure=="HbA1C"] = "HbA1c"
+full$Measure[full$Measure=="Complications"] = "Diabetes\ncomplications"
+full$Measure[full$Measure=="Any (1 year)"] = "Any hospitalisation\n(1 year)"
+full$levels[full$levels=="Good (<7)"] = "Well controlled"
+full$levels[full$levels=="Moderate (7-10)"] = "Moderately controlled"
+full$levels[full$levels=="Bad (>10)"] = "Poorly controlled"
+full$levels[full$levels=="Ambiguous"] = "Ambiguous"
+full$levels[full$levels=="Unknown"] = "No recent measure"
+
+## Set factor levels
+full$Variable = factor(full$Measure, levels = unique(full$Measure))
+full$Level = factor(full$levels, levels = unique(full$levels)) %>% fct_rev()
+full$Subgroup = factor(full$subgroup, levels = unique(full$subgroup))
+
+# Create subsets
+full_age <- subset(full, `Age eligible`=="Yes")  
+full_risk <- subset(full, `Age eligible`=="No")  
+```
+<br />
+
+#### Figure 2: Uptake
+```{r, fig.width=12, fig.height=6}
+g1 = ggplot(full_risk, aes(y = vacc_rate, x = Level, shape=Subgroup, colour = Subgroup)) + 
+  geom_point(size = 2, alpha=0.8) +
+  geom_segment(aes(xend=Level), yend=0) +
+  coord_flip() + facet_grid(Variable~season, scales = "free", space = "free", switch="y") + 
+  theme_bw() +
+  #geom_hline(yintercept=0, linetype="dotted") + 
+  geom_hline(yintercept=75, linetype="dotted") +
+  scale_y_continuous(breaks=c(0,25,50,75), limits = c(0,90)) +
+  ylab("Uptake (%)") + xlab("") +
+  labs(title = "Eligible due to long-term health conditions only (not age)") +
+  scale_shape_manual(values = c("Multimorbidity" = 16, "Diabetes"=15, "Hospitalisation"=17)) +
+  scale_colour_manual(values = c("#3B9AB2",   "#B40F20","#75406B")) +
+  theme(axis.title = element_text(size=10.5), 
+        panel.spacing = unit(0.5, "lines"),
+        plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+        axis.text = element_text(size=9.5), 
+        axis.text.x = element_text(angle = 45, hjust = 1),
+        strip.placement = "outside",
+        strip.text.y.left = element_text(angle = 0, size=10.5),
+        legend.title = element_text(size = 10.5), 
+        legend.text = element_text(size = 10.5), 
+        strip.text = element_text(size = 10.5),
+        strip.background = element_blank(),
+        legend.position = "none")
+
+g2 = ggplot(full_age, aes(y = vacc_rate, x = Level, shape=Subgroup, colour = Subgroup)) + 
+  geom_point(size = 2, alpha=0.8) +
+  geom_segment(aes(xend=Level), yend=0) +
+  coord_flip() + facet_grid(Variable~season, scales = "free", space = "free", switch="y") + 
+  theme_bw() +
+  geom_hline(yintercept=75, linetype="dotted") +
+  scale_y_continuous(breaks=c(0,25,50,75), limits = c(0,90)) +
+  ylab("Uptake (%)") + xlab("") +
+  labs(title = "Eligible by age") +
+  scale_shape_manual(values = c("Multimorbidity" = 16, "Diabetes"=15, "Hospitalisation"=17)) +
+  scale_colour_manual(values = c("#3B9AB2", "#B40F20","#75406B")) +
+  theme(axis.title = element_text(size=10.5), 
+        panel.spacing = unit(0.5, "lines"),
+        plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+        axis.text = element_text(size=9.5), 
+        axis.text.x = element_text(angle = 45, hjust = 1),
+        axis.text.y = element_blank(),
+        strip.placement = "outside",
+        strip.text.y.left = element_blank(),
+        legend.title = element_text(size = 10.5), 
+        legend.text = element_text(size = 10.5), 
+        strip.text.x = element_text(size = 10.5),
+        strip.background = element_blank(),
+        legend.position = "right")
+
+plot_grid(g1, g2, ncol=2, rel_widths=c(1.2,1), align="h", axis="tb", scale = 0.98)
+```
+<br />
+
+#### Figure 3: Rate ratios
+```{r, fig.width=12, fig.height=6}
+g1 = ggplot(full_risk, aes(y = vacc_risk, x = Level, shape=SubgroupRef, colour = Subgroup)) + 
+  geom_point(size = 2, alpha = 0.7) +
+  geom_errorbar(aes(ymin = as.numeric(vc_lb), ymax = as.numeric(vc_ub)), width = 0.2, colour = "black") +  
+  coord_flip() + facet_grid(Variable~season, scales = "free", space = "free", switch="y") + 
+  theme_bw() +
+  guides(shape = FALSE) + 
+  #geom_hline(yintercept=0, linetype="dotted") + 
+  geom_hline(yintercept = 1, linetype = "dotted") +
+  scale_y_continuous(trans = "log", limits = c(0.25, 4), breaks = c(0.5, 1, 2, 4)) +
+  ylab("Rate ratio (95% CI)") + xlab("") +
+  labs(title = "Eligible due to long-term health conditions only (not age)") +
+  scale_shape_manual(values = c(
+    "Multi-morbidity.0" = 16,  # circle
+    "Multi-morbidity.1" = 1,   # open circle
+    "Diabetes.0" = 15,  # square
+    "Diabetes.1" = 0,   # open square
+    "Hospitalisation.0" = 17,  # triangle
+    "Hospitalisation.1" = 2    # open triangle
+  )) +
+  scale_colour_manual(values = c(
+    "Multimorbidity" = "#3B9AB2",  # blue
+    "Diabetes" = "#B40F20",  # red
+    "Hospitalisation" = "#75406B"   # yellow
+  ))  + 
+  theme(axis.title = element_text(size=10.5), 
+        panel.spacing = unit(0.5, "lines"),
+        plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+        axis.text = element_text(size=9.5), 
+        axis.text.x = element_text(angle = 45, hjust = 1),
+        strip.placement = "outside",
+        strip.text.y.left = element_text(angle = 0, size=10.5),
+        legend.title = element_text(size = 10.5), 
+        legend.text = element_text(size = 10.5), 
+        strip.text = element_text(size = 10.5),
+        strip.background = element_blank(),
+        legend.position = "none")
+
+g2 = ggplot(full_age, aes(y = vacc_risk, x = Level, shape=SubgroupRef, colour = Subgroup)) + 
+  geom_point(size = 2, alpha = 0.7) +
+  geom_errorbar(aes(ymin = as.numeric(vc_lb), ymax = as.numeric(vc_ub)), width = 0.2, colour = "black") +  
+  coord_flip() + facet_grid(Variable~season, scales = "free", space = "free", switch="y") + 
+  theme_bw() +
+  guides(shape = FALSE) + 
+  #geom_hline(yintercept=0, linetype="dotted") + 
+  geom_hline(yintercept = 1, linetype = "dotted") +
+  scale_y_continuous(trans = "log", limits = c(0.25, 4), breaks = c(0.5, 1, 2, 4)) +
+  ylab("Rate ratio (95% CI)") + xlab("") +
+  labs(title = "Eligible by age") +
+  scale_shape_manual(values = c(
+    "Multi-morbidity.0" = 16,  # circle
+    "Multi-morbidity.1" = 1,   # open circle
+    "Diabetes.0" = 15,  # square
+    "Diabetes.1" = 0,   # open square
+    "Hospitalisation.0" = 17,  # triangle
+    "Hospitalisation.1" = 2    # open triangle
+  )) +
+  scale_colour_manual(values = c(
+    "Multimorbidity" = "#3B9AB2",  # blue
+    "Diabetes" = "#B40F20",  # red
+    "Hospitalisation" = "#75406B"   # yellow
+  ))  + 
+  theme(axis.title = element_text(size=10.5), 
+        panel.spacing = unit(0.5, "lines"),
+        plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+        axis.text = element_text(size=9.5), 
+        axis.text.x = element_text(angle = 45, hjust = 1),
+        axis.text.y = element_blank(),
+        strip.placement = "outside",
+        strip.text.y.left = element_blank(),
+        legend.title = element_text(size = 10.5), 
+        legend.text = element_text(size = 10.5), 
+        strip.text = element_text(size = 10.5),
+        strip.background = element_blank(),
+        legend.position = "right")
+
+plot_grid(g1, g2, ncol=2, rel_widths=c(1.2,1), align="h", axis="tb", scale = 0.98)
+```
+<br />
+
+#### Supplementary 1: Distribution
+```{r, fig.width=12, fig.height=6}
+g1 = ggplot(full_risk, aes(y = per_dist, x = Level, shape=Subgroup, colour = Subgroup, fill = Subgroup)) + 
+  geom_col() +
+  coord_flip() + facet_grid(Variable~season, scales = "free", space = "free", switch="y") + 
+  theme_bw() +
+  geom_hline(yintercept=0, linetype="dotted") + 
+  #geom_hline(yintercept=75, linetype="dotted") +
+  scale_y_continuous(breaks=c(0,25,50,75), limits = c(0,95)) +
+  ylab("Proportion (%)") + xlab("") +
+  labs(title = "Eligible due to long-term health conditions only (not age)") +
+  scale_shape_manual(values = c("Multimorbidity" = 16, "Diabetes"=15, "Hospitalisation"=17)) +
+  scale_colour_manual(values = c("#3B9AB2",   "#B40F20","#75406B")) +
+  scale_fill_manual(values = c("#3B9AB2",   "#B40F20","#75406B")) +
+  theme(axis.title = element_text(size=10.5), 
+        panel.spacing = unit(0.5, "lines"),
+        plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+        axis.text = element_text(size=9.5), 
+        axis.text.x = element_text(angle = 45, hjust = 1),
+        strip.placement = "outside",
+        strip.text.y.left = element_text(angle = 0, size=10.5),
+        legend.title = element_text(size = 10.5), 
+        legend.text = element_text(size = 10.5), 
+        strip.text = element_text(size = 10.5),
+        strip.background = element_blank(),
+        legend.position = "none")
+
+g2 = ggplot(full_age, aes(y = per_dist, x = Level, shape=Subgroup, colour = Subgroup, fill = Subgroup)) + 
+  geom_col() +
+  coord_flip() + facet_grid(Variable~season, scales = "free", space = "free", switch="y") + 
+  theme_bw() +
+  geom_hline(yintercept=0, linetype="dotted") +
+  scale_y_continuous(breaks=c(0,25,50,75), limits = c(0,95)) +
+  ylab("Proportion (%)") + xlab("") +
+  labs(title = "Eligible by age") +
+  scale_shape_manual(values = c("Multimorbidity" = 16, "Diabetes"=15, "Hospitalisation"=17)) +
+  scale_colour_manual(values = c("#3B9AB2", "#B40F20","#75406B")) +
+  scale_fill_manual(values = c("#3B9AB2",   "#B40F20","#75406B")) +
+  theme(axis.title = element_text(size=10.5), 
+        panel.spacing = unit(0.5, "lines"),
+        plot.margin = unit(c(0.02, 0.1, 0.02, 0.02), "cm"),
+        axis.text = element_text(size=9.5), 
+        axis.text.x = element_text(angle = 45, hjust = 1),
+        axis.text.y = element_blank(),
+        strip.placement = "outside",
+        strip.text.y.left = element_blank(),
+        legend.title = element_text(size = 10.5), 
+        legend.text = element_text(size = 10.5), 
+        strip.text.x = element_text(size = 10.5),
+        strip.background = element_blank(),
+        legend.position = "right")
+
+plot_grid(g1, g2, ncol=2, rel_widths=c(1.2,1), align="h", axis="tb", scale = 0.98)
+```
+<br />
